@@ -72,11 +72,11 @@ Purpose: Collect improvement ideas.
 
 (Purpose: test potential for a solution)
 * If there were an easy way to reserve a safe, private space nearby, would you use it?
-- Purpose: Test interest.
+Purpose: Test interest.
 * Would you be willing to pay for it? If yes, how much per hour would feel reasonable?
-- Purpose: Understand pricing expectations.
+Purpose: Understand pricing expectations.
 * What features would your ideal private room service have?
-- Purpose: Define must-have features.
+Purpose: Define must-have features.
 
 ---
 
@@ -84,6 +84,6 @@ Purpose: Collect improvement ideas.
 
 (Purpose: wrap up and allow for extra input)
 * Is there anything else you think I should know about your experience needing or finding private spaces?
-- Purpose: Capture any missing insights.
+Purpose: Capture any missing insights.
 * Would you like to participate in testing a future solution?
-- Purpose: Recruit early testers.
+Purpose: Recruit early testers.
