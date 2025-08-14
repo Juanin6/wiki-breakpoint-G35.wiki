@@ -1,4 +1,4 @@
-## 1. 4 Problems selected
+## 1. Problems selected
 * Daily Mood & Habit Tracker
 * Hourly Room Rental App for University Students
 * Social Network for exchanging items
