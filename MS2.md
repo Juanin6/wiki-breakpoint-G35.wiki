@@ -210,7 +210,11 @@ Idea: “Imagine an app to reserve nearby private spaces by the hour on or aroun
   - Purpose: Recruit early testers.
 
 ### Interview 5 – [Interviewer Name]
-- **Questions and purposes**
+- **Interview Structure – Daily Mood & Habit Tracker**
+
+**0) Opening & Consent**
+*Ask for permission to record the conversation*
+Purpose: Explain the purpose of the interview, how the recording will be used, the anonymization process, and the overall research goal.
 
 ### Interview 6 – [Interviewer Name]
 - **Questions and purposes**
