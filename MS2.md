@@ -111,8 +111,57 @@ Idea: “Imagine an app to reserve nearby private spaces by the hour on or aroun
   - Purpose: Recruit early testers.
 
 
-### Interview 3 – [Interviewer Name]
-- **Questions and purposes**
+### Interview – [Jose David Martinez]
+**Interview Structure – University Students’ Needs for Spaces and Resources**
+
+**0) Opening & consent**
+- Consent to record the interview.
+  - Purpose: Request permission to record, explain anonymization and goal.
+
+**1) Profile & context** 
+- What’s your age, program/major, and semester?
+  - Purpose: Basic segmentation.
+- How do you usually spend your free time between classes? (rest, study, meet friends, run errands, etc.)
+  - Purpose: Map routines and possible moments of need.
+- Do you often carry or need things that you don’t use all the time, or that you sometimes lend/exchange with classmates?
+  - Purpose: Introduce the resource-exchange topic indirectly.
+
+**2) Understanding the need & motivations**
+- Tell me about a recent time at university when you needed a specific space or resource for yourself or a group, but it wasn’t available or was hard to get.
+  - Purpose: Identify situations of scarcity of spaces or resources.
+- Have you ever wished for a place or a way to store, exchange, or lend something temporarily? How was that experience?
+  - Purpose: Explore use cases without mentioning the solution.
+- If you had to choose, what factors are key for deciding who to get something from or where to go to get what you need? (e.g., comfort, trust, proximity, price, speed)
+  - Purpose: Identify priorities and decision criteria.
+
+**3) Current processes & solutions**
+- When you need a quiet space or a specific item, what’s the first thing you do to get it?
+  - Purpose: Map current process and resources used.
+- Do you use social media, messaging groups, or word-of-mouth to get things or places? How has that worked for you?
+  - Purpose: Explore informal networks and their effectiveness.
+- What problems have you faced when coordinating with others to use something or meet somewhere?
+  - Purpose: Detect frictions and coordination issues.
+
+**4) Evaluation of existing options**
+- Thinking about how you currently get what you need (spaces, items, help), would you say the system is efficient? Why or why not?
+  - Purpose: Measure overall satisfaction and areas for improvement.
+- What would make it easier and faster for you to find what you’re looking for or the space you need?
+  - Purpose: Gather improvement ideas without inducing a solution.
+
+**5) Trust, willingness & preferences**
+- What would make you trust someone to lend you a space or an item? (e.g., reviews, security, verification, clear rules)
+  - Purpose: Identify trust factors.
+- If there were a safe and quick way to get what you need, would you use it? Why?
+  - Purpose: Assess interest without describing the tool.
+- In the case of paying or giving something in return, what would you consider fair for temporary use of a space or item?
+  - Purpose: Explore willingness to pay or compensate.
+
+**6) Closing**
+- Is there anything else about your experience looking for things or places at university that I haven’t asked and is important?
+  - Purpose: Capture blind spots.
+- Would you like to participate in testing a prototype that could make these situations easier?
+  - Purpose: Recruit potential testers.
+
 
 ### Interview 4 – [Interviewer Name]
 - **Questions and purposes**
