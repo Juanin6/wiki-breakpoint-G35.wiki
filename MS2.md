@@ -76,6 +76,8 @@
   - Purpose: Basic segmentation.
 - Between classes, how do you usually use your free time? (study/nap/calls/meetings)
   - Purpose: Map activities and potential jobs-to-be-done.
+- Do you have many breaks between classes? How long are they?
+  - Purpose: Identify the amount and length of free time windows between classes to assess potential availability for using private rooms and to understand scheduling patterns.
 
 **2)  Understanding the users**
 - In the last month, what were your top 2 hassles on campus? 
