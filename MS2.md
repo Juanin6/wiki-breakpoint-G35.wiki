@@ -163,8 +163,51 @@ Idea: “Imagine an app to reserve nearby private spaces by the hour on or aroun
   - Purpose: Recruit potential testers.
 
 
-### Interview 4 – [Interviewer Name]
-- **Questions and purposes**
+### Interview 4 – [Alejandro Catano Cardona]
+**Interview Structure – Daily Mood & Habit Tracker**
+
+**0) Opening & consent**
+- Consent to record the interview.
+  - Purpose: Request permission to record, explain anonymization and goal.
+
+**1) Introduction & Context**
+*(Purpose: understand profile and daily habits)*
+- Can you tell me a bit about your daily routine and your most common activities?
+  - Purpose: Get an overview of their day to identify key moments for tracking habits or moods.
+- Do you usually use any app or tool to organize your day or activities?
+  - Purpose: Detect familiarity with digital tools and technology habits.
+
+**2) Understanding the Need & Motivations**
+*(Purpose: explore relationship with emotions and habits)*
+- How important is it for you to keep track of your mood or emotional state?
+  - Purpose: Gauge interest and perceived importance.
+- Can you share a recent situation where it would have been useful to remember how you felt on a specific day?
+  - Purpose: Identify concrete use cases and value of mood tracking.
+- Do you currently have any habit you are trying to build or maintain? How do you track that habit?
+  - Purpose: Explore needs related to habit creation and monitoring.
+
+**3) Current Solutions & Processes**
+*(Purpose: discover existing methods and problems)*
+- Have you ever tried tracking your mood or habits manually or with an app? How was the experience?
+  - Purpose: Learn about previous experiences and effectiveness.
+- What difficulties have you faced when trying to be consistent with tracking your habits or mood?
+  - Purpose: Identify barriers such as lack of time, motivation, or suitable tools.
+
+**4) Expectations & Opportunities**
+*(Purpose: discover desired features)*
+- If there were an easy and quick way to record your mood and habits, what features would it need for you to use it every day?
+  - Purpose: Gather direct ideas for priority functionalities.
+- What kind of reminders or motivation would help you remember to log your daily information?
+  - Purpose: Identify engagement mechanisms that work for the user.
+- Would you like these records to be presented as charts, weekly summaries, or recommendations? Why?
+  - Purpose: Explore preferences in data visualization and feedback.
+
+**5) Closing**
+*(Purpose: wrap up and allow for extra input)*
+- Is there anything else you think I should know about your experience with tracking your habits or moods?
+  - Purpose: Capture any missing insights.
+- Would you like to participate in testing a future solution?
+  - Purpose: Recruit early testers.
 
 ### Interview 5 – [Interviewer Name]
 - **Questions and purposes**
