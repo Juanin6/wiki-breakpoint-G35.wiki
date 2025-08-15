@@ -63,72 +63,54 @@
   - Purpose: Recruit early testers.
 
 
-### Interview 2 – [Interviewer Name]
-- **Questions and purposes**
 
-
-### Interview 3 – [Juan David Duarte]
+### Interview 2 – [Juan David Duarte]
 **Interview Structure – University Students Reserving Private Rooms**
 
-
-Questions and purpose (includes EVERYTHING asked)
 **0) Opening & consent**
-Consent to record the interview.
-Purpose: Request permission to record, explain anonymization and goal.
+- Consent to record the interview.
+  - Purpose: Request permission to record, explain anonymization and goal.
 
 **1) Profile & context** — 2:00
-
-What’s your age, program/major, and semester?
-Purpose: Basic segmentation.
-
-Between classes, how do you usually use your free time? (study/nap/calls/meetings)
-Purpose: Map activities and potential jobs-to-be-done.
+- What’s your age, program/major, and semester?
+  - Purpose: Basic segmentation.
+- Between classes, how do you usually use your free time? (study/nap/calls/meetings)
+  - Purpose: Map activities and potential jobs-to-be-done.
 
 **2)  Understanding the users**
-
-In the last month, what were your top 2 hassles on campus?
+- In the last month, what were your top 2 hassles on campus? 
 (spaces, exchanging items, getting help with tasks, mood/habits)
-Purpose: Prioritize real problems without solution bias.
-
-If private spaces emerges as #1, continue with Section 3.
-If not, use one Alternative Module (below) instead of questions 5–8.
+  - Purpose: Prioritize real problems without solution bias.
 
 **3) Understanding the Need & Motivations**
-
-Tell me about the last time you needed a private/quiet space. When/where/for what/how long? What did you do first and next?
-Purpose: Real journey and frictions.
-
-How often does this happen (per week/month) and at what times of day?
-Purpose: Estimate demand and peaks.
-
-Pick your top 3 must-haves: silence, proximity, price, cleanliness, Wi-Fi, outlets, comfy chair/sofa/bed, bathroom/shower, security, size, 24/7 access.
-Purpose: Define MVP requirements.
-
-What do you use today instead, and what’s the single biggest pain with that option?
-Purpose: Alternatives and comparative drawbacks.
+- Tell me about the last time you needed a private/quiet space. When/where/for what/how long? What did you do first and next?
+  - Purpose: Real journey and frictions.
+- How often does this happen (per week/month) and at what times of day?
+  - Purpose: Estimate demand and peaks.
+- Pick your top 3 must-haves: silence, proximity, price, cleanliness, Wi-Fi, outlets, comfy chair/sofa/bed, bathroom/shower, security, size, 24/7 access.
+  - Purpose: Define MVP requirements.
+- What do you use today instead, and what’s the single biggest pain with that option?
+  - Purpose: Alternatives and comparative drawbacks.
 
 **4) Concept, trust & willingness to pay**
 (Introduce the idea here to avoid early bias.)
 Idea: “Imagine an app to reserve nearby private spaces by the hour on or around campus, with filters (silence/amenities/price), verified profiles, reviews, and clear cleaning/cancellation policies.”
-
-On a 1–10 scale, how useful would this be for you? Why not one point lower?
-Purpose: Perceived value and drivers.
-
-What would make you hesitate or not use it? (physical safety, data privacy, cleanliness, fraud, access/keys, penalties, deposit)
-Purpose: Risks and deal breakers.
-
-If it worked well, what hourly price feels reasonable for your main use case (solo study / group of 4 / nap)? (range and “comfortable” price)
-Purpose: WTP by use case.
+- On a 1–10 scale, how useful would this be for you? Why?
+  - Purpose: Perceived value and drivers.
+- What would make you hesitate or not use it? (physical safety, data privacy, cleanliness, fraud, access/keys, penalties, deposit)
+  - Purpose: Risks and deal breakers.
+- If it worked well, what hourly price feels reasonable for your main use case (solo study / group of 4 / nap)? (range and “comfortable” price)
+  - Purpose: WTP by use case.
 
 **5) Closing**
-
-Is there anything important about finding spaces that I didn’t ask?
-Purpose: Catch blind spots.
-
-Would you like to test a prototype soon? (collect contact)
-Purpose: Recruit early testers.
+- Is there anything important about finding spaces that I didn’t ask?
+  - Purpose: Catch blind spots.
+- Would you like to test a prototype soon? (collect contact)
+  - Purpose: Recruit early testers.
 
 
+### Interview 3 – [Interviewer Name]
+- **Questions and purposes**
 
 ### Interview 4 – [Interviewer Name]
 - **Questions and purposes**
