@@ -157,13 +157,13 @@ Idea: “Imagine an app to reserve nearby private spaces by the hour on or aroun
 ## 4. Identified Situations
 For each interview, identify 4 complete situations using the "What", "How", "Why", and "Who" methodology. Each interview has its own table.
 
-### Interview 1 – [Name]
+### Interview 1 – (Juan Nicolas Suarez | Hourly Rental Room )
 | Situation | What? | How? | Why? | Who? |
 |-----------|-------|------|------|------|
-| 1 |  |  |  |  |
-| 2 |  |  |  |  |
-| 3 |  |  |  |  |
-| 4 |  |  |  |  |
+| 1.Sleeping during breaks at university | Santiago has sometimes needed to sleep at university between classes  | He looks for the least crowded and most comfortable place, usually in the ML library on blue chairs. | Because he often arrives tired to class (early schedules, poor time management) and needs rest in between. | Santiago (student), university spaces (library). |
+| 2.Lack of suitable spaces for resting | There are no spaces designed for proper rest (e.g., with beds) in the university. | Santiago manages with what is available — chairs in the library — but acknowledges it’s not ideal. | The university is not intended for resting; its infrastructure isn’t made for comfort naps. | Santiago and other students with long breaks or all-nighters. |
+| 3. Difficulty finding private spaces for personal use | Santiago has tried to find private spaces for being alone with a partner. | He sometimes tries motels or similar places, but it’s complicated to arrange. | It’s hard to find such places near the university, and availability depends on the other person offering, not his needs. | Santiago, potential partners, informal networks (e.g., Motel Andes WhatsApp group). |
+| 4.Interest in a more efficient reservation system | Santiago would like a faster way to find available private spaces. | He imagines a website or app showing real-time offers and availability. | Current system (word-of-mouth or WhatsApp groups) is inefficient — offers appear when others decide, not when he needs them. | Santiago (as user), space providers (could be students, local businesses) or airbnbs. |
 
 ### Interview 2 – [Name]
 | Situation | What? | How? | Why? | Who? |
