@@ -1,97 +1,196 @@
-## 1. Problems selected
+# MicroSprint 2 - Activity
+
+## 1. Selected Problems
 * Daily Mood & Habit Tracker
 * Hourly Room Rental App for University Students
 * Social Network for exchanging items
 * App that connects people who need help with everyday tasks to nearby individuals offering their skills and services.
 
-## 2. Interview Structure
-Interview Structure – University Students Reserving Private Rooms
+---
+
+## 2. Interview Structures
+
+### Interview 1 – [Juan Nicolas Suarez]
+**Interview Structure – University Students Reserving Private Rooms**
 
 **1. Introduction & Context**
+*(Purpose: basic profile to understand the interviewee's background)*
 
-(Purpose: basic profile to understand the interviewee’s background)
-
-* What is your age, are you currently in a relationship, what career are you studying, and what semester are you in?
-
-Purpose: Get demographic and personal context to understand possible patterns in needs and behaviors.
-
-* How do you usually spend your free time between classes?
-
-Purpose: Gently explore where they go and what spaces they use without being too direct about private rooms yet.
-
----
+- What is your age, are you currently in a relationship, what career are you studying, and what semester are you in?
+  - Purpose: Get demographic and personal context to understand possible patterns in needs and behaviors.
+- How do you usually spend your free time between classes?
+  - Purpose: Gently explore where they go and what spaces they use without being too direct about private rooms yet.
 
 **2. Understanding the Need & Motivations**
-
-(Purpose: explore situations where private rooms/spaces are useful)
-* Have you ever needed a quiet or private space at the university? Can you tell me about that time?
-
-Purpose: Identify situations where privacy is important.
-
-* Have you ever rested or slept at the university? How and where did you do it?
-
-Purpose: Understand resting habits and conditions.
-
-* In what situations do you prefer to be in a more comfortable or secluded space rather than a public area?
-
-Purpose: Detect triggers for seeking private spaces.
-
----
+*(Purpose: explore situations where private rooms/spaces are useful)*
+- Have you ever needed a quiet or private space at the university? Can you tell me about that time?
+  - Purpose: Identify situations where privacy is important.
+- Have you ever rested or slept at the university? How and where did you do it?
+  - Purpose: Understand resting habits and conditions.
+- In what situations do you prefer to be in a more comfortable or secluded space rather than a public area?
+  - Purpose: Detect triggers for seeking private spaces.
 
 **3. Current Solutions & Processes**
-
-(Purpose: learn current methods)
-* How do you usually find or get access to a private space when you need one?
-
-Purpose: Understand the current process and tools used.
-
-* Have you ever used WhatsApp groups, friends, or informal arrangements to get a space? How was that experience?
-
-Purpose: Explore reliance on informal networks.
-
-* What problems or inconveniences have you faced when trying to get a private room or space?
-
-Purpose: Identify pain points.
-
----
+*(Purpose: learn current methods)*
+- How do you usually find or get access to a private space when you need one?
+  - Purpose: Understand the current process and tools used.
+- Have you ever used WhatsApp groups, friends, or informal arrangements to get a space? How was that experience?
+  - Purpose: Explore reliance on informal networks.
+- What problems or inconveniences have you faced when trying to get a private room or space?
+  - Purpose: Identify pain points.
 
 **4. Evaluation of Existing Options**
-
-(Purpose: see what’s working and what’s missing)
-* Do you think the current ways of finding a private space are effective? Why or why not?
-
-Purpose: Gauge satisfaction and unmet needs.
-
-* What would make the process of getting a private space easier or better for you?
-
-Purpose: Collect improvement ideas.
-
----
+*(Purpose: see what’s working and what’s missing)*
+- Do you think the current ways of finding a private space are effective? Why or why not?
+  - Purpose: Gauge satisfaction and unmet needs.
+- What would make the process of getting a private space easier or better for you?
+  - Purpose: Collect improvement ideas.
 
 **5. Willingness to Pay & Preferences**
+*(Purpose: test potential for a solution)*
+- If there were an easy way to reserve a safe, private space nearby, would you use it?
+  - Purpose: Test interest.
+- Would you be willing to pay for it? If yes, how much per hour would feel reasonable?
+  - Purpose: Understand pricing expectations.
+- What features would your ideal private room service have?
+  - Purpose: Define must-have features.
 
-(Purpose: test potential for a solution)
-* If there were an easy way to reserve a safe, private space nearby, would you use it?
+**6. Closing**
+*(Purpose: wrap up and allow for extra input)*
+- Is there anything else you think I should know about your experience needing or finding private spaces?
+  - Purpose: Capture any missing insights.
+- Would you like to participate in testing a future solution?
+  - Purpose: Recruit early testers.
 
-Purpose: Test interest.
+### Interview 2 – [Interviewer Name]
+- **Questions and purposes**
 
-* Would you be willing to pay for it? If yes, how much per hour would feel reasonable?
+### Interview 3 – [Interviewer Name]
+- **Questions and purposes**
 
-Purpose: Understand pricing expectations.
+### Interview 4 – [Interviewer Name]
+- **Questions and purposes**
 
-* What features would your ideal private room service have?
+### Interview 5 – [Interviewer Name]
+- **Questions and purposes**
 
-Purpose: Define must-have features.
+### Interview 6 – [Interviewer Name]
+- **Questions and purposes**
 
 ---
 
-**6. Closing**
+## 3. Interview Summaries
+- **Audio summary (max 5 minutes):** [Link to audio]
 
-(Purpose: wrap up and allow for extra input)
-* Is there anything else you think I should know about your experience needing or finding private spaces?
+### Interview 1
+- **Audio/Transcript:** [Link]
+- **Summary:** [Short summary]
 
-Purpose: Capture any missing insights.
+### Interview 2
+- **Audio/Transcript:** [Link]
+- **Summary:** [Short summary]
 
-* Would you like to participate in testing a future solution?
+### Interview 3
+- **Audio/Transcript:** [Link]
+- **Summary:** [Short summary]
 
-Purpose: Recruit early testers.
+### Interview 4
+- **Audio/Transcript:** [Link]
+- **Summary:** [Short summary]
+
+### Interview 5
+- **Audio/Transcript:** [Link]
+- **Summary:** [Short summary]
+
+### Interview 6
+- **Audio/Transcript:** [Link]
+- **Summary:** [Short summary]
+
+---
+
+## 4. Identified Situations
+For each interview, identify 4 complete situations using the "What", "How", "Why", and "Who" methodology. Each interview has its own table.
+
+### Interview 1 – [Name]
+| Situation | What? | How? | Why? | Who? |
+|-----------|-------|------|------|------|
+| 1 |  |  |  |  |
+| 2 |  |  |  |  |
+| 3 |  |  |  |  |
+| 4 |  |  |  |  |
+
+### Interview 2 – [Name]
+| Situation | What? | How? | Why? | Who? |
+|-----------|-------|------|------|------|
+| 1 |  |  |  |  |
+| 2 |  |  |  |  |
+| 3 |  |  |  |  |
+| 4 |  |  |  |  |
+
+### Interview 3 – [Name]
+| Situation | What? | How? | Why? | Who? |
+|-----------|-------|------|------|------|
+| 1 |  |  |  |  |
+| 2 |  |  |  |  |
+| 3 |  |  |  |  |
+| 4 |  |  |  |  |
+
+### Interview 4 – [Name]
+| Situation | What? | How? | Why? | Who? |
+|-----------|-------|------|------|------|
+| 1 |  |  |  |  |
+| 2 |  |  |  |  |
+| 3 |  |  |  |  |
+| 4 |  |  |  |  |
+
+### Interview 5 – [Name]
+| Situation | What? | How? | Why? | Who? |
+|-----------|-------|------|------|------|
+| 1 |  |  |  |  |
+| 2 |  |  |  |  |
+| 3 |  |  |  |  |
+| 4 |  |  |  |  |
+
+### Interview 6 – [Name]
+| Situation | What? | How? | Why? | Who? |
+|-----------|-------|------|------|------|
+| 1 |  |  |  |  |
+| 2 |  |  |  |  |
+| 3 |  |  |  |  |
+| 4 |  |  |  |  |
+
+---
+
+## 5. Journey Maps
+Include at least 2 journey maps with images, photos, or sketches. The journey maps should reflect the data collected in the interviews.
+- **Journey Map 1:**
+  - [Image or description]
+  - Interviews referenced: [#1, #2, etc.]
+- **Journey Map 2:**
+  - [Image or description]
+  - Interviews referenced: [#3, #4, etc.]
+
+---
+
+## 6. Brainstorming Process and Solutions (C2)
+Describe the brainstorming process and the solutions derived from it. Detail the procedure followed to arrive at the solutions.
+
+- **Process description:**
+  - [Step-by-step explanation]
+- **Derived solutions:**
+  - Solution 1: [Description, link to situations/interviews/journey maps]
+  - Solution 2: [Description, link to situations/interviews/journey maps]
+
+---
+
+## 7. Solution Prototype (Blueprint)
+- **Prototype video:** [Link to video]
+- **Prototype description:**
+  - [Explanation based on brainstorming]
+- **Evidence of contribution from all team members:**
+  - [Explanation or links]
+
+---
+
+## 8. Additional Notes / Observations
+Any other relevant information.
