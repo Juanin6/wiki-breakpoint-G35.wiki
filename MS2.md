@@ -65,7 +65,7 @@
 ### Interview 2 – [Interviewer Name]
 - **Questions and purposes**
 
-### Interview 3 – [Interviewer Name]
+### Interview 3 – [Juan David Duarte]
 - **Questions and purposes**
 
 ### Interview 4 – [Interviewer Name]
