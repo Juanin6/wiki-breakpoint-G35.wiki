@@ -209,7 +209,7 @@ Idea: “Imagine an app to reserve nearby private spaces by the hour on or aroun
 - Would you like to participate in testing a future solution?
   - Purpose: Recruit early testers.
 
-### Interview 4 – [Alejandro Lancheros Duarte]
+### Interview 5 – [Alejandro Lancheros Duarte]
 **Interview Structure – Daily Mood & Habit Tracker**
 
 **0) Opening & consent**
@@ -255,8 +255,60 @@ Idea: “Imagine an app to reserve nearby private spaces by the hour on or aroun
 - Would you be open to testing an early version of the app in the future?
   - Purpose: Recruit early testers.
 
-### Interview 6 – [Interviewer Name]
-- **Questions and purposes**
+### Interview 6 – [Juanita Gil]
+**Interview Structure – Daily Mood & Habit Tracker**
+
+**0) Opening & consent**
+*(Purpose: Secure permission, explain data use and anonymity.)*
+- Are you comfortable with me recording this conversation strictly for research purposes and keeping it anonymous?
+  - Purpose: Request permission to record, explain anonymization and goal.
+
+**1) Introduction & Context**
+*(Purpose: Understand the routine and locate moments where mood influences habits.)*
+- How is your day typically structured (morning/afternoon/evening), and which habits do you try to carry out in each part?
+  - Purpose: Map daily cadence and identify habit touchpoints.
+- Which conditions (place, company, type of activity) usually make it easier or harder to stick to your habits?
+  - Purpose: Surface contextual enablers and blockers.
+- Do you rely on anything to organize yourself (planner, notes, apps, nothing in particular)? When does that approach fall short?
+  - Purpose: Reveal current tools/processes and where they break.
+
+**2) Interest & motivation**
+*(Purpose: Explore the relevance of mood logging and its impact on habits, without assuming prior value.)*
+- To what extent is it useful for you to have a record of how you feel throughout the day?
+  - Purpose: Gauge perceived value and willingness to engage.
+- Think of a recent situation where your mood shifted: how did that affect any specific habit (doing it, postponing it, dropping it)?
+  - Purpose: Connect mood changes to concrete habit outcomes.
+- What effects do you notice when a habit is altered by your mood (energy, productivity, relationships, rest)?
+  - Purpose: Understand short- and long-term consequences of disruption.
+
+
+**3) Past methods & experience**
+*(Purpose: Learn about previous attempts and obstacles to sustaining habits when mood varies.)*
+- Have you tried tracking mood or habits (on paper or with an app)? Which parts worked, and which didn’t?
+  - Purpose: Identify effective elements and pain points from experience.
+- What made consistency difficult (time, forgetting, friction when writing, feeling judged, little immediate value, privacy)?
+  - Purpose: Pinpoint barriers that lead to drop-off.
+- When you lost a habit for a few days, what—if anything—helped you get back on track?
+  - Purpose: Elicit recovery strategies and potential intervention points.
+
+**4) Expectations & Opportunities**
+*(Purpose: Identify criteria for a useful solution without steering toward specific answers.)*
+- If there were a quick way to log your day, what should you be able to do in under 30 seconds so you don’t lose momentum on a habit?
+  - Purpose: Define minimum viable actions for on-the-go use.
+- What kinds of reminders would feel timely without being intrusive (time of day, frequency, context)?
+  - Purpose: Discover engagement patterns that respect attention.
+- When reviewing your history, what would help you decide what to do (patterns by hour/day, links between activities and mood, triggering events)?
+  - Purpose: Specify feedback formats that support decision-making.
+- What control and privacy considerations would make you trust and use a tool like this consistently?
+  - Purpose: Determine non-negotiables for adoption and retention.
+
+**5) Closing**
+*(Purpose: Capture anything missing and invite future participation.)*
+- Is there anything important about how your mood affects your habits that we haven’t covered?
+  - Purpose: Surface overlooked insights or edge cases.
+- If we build a prototype, would you be willing to test it and tell us whether it helps you sustain your habits when your mood changes?
+  - Purpose: Recruit potential testers for iterative validation.
+
 
 ---
 
