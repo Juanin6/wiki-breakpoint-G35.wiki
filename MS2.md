@@ -268,7 +268,7 @@ Idea: “Imagine an app to reserve nearby private spaces by the hour on or aroun
 - **Summary:** [Short summary]
 
 ### Interview 2 (Juan David Duarte Yara | j.duartey)
-- **Audio/Transcript:** [Link] (https://drive.google.com/drive/folders/19N8FdTBsXXPvyxY1mR1mcZu-HWRD8O2r?usp=sharing)
+- **Audio/Transcript:** [Link](https://drive.google.com/drive/folders/19N8FdTBsXXPvyxY1mR1mcZu-HWRD8O2r?usp=sharing)
 - **Summary:** [Short summary] 
 
 ### Interview 3
