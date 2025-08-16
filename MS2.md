@@ -430,7 +430,3 @@ Describe the brainstorming process and the solutions derived from it. Detail the
 - **Evidence of contribution from all team members:**
   - [Explanation or links]
 
----
-
-## 8. Additional Notes / Observations
-Any other relevant information.
