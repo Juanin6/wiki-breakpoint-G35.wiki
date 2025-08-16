@@ -334,7 +334,7 @@ For personal moments, he has tried motels but finds them inconvenient, and menti
 
 ### Interview 5 (Alejandro Lancheros | a.lancherosd)
 - **Audio:** [Link](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/interview_files/INTERVIEW%20%235.mp4)
-- **Transcript:** [Link](https://github.com/Juanin6/wiki-breakpoint-G35/edit/main/interview_files/interview%20Transcript%20%235.txt)
+- **Transcript:** [Link](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/interview_files/Interview%20Transcript%20%235.txt)
 - **Summary:** [Short summary]
 
 ### Interview 6 (Juanita Gil | j.gila2)
