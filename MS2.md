@@ -404,6 +404,7 @@ Include at least 2 journey maps with images, photos, or sketches. The journey ma
 
 - **Journey Map 1 - Interview 5 Hourly Rental Room & Social Network for exchanging items:** 
 Valentina’s journey reflects the challenges of finding spaces and resources at university: she often feels uncertain due to limited availability, faces slow responses when searching for alternatives, and struggles with trust and coordination issues when arranging exchanges. Although these pain points create frustration, the experience can end in satisfaction when successful. The main opportunity lies in creating a centralized and reliable platform with verified profiles, transparent pricing, and efficient scheduling to make the process faster, safer, and more trustworthy.
+[link](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/journey_maps/Journey%20Map%20-%20Interview%203%20-%20Hourly%20Rental%20Room%20%26%20Social%20Network%20for%20exchanging%20items.png)
 
 <img width="1163" height="587" alt="image" src="https://github.com/user-attachments/assets/3e5022cd-3425-4a6f-808e-12708b3d4084" />
 
