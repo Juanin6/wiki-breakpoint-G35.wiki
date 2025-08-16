@@ -493,8 +493,34 @@ As a final plan we list the principal requirments of application:
 
 
 - **Derived solutions:**
-  - Solution 1: [Description, link to situations/interviews/journey maps]
-  - Solution 2: [Description, link to situations/interviews/journey maps]
+  - Solution 1 – Daily Mood & Habit Tracker
+
+This solution is a centralized platform where students can find and book private rooms by the hour for studying, resting, or meetings, while also enabling item exchanges within the campus community. The app shows real-time availability, offers filters like proximity, noise level, or price, and ensures trust through verified profiles, ratings, and reviews. For item exchanges, the platform allows students to post, search, and coordinate safely, replacing the inefficiency of informal WhatsApp groups. By combining convenience, transparency, and safety, this solution directly tackles the current pain points: lack of suitable spaces, slow coordination, and the absence of a reliable system for sharing resources.
+
+Interviews:
+
+- Interview 1: [Link](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/interview_files/INTERVIEW%20%231.MP3)
+- Interview 2: [Link](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/interview_files/INTERVIEW%20%232.mp3)
+- Interview 3: [Link](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/interview_files/INTERVIEW%20%233.mp4)
+
+Journey map:
+
+- [link](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/journey_maps/Journey%20Map%20-%20Interview%203%20-%20Hourly%20Rental%20Room%20%26%20Social%20Network%20for%20exchanging%20items.png)
+
+
+  - Solution 2 - Daily Mood & Habit Tracker:
+The proposed solution is a lightweight app that allows users to quickly log their mood and daily habits in less than 30 seconds. Instead of relying on long forms, the app uses emojis and simple checklists to reduce friction and prevent drop-off. It provides weekly summaries and personalized insights, helping users understand how their habits and moods are connected. Subtle reminders and optional integration with wearables (such as smartwatch stress or sleep detection) make the process more automatic, supporting consistency over time. This solution addresses the main barrier identified in interviews: forgetfulness and the difficulty of sustaining a routine without clear feedback.
+
+Interviews:
+
+- Interview 4: [Link](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/interview_files/INTERVIEW%20%234.m4a)
+- Interview 5: [Link](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/interview_files/INTERVIEW%20%235.mp4)
+- Interview 6: [Link](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/interview_files/INTERVIEW%20%236.m4a)
+
+Journey map:
+
+- [link](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/journey_maps/Journey%20Map%20-%20Interview%206%20-%20Daily%20mood%20Habit%20Tracker.png)
+
 
 ---
 
