@@ -361,13 +361,13 @@ For each interview, identify 4 complete situations using the "What", "How", "Why
 | 4. Interest in an hourly-room app with trust features | Rates the idea 8–9/10 and would pay COP 10–20k/hour; asks for ratings/verification. | Would use an app with filters (silence, proximity, cleanliness, Wi-Fi) and clear policies. | Wants a guaranteed nearby, safe, quiet space; main challenge is matching supply and building trust. | Student (seeker); hosts (space providers: students/local businesses); marketplace operator. |
 
 
-### Interview 3 – [Name]
+### Interview 3 – (Jose David Martinez | Hourly Rental Room )
 | Situation | What? | How? | Why? | Who? |
 |-----------|-------|------|------|------|
-| 1 |  |  |  |  |
-| 2 |  |  |  |  |
-| 3 |  |  |  |  |
-| 4 |  |  |  |  |
+| 1. Looking for quiet spaces to rest or study | Valentina looks for calm, private, and comfortable spots at the university to rest at the beginning of the term or study towards the end. | She wanders around campus searching for free spaces, adapting when places are noisy or crowded. | Her schedule leaves breaks scattered, and she needs them either to recharge or to work. | Valentina (20, Biomedical Engineering, 6th semester), other students competing for spaces. |
+| 2. Needing study resources not available | With her study group, Valentina wanted to borrow a textbook for an exam, but all copies in the library were taken. | She feels stressed and disappointed when resources are unavailable. | She needs the book to prepare effectively, but the library has limited copies. | Valentina, her study group, and the larger class cohort. |
+| 3. Exchanging or storing personal items | She often needs to store or exchange things like gym clothes or personal objects. | She relies on WhatsApp groups or friends, but coordination is slow and unreliable. | She wants practical solutions to avoid carrying unnecessary items all day. | Valentina, classmates, peers in WhatsApp groups. |
+| 4. Trust and willingness to pay | Valentina would use a service if it provided spaces or items with reviews, photos, and student verification. | She describes her needs carefully, prioritizing safety, credibility, and fairness. | She wants to ensure reliability and balance between cost and quality before using the service. | Valentina (as cautious user), potential service providers (students, platforms). |
 
 ### Interview 4 – (Alejandro Cataño Cardona | Daily Mood & Habit Tracker)
 | Situation | What? | How? | Why? | Who? |
