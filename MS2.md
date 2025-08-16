@@ -328,7 +328,7 @@ Idea: “Imagine an app to reserve nearby private spaces by the hour on or aroun
 - **Summary:** [Short summary]
 Alejandro Cataño Cardona
 ### Interview 5 (Alejandro Lancheros | a.lancherosd)
-- **Audio/Transcript:** [Link] (https://drive.google.com/drive/folders/1hB98szFNHxpe6IrcLgLg_oU0P6IT3sac?usp=sharing)
+- **Audio/Transcript:** [Link](https://drive.google.com/drive/folders/1hB98szFNHxpe6IrcLgLg_oU0P6IT3sac?usp=sharing)
 - **Summary:** [Short summary]
 
 ### Interview 6 (Juanita Gil | j.gila2)
