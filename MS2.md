@@ -325,7 +325,7 @@ For personal moments, he has tried motels but finds them inconvenient, and menti
 
 ### Interview 3 (Jose David Martinez | jd.martinezo1)
 - **Audio:** [Link](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/interview_files/INTERVIEW%20%233.mp4)
-- **Transcript:** [Link](https://github.com/Juanin6/wiki-breakpoint-G35/edit/main/interview_files/interview%20Transcript%20%233.txt)
+- **Transcript:** [Link](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/interview_files/Interview%20Transcript%20%233.txt)
 - **Summary:** Valentina, a Biomedical Engineering student, mentioned that at university she often needs spaces or objects that are not always available, such as books or gym clothes. She uses WhatsApp to get them but finds it inefficient. She values comfort, quietness, privacy, and reasonable prices. She believes the current system is not effective and would like to have a safe and fast platform to access spaces and objects.
 
 ### Interview 4 (Alejandro Cataño Cardona | a.catano)
