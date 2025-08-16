@@ -368,13 +368,13 @@ For each interview, identify 4 complete situations using the "What", "How", "Why
 | 3 |  |  |  |  |
 | 4 |  |  |  |  |
 
-### Interview 4 – [Name]
+### Interview 4 – (Alejandro Cataño Cardona | Daily Mood & Habit Tracker)
 | Situation | What? | How? | Why? | Who? |
 |-----------|-------|------|------|------|
-| 1 |  |  |  |  |
-| 2 |  |  |  |  |
-| 3 |  |  |  |  |
-| 4 |  |  |  |  |
+| 1. Forgetting to log habits and moods | She often forgets to enter data in apps or journals, even with reminders. | Tried a habit tracker app and a bullet journal but abandoned both. | Consistency is hard because logging is not part of her routine. | Interviewee (user), habit tracker apps (tools). |
+| 2. Tracking emotions linked to menstrual cycle | She values tracking moods to anticipate sensitivity before her period. | Mentally notes her feelings and symptoms without structured tracking. | Helps her understand emotional changes and prepare better. | Interviewee (user), potential mood-tracking app. |
+| 3. Building flossing habit | She is trying to floss every night. | Places floss in a visible spot to remind herself. | Physical cues help maintain habits better than digital reminders. | Interviewee (user), dental health routines. |
+| 4. Desire for automated tracking via wearables | She imagines an app connected to smartwatch sensors to measure stress. | Envisions automation (alarms + stress detection via cortisol or heart rate). | Automation would remove the effort of manual logging and improve consistency. | Interviewee (user), wearable devices, future app developers. |
 
 ### Interview 5 – [Name]
 | Situation | What? | How? | Why? | Who? |
