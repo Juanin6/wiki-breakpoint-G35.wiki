@@ -335,7 +335,7 @@ For personal moments, he has tried motels but finds them inconvenient, and menti
 ### Interview 5 (Alejandro Lancheros | a.lancherosd)
 - **Audio:** [Link](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/interview_files/INTERVIEW%20%235.mp4)
 - **Transcript:** [Link](https://github.com/Juanin6/wiki-breakpoint-G35/edit/main/interview_files/interview%20Transcript%20%235.txt)
-- **Summary:** [Short summary]
+- **Summary:** Andrés explained that his days vary between attending classes, working from home, or going to the office, but he generally spends most of his time on the computer. He uses Notion to organize his activities and, while he does not see mood tracking as essential, he believes it could be useful to observe patterns over time. He is currently trying to read more but does not record this habit; in the past, he tried a habit-tracking app at someone else’s suggestion but eventually stopped using it. He identified difficulty in maintaining habits and lack of motivation as main obstacles to consistent tracking. For him, an ideal app should be simple, provide analytics or personalized insights about his moods, and include non-intrusive reminders or techniques to encourage habit-building. Finally, he expressed interest in participating in early testing of the app.
 
 ### Interview 6 (Juanita Gil | j.gila2)
 - **Audio:** [Link](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/interview_files/INTERVIEW%20%236.m4a)
