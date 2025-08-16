@@ -384,10 +384,10 @@ For each interview, identify 4 complete situations using the "What", "How", "Why
 ### Interview 5 – (Alejandro Lancheros Duarte | Daily Mood & Habit Tracker)
 | Situation | What? | How? | Why? | Who? |
 |-----------|-------|------|------|------|
-| 1. Daily routine and main activities | Andrés divides his time between university classes, working from home, and sometimes going to the office. |He spends most of his time on the computer, either studying or working.  | His activities are mostly digital, requiring organization and focus. | Andrés (student and worker), possibly classmates and coworkers. |
-| 2 |  |  |  |  |
-| 3 |  |  |  |  |
-| 4 |  |  |  |  |
+| 1. Daily routine and main activities | Andrés divides his time between university classes, working from home, and sometimes going to the office. |He spends most of his time on the computer, either studying or working.  | His activities are mostly digital, requiring organization and focus. | Andrés student and worker, possibly classmates or coworkers. |
+| 2. Using tools to organize activities |He uses Notion to plan and manage his tasks.  | Registers tasks digitally and organizes information in Notion. | He needs a clear structure to balance work, studies, and personal goals.  | Andrés, indirectly his work team or study group. |
+| 3. Mood and emotional tracking | He hasn’t consistently tracked his mood but finds value in looking at emotions over time. | Would prefer seeing summaries/analytics instead of day-to-day emotions. | He wants a broader understanding of his emotional patterns to gain insights. |  Andrés as main user, possibly app/platform providing the service.|
+| 4. Visualization preferences | Likes charts, summaries, and personalized recommendations. | Values personalization most, since mood and habits are subjective. | He wants recommendations tailored to his personal situation. | Andrés, app providing analytics. |
 
 ### Interview 6 – [Juanita Gil]
 | Situation | What? | How? | Why? | Who? |
