@@ -313,7 +313,9 @@ Idea: “Imagine an app to reserve nearby private spaces by the hour on or aroun
 
 ### Interview 1 (Juan Nicolas Suarez | Jn.suarez)
 - **Audio/Transcript:** [Link](https://drive.google.com/drive/folders/1uV-wFxc0amxZzfU2f23aw97iymfWklbO?usp=drive_link)
-- **Summary:** [Short summary]
+- **Summary:** Santiago is a 20-year-old systems engineering student in his 7th semester. He spends his breaks either doing assignments, playing video games, or occasionally napping when he feels too tired. For rest, he uses the library’s blue chairs, which are uncomfortable but the only available option on campus. He hasn’t actively looked for private rooms to study or rest, though he recognizes their potential value for students who pull all-nighters.
+
+For personal moments, he has tried motels but finds them inconvenient, and mentioned the “Motel Andes” WhatsApp group, which is unreliable since availability depends on others’ schedules. He suggested that an app showing real-time availability of private spaces would be much more useful, and confirmed he would be willing to pay for such a service.
 
 
 ### Interview 2 (Juan David Duarte Yara | j.duartey)
