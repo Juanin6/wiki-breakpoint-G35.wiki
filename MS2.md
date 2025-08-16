@@ -361,7 +361,7 @@ For each interview, identify 4 complete situations using the "What", "How", "Why
 | 4. Interest in an hourly-room app with trust features | Rates the idea 8–9/10 and would pay COP 10–20k/hour; asks for ratings/verification. | Would use an app with filters (silence, proximity, cleanliness, Wi-Fi) and clear policies. | Wants a guaranteed nearby, safe, quiet space; main challenge is matching supply and building trust. | Student (seeker); hosts (space providers: students/local businesses); marketplace operator. |
 
 
-### Interview 3 – (Jose David Martinez | Hourly Rental Room )
+### Interview 3 – (Jose David Martinez | Hourly Rental Room & Social Network for exchanging items)
 | Situation | What? | How? | Why? | Who? |
 |-----------|-------|------|------|------|
 | 1. Looking for quiet spaces to rest or study | Valentina looks for calm, private, and comfortable spots at the university to rest at the beginning of the term or study towards the end. | She wanders around campus searching for free spaces, adapting when places are noisy or crowded. | Her schedule leaves breaks scattered, and she needs them either to recharge or to work. | Valentina (20, Biomedical Engineering, 6th semester), other students competing for spaces. |
