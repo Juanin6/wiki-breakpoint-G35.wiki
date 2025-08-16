@@ -493,6 +493,7 @@ As a final plan we list the principal requirments of application:
 
 
 - **Derived solutions:**
+
 **Solution 1 – Daily Mood & Habit Tracker**
 
 This solution is a centralized platform where students can find and book private rooms by the hour for studying, resting, or meetings, while also enabling item exchanges within the campus community. The app shows real-time availability, offers filters like proximity, noise level, or price, and ensures trust through verified profiles, ratings, and reviews. For item exchanges, the platform allows students to post, search, and coordinate safely, replacing the inefficiency of informal WhatsApp groups. By combining convenience, transparency, and safety, this solution directly tackles the current pain points: lack of suitable spaces, slow coordination, and the absence of a reliable system for sharing resources.
