@@ -7,8 +7,8 @@
 * App that connects people who need help with everyday tasks to nearby individuals offering their skills and services.
 
 ---
-[2. Interview Structures](Interview Structures)
-## 2. Interview Structures
+
+## [2. Interview Structures](InterviewStructures)
 
 ### Interview 1 – [Juan Nicolas Suarez]
 **Interview Structure – University Students Reserving Private Rooms**
