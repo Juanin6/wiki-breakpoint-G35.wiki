@@ -384,14 +384,12 @@ For each interview, identify 4 complete situations using the "What", "How", "Why
 | 4 |  |  |  |  |
 
 ### Interview 6 – [Juanita Gil]
-
 | Situation | What? | How? | Why? | Who? |
 | --------- | ----- | ---- | ---- | ---- |
 | 1         | At night he intends to sleep early but ends up on his phone (TikTok). | Gets distracted and delays bedtime; attention captured by endless scrolling.                                    | The phone is his main distraction; content keeps him engaged past his planned sleep time.      | Male interviewee, young adult who values 8h sleep and discipline. |
 | 2         | A packed day disrupts his lunchtime routine.                          | Feels grumpy and in a bad mood after missing lunch at the usual time.                                           | Morning work, then classes, then waiting for his girlfriend reduced control over his schedule. | Same interviewee; works/studies with tight daily commitments.     |
 | 3         | He tried a mood-tracking app and then abandoned it.                   | Logged moods with “faces” at first, but forgot after a few days; once he skips twice, the habit “chain” breaks. | Competing apps (e.g., TikTok) overshadow the mood app; unclear perceived utility of the log.   | Same interviewee; prefers simple, low-effort routines.            |
 | 4         | He organizes tasks with iPad notes and iPhone Reminders.              | Sets high-priority reminders a day/hour before; silent, persistent notifications effectively prompt action.     | Wants to avoid forgetting and prefers quick interactions (<30s) and a checklist approach.      | Same interviewee; diligent when nudged by visible reminders.      |
-
 
 ---
 
