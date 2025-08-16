@@ -300,14 +300,7 @@ For each interview, identify 4 complete situations using the "What", "How", "Why
 | 3. Difficulty finding private spaces for personal use | Santiago has tried to find private spaces for being alone with a partner. | He sometimes tries motels or similar places, but it’s complicated to arrange. | It’s hard to find such places near the university, and availability depends on the other person offering, not his needs. | Santiago, potential partners, informal networks (e.g., Motel Andes WhatsApp group). |
 | 4.Interest in a more efficient reservation system | Santiago would like a faster way to find available private spaces. | He imagines a website or app showing real-time offers and availability. | Current system (word-of-mouth or WhatsApp groups) is inefficient — offers appear when others decide, not when he needs them. | Santiago (as user), space providers (could be students, local businesses) or airbnbs. |
 
-### Interview 2 – [Name]
-| Situation | What? | How? | Why? | Who? |
-|-----------|-------|------|------|------|
-| 1 |  |  |  |  |
-| 2 |  |  |  |  |
-| 3 |  |  |  |  |
-| 4 |  |  |  |  |
-
+### Interview 2 – (Juan David Duarte | Hourly Rental Room )
 | Situation | What? | How? | Why? | Who? |
 |-----------|-------|------|------|------|
 | 1. Long gaps with no suitable place | He has 6–7 hour gaps between classes and needs a spot to rest or study. | He looks around TX and near the libraries; takes any seat he finds, but it’s often crowded or noisy. | His schedule creates long dead time; it hurts rest, focus, and productivity. | Nicolás; campus libraries and open areas. |
@@ -315,9 +308,6 @@ For each interview, identify 4 complete situations using the "What", "How", "Why
 | 3. Lack of lunch seating at peak hours | From 12–2 pm there are almost no seats to eat. | Walks around searching for a place; often can’t find one. | High demand and insufficient seating; impacts comfort and efficient use of time. | Nicolás; other students; cafeterias/commons. |
 | 4. Interest in an hourly-room app with trust features | Rates the idea 8–9/10 and would pay COP 10–20k/hour; asks for ratings/verification. | Would use an app with filters (silence, proximity, cleanliness, Wi-Fi) and clear policies. | Wants a guaranteed nearby, safe, quiet space; main challenge is matching supply and building trust. | Nicolás (user); space providers (students/local businesses); the platform/app. |
 
-</body></html><!--EndFragment-->
-</body>
-</html>
 
 ### Interview 3 – [Name]
 | Situation | What? | How? | Why? | Who? |
