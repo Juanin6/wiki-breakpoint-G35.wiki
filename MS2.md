@@ -430,4 +430,5 @@ Describe the brainstorming process and the solutions derived from it. Detail the
   - [Explanation based on brainstorming]
 - **Evidence of contribution from all team members:**
   - [Explanation or links]
+- **Video most important parts of each interview:** [Link to video](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/best-part-interviews.mp3)
 
