@@ -308,6 +308,17 @@ For each interview, identify 4 complete situations using the "What", "How", "Why
 | 3 |  |  |  |  |
 | 4 |  |  |  |  |
 
+| Situation | What? | How? | Why? | Who? |
+|-----------|-------|------|------|------|
+| 1. Long gaps with no suitable place | He has 6–7 hour gaps between classes and needs a spot to rest or study. | He looks around TX and near the libraries; takes any seat he finds, but it’s often crowded or noisy. | His schedule creates long dead time; it hurts rest, focus, and productivity. | Nicolás; campus libraries and open areas. |
+| 2. Important meeting without a private space | Today he needed a quiet/private place for a meeting and couldn’t find one. | Checked TX and areas near the library; available spots were too noisy. | Meetings require privacy and silence; scarcity creates stress and opportunity cost. | Nicolás; campus infrastructure. |
+| 3. Lack of lunch seating at peak hours | From 12–2 pm there are almost no seats to eat. | Walks around searching for a place; often can’t find one. | High demand and insufficient seating; impacts comfort and efficient use of time. | Nicolás; other students; cafeterias/commons. |
+| 4. Interest in an hourly-room app with trust features | Rates the idea 8–9/10 and would pay COP 10–20k/hour; asks for ratings/verification. | Would use an app with filters (silence, proximity, cleanliness, Wi-Fi) and clear policies. | Wants a guaranteed nearby, safe, quiet space; main challenge is matching supply and building trust. | Nicolás (user); space providers (students/local businesses); the platform/app. |
+
+</body></html><!--EndFragment-->
+</body>
+</html>
+
 ### Interview 3 – [Name]
 | Situation | What? | How? | Why? | Who? |
 |-----------|-------|------|------|------|
