@@ -7,8 +7,8 @@
 * App that connects people who need help with everyday tasks to nearby individuals offering their skills and services.
 
 ---
-
-## [2. Interview Structures](InterviewStructures)
+[2. Interview Structures](InterviewStructures)
+## 2. Interview Structures
 
 ### Interview 1 – [Juan Nicolas Suarez]
 **Interview Structure – University Students Reserving Private Rooms**
@@ -310,32 +310,38 @@ Idea: “Imagine an app to reserve nearby private spaces by the hour on or aroun
 
 ## 3. Interview Summaries
 - **Audio summary (max 5 minutes):** [Link to audio]
-
+https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/interview_files/INTERVIEW%20%231.MP3
 ### Interview 1 (Juan Nicolas Suarez | Jn.suarez)
-- **Audio/Transcript:** [Link](https://drive.google.com/drive/folders/1uV-wFxc0amxZzfU2f23aw97iymfWklbO?usp=drive_link)
+- **Audio:** [Link](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/interview_files/INTERVIEW%20%231.MP3)
+- **Transcript:** [Link](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/interview_files/Interview%20Transcript%20%231.txt)
 - **Summary:** Santiago is a 20-year-old systems engineering student in his 7th semester. He spends his breaks either doing assignments, playing video games, or occasionally napping when he feels too tired. For rest, he uses the library’s blue chairs, which are uncomfortable but the only available option on campus. He hasn’t actively looked for private rooms to study or rest, though he recognizes their potential value for students who pull all-nighters.
 
 For personal moments, he has tried motels but finds them inconvenient, and mentioned the “Motel Andes” WhatsApp group, which is unreliable since availability depends on others’ schedules. He suggested that an app showing real-time availability of private spaces would be much more useful, and confirmed he would be willing to pay for such a service.
 
 
 ### Interview 2 (Juan David Duarte Yara | j.duartey)
-- **Audio/Transcript:** [Link](https://drive.google.com/drive/folders/19N8FdTBsXXPvyxY1mR1mcZu-HWRD8O2r?usp=sharing)
+- **Audio:** [Link](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/interview_files/INTERVIEW%20%232.mp3)
+- **Transcript:** [Link](https://github.com/Juanin6/wiki-breakpoint-G35/edit/main/interview_files/interview%20Transcript%20%232.txt)
 - **Summary:** Nicolas reports recurring campus issues: **6–7 hour gaps** between classes without suitable places to **rest or study**, **scarce seating** at lunchtime, and **difficulty finding private, quiet spaces**. He usually searches around **TX** and near the **Economics/LML libraries**; libraries work for studying but not for meetings, and other areas tend to be **noisy**. This happens **3–4 times per week** and affects **rest, focus, and productivity**. His **must-haves** are **proximity**, **quiet**, and **comfort**. He rates the proposed hourly-room app **8–9/10** and would pay **COP 10–20k/hour** (more with better amenities). He wants **ratings/verification** for trust. Main challenge: **reliably matching supply** and ensuring **safety/cleanliness**. 
 
 ### Interview 3 (Jose David Martinez | jd.martinezo1)
-- **Audio/Transcript:** [Link](https://drive.google.com/drive/folders/1uV-wFxc0amxZzfU2f23aw97iymfWklbO?usp=drive_link)
+- **Audio:** [Link](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/interview_files/INTERVIEW%20%233.mp4)
+- **Transcript:** [Link](https://github.com/Juanin6/wiki-breakpoint-G35/edit/main/interview_files/interview%20Transcript%20%233.txt)
 - **Summary:** Valentina, a Biomedical Engineering student, mentioned that at university she often needs spaces or objects that are not always available, such as books or gym clothes. She uses WhatsApp to get them but finds it inefficient. She values comfort, quietness, privacy, and reasonable prices. She believes the current system is not effective and would like to have a safe and fast platform to access spaces and objects.
 
 ### Interview 4 (Alejandro Cataño Cardona | a.catano)
-- **Audio/Transcript:** [Link](https://drive.google.com/drive/folders/1uV-wFxc0amxZzfU2f23aw97iymfWklbO?usp=drive_link)
+- **Audio:** [Link](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/interview_files/INTERVIEW%20%234.m4a)
+- **Transcript:** [Link](https://github.com/Juanin6/wiki-breakpoint-G35/edit/main/interview_files/interview%20Transcript%20%234.txt)
 - **Summary:** The interviewee follows a light daily routine—waking up around 9 a.m., going to the gym, doing household chores, and spending time with friends. She has tried digital tools like habit trackers and reminders, as well as a bullet journal, but struggles with consistency and often forgets to log entries. Tracking mood is important for her, especially to anticipate sensitivity during her menstrual cycle, yet she admits it’s hard to sustain the practice. To build habits, she relies more on real-world cues (e.g., placing floss in sight to remind herself to use it) rather than apps. Her main barrier is forgetfulness, not motivation, which makes consistency difficult. She imagines an ideal solution that integrates with wearables (e.g., smartwatch sensors to detect stress), provides automated reminders, and combines charts, weekly summaries, and actionable tips to reinforce progress. She is open to testing a prototype that simplifies daily mood and habit tracking 
+
 ### Interview 5 (Alejandro Lancheros | a.lancherosd)
-- **Audio/Transcript:** [Link](https://drive.google.com/drive/folders/1hB98szFNHxpe6IrcLgLg_oU0P6IT3sac?usp=sharing)
+- **Audio:** [Link](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/interview_files/INTERVIEW%20%235.mp4)
+- **Transcript:** [Link](https://github.com/Juanin6/wiki-breakpoint-G35/edit/main/interview_files/interview%20Transcript%20%235.txt)
 - **Summary:** [Short summary]
 
 ### Interview 6 (Juanita Gil | j.gila2)
-- **Audio:** [Follow this Link](https://drive.google.com/file/d/1QTp1e_abPAOUVsuSr7o2HnjiVJ8NvoCB/view?usp=drive_link)
-- **Transcript** [Follow this Link](https://drive.google.com/file/d/1nT6zL73FZ-EnUaQwGmQhbuWN3vCqYS-b/view?usp=sharing)
+- **Audio:** [Link](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/interview_files/INTERVIEW%20%236.m4a)
+- **Transcript:** [Link](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/interview_files/Interview%20Transcript%20%236.pdf)
 - **Summary:** The interviewee aims for a health-oriented routine—8 hours of sleep, early wake-up, lunch on time—avoids late nights and vices, goes to the gym, and keeps his environment organized. His main barrier is his phone (especially TikTok), which derails bedtime and distracts from habit/mood tracking. He organizes tasks on an iPad and uses iPhone Reminders with advance alerts; persistent, silent notifications work well.
 He tried a mood app (emoji-based) but abandoned it due to forgetting and competing apps. He sees some retrospective value in mood logs but believes discipline matters more than mood; missing a habit more than twice “breaks the chain.” Real-world cues (fatigue on stairs, tighter clothes) prompted him to return to healthy habits more than digital tools.
 His ideal solution is a sub-30-second end-of-day checklist that tallies kept habits, supported by timely, unobtrusive reminders. He’s willing to test a prototype that helps sustain his habits when mood fluctuates.
