@@ -510,6 +510,7 @@ Journey map:
 
 
 **Solution 2 - Daily Mood & Habit Tracker:**
+
 The proposed solution is a lightweight app that allows users to quickly log their mood and daily habits in less than 30 seconds. Instead of relying on long forms, the app uses emojis and simple checklists to reduce friction and prevent drop-off. It provides weekly summaries and personalized insights, helping users understand how their habits and moods are connected. Subtle reminders and optional integration with wearables (such as smartwatch stress or sleep detection) make the process more automatic, supporting consistency over time. This solution addresses the main barrier identified in interviews: forgetfulness and the difficulty of sustaining a routine without clear feedback.
 
 Interviews:
