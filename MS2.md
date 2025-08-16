@@ -308,8 +308,7 @@ Idea: “Imagine an app to reserve nearby private spaces by the hour on or aroun
 ---
 
 ## 3. Interview Summaries
-- **Audio summary (max 5 minutes):** [Link to audio]
-https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/interview_files/INTERVIEW%20%231.MP3
+
 ### Interview 1 (Juan Nicolas Suarez | Jn.suarez)
 - **Audio:** [Link](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/interview_files/INTERVIEW%20%231.MP3)
 - **Transcript:** [Link](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/interview_files/Interview%20Transcript%20%231.txt)
