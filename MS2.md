@@ -421,7 +421,7 @@ This journey map follows a young adult male aiming to keep an 8-hour sleep routi
 Describe the brainstorming process and the solutions derived from it. Detail the procedure followed to arrive at the solutions.
 
 - **Process description:**
-  ### 1. Empathize
+### 1. Empathize
 
 As a group, we decided to focus on two main topics: Daily Mood & Habit Tracker and Hourly Rental Room & Social Network. Three team members conducted interviews with three different individuals, asking them about issues related to these core themes. The results obtained were:
 
@@ -431,7 +431,7 @@ Students want to maintain healthy routines but face forgetfulness, inconsistency
  **Hourly Rental Room & Social Network (3 interviews):**
 Students need quiet, private, and accessible spaces between classes, and a reliable way to exchange items. Current systems (library chairs, WhatsApp groups) are insufficient and inefficient.
 
-  ### 2. Define
+### 2. Define
 
 Afterwards, we focused on analyzing these interviews in detail and identifying the key problems that people expressed. The goal was to start recognizing the issues before thinking about any potential solutions.
 
@@ -448,7 +448,7 @@ Plan of "How Might We questions":
 - How might we provide students with reliable, accessible spaces exactly when they need them?
 - How might we enable safe and practical item exchanges within the university community?
 
-  ### 3. Ideate
+### 3. Ideate
 
 For the ideation stage, as we learned, we moved from exaggerated or extreme solutions toward those that made more sense. This process was carried out in a way that ensured all team members were aware of the proposed solutions, the decisions made, and the reasoning behind those decisions.
 
@@ -460,7 +460,7 @@ Room/Network: real-time availability platform, simple booking flow, trust system
 
 After dot-voting and clustering, we prioritized the most desirable and feasible solutions.
 
-  ### 4. Prototype
+### 4. Prototype
 
 In the Prototype phase, our ideas from are turned into low-cost representations to simulate how the solution would work. The goal is not to build the final product but to make the concept tangible, test core features with users, and quickly learn what works or needs improvement through iterative cycles of build–test–refine.
 
@@ -470,7 +470,7 @@ Room/Network: low-fidelity screens with search bar, filters (quiet, proximity, p
 
 At the end, we create a figma model which shows in a good way our thinking about the possible solution. [Figma](https://www.figma.com/proto/DUOtam7reHx6HiTtULKzfA/Airbnb-%C2%B7-Mobile-App-UI-Kit---Design-System-%C2%B7-Free--Community-?node-id=2025-2537&t=u2I3Ab5VVMy3Ir8F-0&scaling=scale-down&content-scaling=fixed&page-id=1469%3A64127&starting-point-node-id=16502%3A1583&show-proto-sidebar=1)
 
-  ### 5. Test
+### 5. Test
 
 We asked to some people in irder to test our first figma, the most value opinion was:
 
