@@ -313,7 +313,8 @@ Idea: “Imagine an app to reserve nearby private spaces by the hour on or aroun
 
 ### Interview 1 (Juan Nicolas Suarez | Jn.suarez)
 - **Audio/Transcript:** [Link](https://drive.google.com/drive/folders/1uV-wFxc0amxZzfU2f23aw97iymfWklbO?usp=drive_link)
-- **Summary:** [Short summary]
+- **Summary:** Nicolas reports recurring campus issues: **6–7 hour gaps** between classes without suitable places to **rest or study**, **scarce seating** at lunchtime, and **difficulty finding private, quiet spaces**. He usually searches around **TX** and near the **Economics/LML libraries**; libraries work for studying but not for meetings, and other areas tend to be **noisy**. This happens **3–4 times per week** and affects **rest, focus, and productivity**. His **must-haves** are **proximity**, **quiet**, and **comfort**. He rates the proposed hourly-room app **8–9/10** and would pay **COP 10–20k/hour** (more with better amenities). He wants **ratings/verification** for trust. Main challenge: **reliably matching supply** and ensuring **safety/cleanliness**.
+
 
 ### Interview 2 (Juan David Duarte Yara | j.duartey)
 - **Audio/Transcript:** [Link](https://drive.google.com/drive/folders/19N8FdTBsXXPvyxY1mR1mcZu-HWRD8O2r?usp=sharing)
