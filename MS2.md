@@ -468,7 +468,7 @@ Mood Tracker: wireframes with single-tap mood entry, optional notes, daily habit
 
 Room/Network: low-fidelity screens with search bar, filters (quiet, proximity, price), one-step booking, and item exchange board with user ratings.
 
-at the end, we create a figma model which representate in a good way our thinking about the posible solution. [Figma](https://www.figma.com/proto/DUOtam7reHx6HiTtULKzfA/Airbnb-%C2%B7-Mobile-App-UI-Kit---Design-System-%C2%B7-Free--Community-?node-id=2025-2537&t=u2I3Ab5VVMy3Ir8F-0&scaling=scale-down&content-scaling=fixed&page-id=1469%3A64127&starting-point-node-id=16502%3A1583&show-proto-sidebar=1)
+At the end, we create a figma model which shows in a good way our thinking about the possible solution. [Figma](https://www.figma.com/proto/DUOtam7reHx6HiTtULKzfA/Airbnb-%C2%B7-Mobile-App-UI-Kit---Design-System-%C2%B7-Free--Community-?node-id=2025-2537&t=u2I3Ab5VVMy3Ir8F-0&scaling=scale-down&content-scaling=fixed&page-id=1469%3A64127&starting-point-node-id=16502%3A1583&show-proto-sidebar=1)
 
   ### 5. Test
 
@@ -489,7 +489,7 @@ As a final plan we list the principal requirments of application:
 6. List rentals
 7. Filter by price
 8. View landlord/host details
-9. List reviewa
+9. List reviews
 
 
 - **Derived solutions:**
