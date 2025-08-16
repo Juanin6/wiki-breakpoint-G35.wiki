@@ -71,7 +71,7 @@
 - Consent to record the interview.
   - Purpose: Request permission to record, explain anonymization and goal.
 
-**1) Profile & context** — 2:00
+**1) Profile & context**
 - What’s your age, program/major, and semester?
   - Purpose: Basic segmentation.
 - Between classes, how do you usually use your free time? (study/nap/calls/meetings)
