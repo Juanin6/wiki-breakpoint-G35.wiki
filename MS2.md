@@ -405,9 +405,9 @@ Include at least 2 journey maps with images, photos, or sketches. The journey ma
 - **Journey Map 1:** [link](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/journey_maps/Journey%20Map%20-%20Interview%206%20-%20Daily%20mood%20Habit%20Tracker.png)
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/7e766582-c922-45b4-aef6-9d659266bfc9" />
 
-- **Journey Map 2:**
-  - [Image or description]
-  - Interviews referenced: [#3, #4, etc.]
+- **Journey Map 2 - Interview 6 Daily mood and Habit tracker:**
+This journey map follows a young adult male aiming to keep an 8-hour sleep routine, eat on time, and log his mood nightly. He sets intentions and plans with Notes/Reminders, but the day gets busy (work, classes, waiting for his girlfriend), so he misses the lunch window, feels grumpy, and energy drops. At night, during wind-down, he opens TikTok, gets distracted, and skips the mood log. The next day he reflects and adjusts, noticing real-world cues (fatigue, tighter clothes) and trying not to miss habits more than twice.
+![Journey Map - Interview 6 - Daily mood Habit Tracker](https://github.com/Juanin6/wiki-breakpoint-G35/raw/main/journey_maps/Journey%20Map%20-%20Interview%206%20-%20Daily%20mood%20Habit%20Tracker.png)
 
 ---
 
