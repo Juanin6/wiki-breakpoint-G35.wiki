@@ -402,7 +402,8 @@ For each interview, identify 4 complete situations using the "What", "How", "Why
 ## 5. Journey Maps
 Include at least 2 journey maps with images, photos, or sketches. The journey maps should reflect the data collected in the interviews.
 
-- **Journey Map 1:** 
+- **Journey Map 1 - Interview 5 Hourly Rental Room & Social Network for exchanging items:** 
+Valentina’s journey reflects the challenges of finding spaces and resources at university: she often feels uncertain due to limited availability, faces slow responses when searching for alternatives, and struggles with trust and coordination issues when arranging exchanges. Although these pain points create frustration, the experience can end in satisfaction when successful. The main opportunity lies in creating a centralized and reliable platform with verified profiles, transparent pricing, and efficient scheduling to make the process faster, safer, and more trustworthy.
 
 
 - **Journey Map 2 - Interview 6 Daily mood and Habit tracker:**
