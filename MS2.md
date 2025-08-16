@@ -332,9 +332,11 @@ Alejandro Cataño Cardona
 - **Summary:** [Short summary]
 
 ### Interview 6 (Juanita Gil | j.gila2)
-- **Audio:** [Link](https://drive.google.com/file/d/1QTp1e_abPAOUVsuSr7o2HnjiVJ8NvoCB/view?usp=drive_link)
-- **Transcript** [Link](https://drive.google.com/file/d/1nT6zL73FZ-EnUaQwGmQhbuWN3vCqYS-b/view?usp=sharing)
-- **Summary:** [Short summary]
+- **Audio:** [Follow this Link](https://drive.google.com/file/d/1QTp1e_abPAOUVsuSr7o2HnjiVJ8NvoCB/view?usp=drive_link)
+- **Transcript** [Follow this Link](https://drive.google.com/file/d/1nT6zL73FZ-EnUaQwGmQhbuWN3vCqYS-b/view?usp=sharing)
+- **Summary:** The interviewee aims for a health-oriented routine—8 hours of sleep, early wake-up, lunch on time—avoids late nights and vices, goes to the gym, and keeps his environment organized. His main barrier is his phone (especially TikTok), which derails bedtime and distracts from habit/mood tracking. He organizes tasks on an iPad and uses iPhone Reminders with advance alerts; persistent, silent notifications work well.
+He tried a mood app (emoji-based) but abandoned it due to forgetting and competing apps. He sees some retrospective value in mood logs but believes discipline matters more than mood; missing a habit more than twice “breaks the chain.” Real-world cues (fatigue on stairs, tighter clothes) prompted him to return to healthy habits more than digital tools.
+His ideal solution is a sub-30-second end-of-day checklist that tallies kept habits, supported by timely, unobtrusive reminders. He’s willing to test a prototype that helps sustain his habits when mood fluctuates.
 ---
 
 ## 4. Identified Situations
