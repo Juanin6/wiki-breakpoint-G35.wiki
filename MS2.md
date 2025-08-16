@@ -163,7 +163,7 @@ Idea: “Imagine an app to reserve nearby private spaces by the hour on or aroun
   - Purpose: Recruit potential testers.
 
 
-### Interview 4 – [Alejandro Catano Cardona]
+### Interview 4 – [Alejandro Cataño Cardona]
 **Interview Structure – Daily Mood & Habit Tracker**
 
 **0) Opening & consent**
