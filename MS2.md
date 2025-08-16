@@ -424,6 +424,7 @@ Describe the brainstorming process and the solutions derived from it. Detail the
 ---
 
 ## 7. Solution Prototype (Blueprint)
+- **Figma model:** [Figma](https://www.figma.com/proto/DUOtam7reHx6HiTtULKzfA/Airbnb-%C2%B7-Mobile-App-UI-Kit---Design-System-%C2%B7-Free--Community-?node-id=2025-2537&t=u2I3Ab5VVMy3Ir8F-0&scaling=scale-down&content-scaling=fixed&page-id=1469%3A64127&starting-point-node-id=16502%3A1583&show-proto-sidebar=1)
 - **Prototype video:** [Link to video](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/Prototype.mp4)
 - **Prototype description:**
   - [Explanation based on brainstorming]
