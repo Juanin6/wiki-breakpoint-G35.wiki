@@ -331,10 +331,10 @@ Idea: “Imagine an app to reserve nearby private spaces by the hour on or aroun
 - **Audio/Transcript:** [Link]
 - **Summary:** [Short summary]
 
-### Interview 6
-- **Audio/Transcript:** [Link]
+### Interview 6 (Juanita Gil | j.gila2)
+- **Audio:** [Link](https://drive.google.com/file/d/1QTp1e_abPAOUVsuSr7o2HnjiVJ8NvoCB/view?usp=drive_link)
+- **Transcript** [Link](https://drive.google.com/file/d/1nT6zL73FZ-EnUaQwGmQhbuWN3vCqYS-b/view?usp=sharing)
 - **Summary:** [Short summary]
-
 ---
 
 ## 4. Identified Situations
