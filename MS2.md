@@ -408,7 +408,7 @@ Valentina’s journey reflects the challenges of finding spaces and resources at
 
 <img width="1163" height="587" alt="image" src="https://github.com/user-attachments/assets/3e5022cd-3425-4a6f-808e-12708b3d4084" />
 
-
+###
 
 - **Journey Map 2 - Interview 6 Daily mood and Habit tracker:**
 This journey map follows a young adult male aiming to keep an 8-hour sleep routine, eat on time, and log his mood nightly. He sets intentions and plans with Notes/Reminders, but the day gets busy (work, classes, waiting for his girlfriend), so he misses the lunch window, feels grumpy, and energy drops. At night, during wind-down, he opens TikTok, gets distracted, and skips the mood log. The next day he reflects and adjusts, noticing real-world cues (fatigue, tighter clothes) and trying not to miss habits more than twice.
