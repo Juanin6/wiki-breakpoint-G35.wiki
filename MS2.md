@@ -297,10 +297,6 @@ Idea: “Imagine an app to reserve nearby private spaces by the hour on or aroun
   - Purpose: Define minimum viable actions for on-the-go use.
 - What kinds of reminders would feel timely without being intrusive (time of day, frequency, context)?
   - Purpose: Discover engagement patterns that respect attention.
-- When reviewing your history, what would help you decide what to do (patterns by hour/day, links between activities and mood, triggering events)?
-  - Purpose: Specify feedback formats that support decision-making.
-- What control and privacy considerations would make you trust and use a tool like this consistently?
-  - Purpose: Determine non-negotiables for adoption and retention.
 
 **5) Closing**
 *(Purpose: Capture anything missing and invite future participation.)*
