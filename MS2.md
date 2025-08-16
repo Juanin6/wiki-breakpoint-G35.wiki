@@ -431,7 +431,7 @@ Students want to maintain healthy routines but face forgetfulness, inconsistency
  **Hourly Rental Room & Social Network (3 interviews):**
 Students need quiet, private, and accessible spaces between classes, and a reliable way to exchange items. Current systems (library chairs, WhatsApp groups) are insufficient and inefficient.
 
-### 2. Define
+  ### 2. Define
 
 Afterwards, we focused on analyzing these interviews in detail and identifying the key problems that people expressed. The goal was to start recognizing the issues before thinking about any potential solutions.
 
@@ -448,7 +448,7 @@ Plan of "How Might We questions":
 - How might we provide students with reliable, accessible spaces exactly when they need them?
 - How might we enable safe and practical item exchanges within the university community?
 
-### 3. Ideate
+  ### 3. Ideate
 
 For the ideation stage, as we learned, we moved from exaggerated or extreme solutions toward those that made more sense. This process was carried out in a way that ensured all team members were aware of the proposed solutions, the decisions made, and the reasoning behind those decisions.
 
@@ -460,7 +460,7 @@ Room/Network: real-time availability platform, simple booking flow, trust system
 
 After dot-voting and clustering, we prioritized the most desirable and feasible solutions.
 
-### 4. Prototype
+  ### 4. Prototype
 
 In the Prototype phase, our ideas from are turned into low-cost representations to simulate how the solution would work. The goal is not to build the final product but to make the concept tangible, test core features with users, and quickly learn what works or needs improvement through iterative cycles of build–test–refine.
 
@@ -470,16 +470,26 @@ Room/Network: low-fidelity screens with search bar, filters (quiet, proximity, p
 
 at the end, we create a figma model which representate in a good way our thinking about the posible solution. [Figma](https://www.figma.com/proto/DUOtam7reHx6HiTtULKzfA/Airbnb-%C2%B7-Mobile-App-UI-Kit---Design-System-%C2%B7-Free--Community-?node-id=2025-2537&t=u2I3Ab5VVMy3Ir8F-0&scaling=scale-down&content-scaling=fixed&page-id=1469%3A64127&starting-point-node-id=16502%3A1583&show-proto-sidebar=1)
 
-### 5. Test
+  ### 5. Test
 
-Mood Tracker: users appreciated the speed and simplicity, but requested more personalization (e.g., photos, voice input).
+We asked to some people in irder to test our first figma, the most value opinion was:
 
-Room/Network: validated filters and rating system as essential, and highlighted the need for cleanliness and safety protocols
+Validated filters and rating system as essential, and highlighted the need for cleanliness and safety protocols
 
 
 ### **Final plans of solutions**
 
+As a final plan we list the principal requirments of application:
 
+1. Login
+2. Filter by date (Single day only) 
+3. Book a room
+4. Create a space (Host) 
+5. Post a comment about a spaceo 
+6. List rentals
+7. Filter by price
+8. View landlord/host details
+9. List reviewa
 
 
 - **Derived solutions:**
