@@ -381,10 +381,10 @@ For each interview, identify 4 complete situations using the "What", "How", "Why
 | 3. Building flossing habit | She is trying to floss every night. | Places floss in a visible spot to remind herself. | Physical cues help maintain habits better than digital reminders. | Interviewee (user), dental health routines. |
 | 4. Desire for automated tracking via wearables | She imagines an app connected to smartwatch sensors to measure stress. | Envisions automation (alarms + stress detection via cortisol or heart rate). | Automation would remove the effort of manual logging and improve consistency. | Interviewee (user), wearable devices, future app developers. |
 
-### Interview 5 – [Name]
+### Interview 5 – (Alejandro Lancheros Duarte | Daily Mood & Habit Tracker)
 | Situation | What? | How? | Why? | Who? |
 |-----------|-------|------|------|------|
-| 1 |  |  |  |  |
+| 1. Daily routine and main activities | Andrés divides his time between university classes, working from home, and sometimes going to the office. |He spends most of his time on the computer, either studying or working.  | His activities are mostly digital, requiring organization and focus. | Andrés (student and worker), possibly classmates and coworkers. |
 | 2 |  |  |  |  |
 | 3 |  |  |  |  |
 | 4 |  |  |  |  |
