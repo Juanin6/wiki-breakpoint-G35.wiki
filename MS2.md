@@ -402,8 +402,8 @@ For each interview, identify 4 complete situations using the "What", "How", "Why
 ## 5. Journey Maps
 Include at least 2 journey maps with images, photos, or sketches. The journey maps should reflect the data collected in the interviews.
 - **Journey Map 1:**
-  [- [Image or description]](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/journey_maps/Journey%20Map%20-%20Interview%206%20-%20Daily%20mood%20Habit%20Tracker.png?raw=true)
-  - Interviews referenced: [#1, #2, etc.]
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/7e766582-c922-45b4-aef6-9d659266bfc9" />
+
 - **Journey Map 2:**
   - [Image or description]
   - Interviews referenced: [#3, #4, etc.]
