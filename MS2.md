@@ -421,7 +421,11 @@ This journey map follows a young adult male aiming to keep an 8-hour sleep routi
 Describe the brainstorming process and the solutions derived from it. Detail the procedure followed to arrive at the solutions.
 
 - **Process description:**
-  - [Step-by-step explanation]
+  ### 1. Empathize
+- **Daily Mood & Habit Tracker (3 interviews):**
+Students want to maintain healthy routines but face forgetfulness, inconsistency, and distractions. They respond better to subtle reminders, automation with wearables, clear visualizations, and quick interactions.
+
+- **Hourly Rental Room & Social Network (3 interviews):**
 - **Derived solutions:**
   - Solution 1: [Description, link to situations/interviews/journey maps]
   - Solution 2: [Description, link to situations/interviews/journey maps]
