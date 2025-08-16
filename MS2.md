@@ -422,10 +422,66 @@ Describe the brainstorming process and the solutions derived from it. Detail the
 
 - **Process description:**
   ### 1. Empathize
-- **Daily Mood & Habit Tracker (3 interviews):**
+
+As a group, we decided to focus on two main topics: Daily Mood & Habit Tracker and Hourly Rental Room & Social Network. Three team members conducted interviews with three different individuals, asking them about issues related to these core themes. The results obtained were:
+
+ **Daily Mood & Habit Tracker (3 interviews):**
 Students want to maintain healthy routines but face forgetfulness, inconsistency, and distractions. They respond better to subtle reminders, automation with wearables, clear visualizations, and quick interactions.
 
-- **Hourly Rental Room & Social Network (3 interviews):**
+ **Hourly Rental Room & Social Network (3 interviews):**
+Students need quiet, private, and accessible spaces between classes, and a reliable way to exchange items. Current systems (library chairs, WhatsApp groups) are insufficient and inefficient.
+
+### 2. Define
+
+Afterwards, we focused on analyzing these interviews in detail and identifying the key problems that people expressed. The goal was to start recognizing the issues before thinking about any potential solutions.
+
+**Key problems from interviews:**
+
+Mood Tracker: manual logging is unsustainable, motivation drops quickly after missing entries, and perceived utility is low without clear insights.
+
+Room/Network: lack of trust, slow responses, limited availability at peak hours, and improvised processes.
+
+Plan of "How Might We questions":
+
+- How might we make mood logging so fast it doesn’t interrupt routines?
+- How might we transform raw logs into meaningful insights that motivate consistency?
+- How might we provide students with reliable, accessible spaces exactly when they need them?
+- How might we enable safe and practical item exchanges within the university community?
+
+### 3. Ideate
+
+For the ideation stage, as we learned, we moved from exaggerated or extreme solutions toward those that made more sense. This process was carried out in a way that ensured all team members were aware of the proposed solutions, the decisions made, and the reasoning behind those decisions.
+
+**Divergent to Convergent**
+
+Mood Tracker: emoji-based logging, end-of-day checklist, smartwatch integration, gamified streaks, weekly summaries, automatic insights.
+
+Room/Network: real-time availability platform, simple booking flow, trust system with ratings, item exchange with verified profiles.
+
+After dot-voting and clustering, we prioritized the most desirable and feasible solutions.
+
+### 4. Prototype
+
+In the Prototype phase, our ideas from are turned into low-cost representations to simulate how the solution would work. The goal is not to build the final product but to make the concept tangible, test core features with users, and quickly learn what works or needs improvement through iterative cycles of build–test–refine.
+
+Mood Tracker: wireframes with single-tap mood entry, optional notes, daily habit checklist, and weekly insight dashboards.
+
+Room/Network: low-fidelity screens with search bar, filters (quiet, proximity, price), one-step booking, and item exchange board with user ratings.
+
+at the end, we create a figma model which representate in a good way our thinking about the posible solution. [Figma](https://www.figma.com/proto/DUOtam7reHx6HiTtULKzfA/Airbnb-%C2%B7-Mobile-App-UI-Kit---Design-System-%C2%B7-Free--Community-?node-id=2025-2537&t=u2I3Ab5VVMy3Ir8F-0&scaling=scale-down&content-scaling=fixed&page-id=1469%3A64127&starting-point-node-id=16502%3A1583&show-proto-sidebar=1)
+
+### 5. Test
+
+Mood Tracker: users appreciated the speed and simplicity, but requested more personalization (e.g., photos, voice input).
+
+Room/Network: validated filters and rating system as essential, and highlighted the need for cleanliness and safety protocols
+
+
+### **Final plans of solutions**
+
+
+
+
 - **Derived solutions:**
   - Solution 1: [Description, link to situations/interviews/journey maps]
   - Solution 2: [Description, link to situations/interviews/journey maps]
