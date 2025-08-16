@@ -326,11 +326,10 @@ Idea: “Imagine an app to reserve nearby private spaces by the hour on or aroun
 
 ### Interview 4 (Alejandro Cataño Cardona | a.catano)
 - **Audio/Transcript:** [Link](https://drive.google.com/drive/folders/1uV-wFxc0amxZzfU2f23aw97iymfWklbO?usp=drive_link)
-- **Summary:** [Short summary]
-Alejandro Cataño Cardona
+- **Summary:** The interviewee follows a light daily routine—waking up around 9 a.m., going to the gym, doing household chores, and spending time with friends. She has tried digital tools like habit trackers and reminders, as well as a bullet journal, but struggles with consistency and often forgets to log entries. Tracking mood is important for her, especially to anticipate sensitivity during her menstrual cycle, yet she admits it’s hard to sustain the practice. To build habits, she relies more on real-world cues (e.g., placing floss in sight to remind herself to use it) rather than apps. Her main barrier is forgetfulness, not motivation, which makes consistency difficult. She imagines an ideal solution that integrates with wearables (e.g., smartwatch sensors to detect stress), provides automated reminders, and combines charts, weekly summaries, and actionable tips to reinforce progress. She is open to testing a prototype that simplifies daily mood and habit tracking 
 ### Interview 5 (Alejandro Lancheros | a.lancherosd)
 - **Audio/Transcript:** [Link](https://drive.google.com/drive/folders/1hB98szFNHxpe6IrcLgLg_oU0P6IT3sac?usp=sharing)
-- **Summary:** The interviewee follows a light daily routine—waking up around 9 a.m., going to the gym, doing household chores, and spending time with friends. She has tried digital tools like habit trackers and reminders, as well as a bullet journal, but struggles with consistency and often forgets to log entries. Tracking mood is important for her, especially to anticipate sensitivity during her menstrual cycle, yet she admits it’s hard to sustain the practice. To build habits, she relies more on real-world cues (e.g., placing floss in sight to remind herself to use it) rather than apps. Her main barrier is forgetfulness, not motivation, which makes consistency difficult. She imagines an ideal solution that integrates with wearables (e.g., smartwatch sensors to detect stress), provides automated reminders, and combines charts, weekly summaries, and actionable tips to reinforce progress. She is open to testing a prototype that simplifies daily mood and habit tracking
+- **Summary:** [Short summary]
 
 ### Interview 6 (Juanita Gil | j.gila2)
 - **Audio:** [Follow this Link](https://drive.google.com/file/d/1QTp1e_abPAOUVsuSr7o2HnjiVJ8NvoCB/view?usp=drive_link)
