@@ -320,12 +320,12 @@ Idea: “Imagine an app to reserve nearby private spaces by the hour on or aroun
 - **Audio/Transcript:** [Link](https://drive.google.com/drive/folders/19N8FdTBsXXPvyxY1mR1mcZu-HWRD8O2r?usp=sharing)
 - **Summary:** Nicolas reports recurring campus issues: **6–7 hour gaps** between classes without suitable places to **rest or study**, **scarce seating** at lunchtime, and **difficulty finding private, quiet spaces**. He usually searches around **TX** and near the **Economics/LML libraries**; libraries work for studying but not for meetings, and other areas tend to be **noisy**. This happens **3–4 times per week** and affects **rest, focus, and productivity**. His **must-haves** are **proximity**, **quiet**, and **comfort**. He rates the proposed hourly-room app **8–9/10** and would pay **COP 10–20k/hour** (more with better amenities). He wants **ratings/verification** for trust. Main challenge: **reliably matching supply** and ensuring **safety/cleanliness**. 
 
-### Interview 3
-- **Audio/Transcript:** [Link]
-- **Summary:** [Short summary]
+### Interview 3 (Jose David Martinez | jd.martinezo1)
+- **Audio/Transcript:** [Link](https://drive.google.com/drive/folders/1uV-wFxc0amxZzfU2f23aw97iymfWklbO?usp=drive_link)
+- **Summary:** Valentina, a Biomedical Engineering student, mentioned that at university she often needs spaces or objects that are not always available, such as books or gym clothes. She uses WhatsApp to get them but finds it inefficient. She values comfort, quietness, privacy, and reasonable prices. She believes the current system is not effective and would like to have a safe and fast platform to access spaces and objects.
 
 ### Interview 4 (Alejandro Cataño Cardona | a.catano)
-- **Audio/Transcript:** [Link]
+- **Audio/Transcript:** [Link](https://drive.google.com/drive/folders/1uV-wFxc0amxZzfU2f23aw97iymfWklbO?usp=drive_link)
 - **Summary:** [Short summary]
 Alejandro Cataño Cardona
 ### Interview 5 (Alejandro Lancheros | a.lancherosd)
