@@ -76,9 +76,7 @@ Include images, voting tables, matrices, etc.
 
 ---
 
-## 4. Personas (3 personas) [3 points]
-
-Describe the 3 personas following the course template. Include name, photo (if applicable), description, needs, frustrations, goals, etc.
+## 4. Personas (2 personas) [3 points]
 
 ### Persona 1: [Name]
 
@@ -88,9 +86,6 @@ Describe the 3 personas following the course template. Include name, photo (if a
 
 ---
 
-### Persona 3: [Name]
-
----
 
 ## 5. Solution Description [3 points]
 
