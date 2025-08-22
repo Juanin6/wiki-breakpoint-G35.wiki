@@ -39,6 +39,7 @@ Present the 5 empathy maps, each for a different prospective user. Use the cours
 
 ### Empathy Map 1: [User Name or Description]
 [Link](https://github.com/Juanin6/wiki-breakpoint-G35/blob/906ec8b6a114eb389492477c15078e2b96b8ca18/empathy_maps/EmpathyMapPadlet.png)
+
 <img width="500" height="500" alt="Empathy Map Padlet" src="https://github.com/Juanin6/wiki-breakpoint-G35/blob/906ec8b6a114eb389492477c15078e2b96b8ca18/empathy_maps/EmpathyMapPadlet.png" />
 
 ---
