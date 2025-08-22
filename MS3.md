@@ -38,23 +38,27 @@ Include images, voting tables, matrices, etc.
 Present the 5 empathy maps, each for a different prospective user. Use the course template and answer each question accordingly.
 
 ### Empathy Map 1: [User Name or Description]
-[Link](https://github.com/Juanin6/wiki-breakpoint-G35/blob/906ec8b6a114eb389492477c15078e2b96b8ca18/empathy_maps/EmpathyMapPadlet.png)
+[Link image](https://github.com/Juanin6/wiki-breakpoint-G35/blob/906ec8b6a114eb389492477c15078e2b96b8ca18/empathy_maps/EmpathyMapPadlet.png)
 
 <img width="500" height="500" alt="Empathy Map Padlet" src="https://github.com/Juanin6/wiki-breakpoint-G35/blob/906ec8b6a114eb389492477c15078e2b96b8ca18/empathy_maps/EmpathyMapPadlet.png" />
 
 ---
 
-### Empathy Map 2: [User Name or Description]
+### Empathy Map 2: *(by Alejandro Cataño)*
+**Persona Description:** Valentina is a 19-year-old undergraduate who lives 1 hour away from the university. She spends long days on campus and often needs a quiet place to study or rest between classes. The library and common areas are usually overcrowded, so she struggles to find suitable spaces.
 
+[Link image](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/empathy_maps/EmpathyMapAlejandroCata%C3%B1o.png)
 
-![Empathy Map 2](path/to/empathy_map2.png)
+<img width="500" height="500" alt="Empathy Map Padlet" src="https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/empathy_maps/EmpathyMapAlejandroCata%C3%B1o.png" />
 
 ---
 
-### Empathy Map 3: [User Name or Description]
+### Empathy Map 3:  *(by Juanita Gil)*
+**Persona Description:** Andrés is a 23-year-old undergraduate student who also works part-time. He has breaks between classes and work, and sometimes needs a quiet private room for studying, resting, or attending online meetings. He prefers booking rooms near campus, like apartments rented by fellow students, because on-campus spaces are unreliable.
 
+[Link image](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/empathy_maps/EmpathyMapJuanita.png)
 
-![Empathy Map 3](path/to/empathy_map3.png)
+<img width="500" height="500" alt="Empathy Map Padlet" src="https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/empathy_maps/EmpathyMapJuanita.png" />
 
 ---
 
