@@ -1,1 +1,91 @@
-a
+# MS3 – Detailed Deliverable
+
+## 1. Brainstorming Process [1 point]
+
+### Process Description
+Describe here how your team conducted the brainstorming session. Mention the methodology used (e.g., free brainstorming, brainwriting, SCAMPER, etc.) and how each team member participated.
+
+### Generated Ideas
+- Idea 1: Brief description
+- Idea 2: Brief description
+- Idea 3: Brief description
+- ...
+- Idea N: Brief description
+
+### Evidence
+
+![Brainstorming Evidence 1](path/to/image1.png)
+
+---
+
+## 2. Decision-Making Process for Selected Idea [1 point]
+
+### Convergence and Divergence Strategy
+Describe the process your team followed to select the final idea. Explain which convergence and divergence techniques were applied (e.g., prioritization matrix, voting, impact/effort analysis, etc.).
+
+### Selection Process
+- Step 1: Description
+- Step 2: Description
+- Step 3: Description
+
+### Evidence of Selection
+Include images, voting tables, matrices, etc.
+
+---
+
+## 3. Empathy Maps (5 maps) [2 points]
+
+Present the 5 empathy maps, each for a different prospective user. Use the course template and answer each question accordingly.
+
+### Empathy Map 1: [User Name or Description]
+![Empathy Map 1](path/to/empathy_map1.png)
+
+---
+
+### Empathy Map 2: [User Name or Description]
+
+
+![Empathy Map 2](path/to/empathy_map2.png)
+
+---
+
+### Empathy Map 3: [User Name or Description]
+
+
+![Empathy Map 3](path/to/empathy_map3.png)
+
+---
+
+### Empathy Map 4: [User Name or Description]
+
+
+![Empathy Map 4](path/to/empathy_map4.png)
+
+---
+
+### Empathy Map 5: [User Name or Description]
+
+
+![Empathy Map 5](path/to/empathy_map5.png)
+
+---
+
+## 4. Personas (3 personas) [3 points]
+
+Describe the 3 personas following the course template. Include name, photo (if applicable), description, needs, frustrations, goals, etc.
+
+### Persona 1: [Name]
+
+---
+
+### Persona 2: [Name]
+
+---
+
+### Persona 3: [Name]
+
+---
+
+## 5. Solution Description [3 points]
+
+Provide a general explanation of the proposed solution for the selected problem. Describe how it would work, who would benefit, and why it is relevant.
