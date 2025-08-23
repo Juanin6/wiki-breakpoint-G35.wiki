@@ -190,7 +190,8 @@ Include images, voting tables, matrices, etc.
 
 [Link image](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/empathy_maps/EmpathyMapJuanDuarte.png)
 
-<img width="617" height="726" alt="image" src="https://github.com/user-attachments/assets/5d7aede2-951b-4c0a-8a36-eedfd14cbeed" />
+<img width="617" height="726" alt="EmpathyMapJuanDuarte" src="https://github.com/user-attachments/assets/3669a1f6-38ee-4efa-a127-6f71cebf2f20" />
+
 
 
 ---
