@@ -170,11 +170,9 @@ Include images, voting tables, matrices, etc.
 ---
 
 ### Empathy Map 4 *(by Alejandro Lancheros )*
-**User Description:** Mariana, 22, economics student, spends long hours moving between lectures, study groups and part time work, struggles to find a quiet place to rest near campus. She notices crowded lounges and libraries with no free spots, while messaging groups are cluttered with repeated or outdated posts. Informal room listings often have confusing directions, uncertain safety conditions, and inconsistent prices. Many hosts reply slowly or not at all, and cancellations happen without warning. Traditional rental options feel too rigid or expensive for short stays. Overall, she lacks a simple, dependable solution to check real-time availability and reserve a nearby room quickly and safely. 
+**User Description:** Mariana, 22, economics student, spends long hours moving between lectures, study groups and part time work, struggles to find a quiet place to rest near campus. She notices crowded lounges and libraries with no free spots, while messaging groups are cluttered with repeated or outdated posts. Informal room listings often have confusing directions, uncertain safety conditions, and inconsistent prices. Many hosts reply slowly or not at all, and cancellations happen without warning. Traditional rental options feel too rigid or expensive for short stays. Overall, she lacks a simple, dependable solution to check real-time availability and reserve a nearby room quickly and safely. [Link image](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/empathy_maps/EmpathyMapAlejandroLancheros.pdf)
 
-<img width="480" height="558" alt="image" src="https://github.com/user-attachments/assets/41a15b96-5676-43e1-9791-107c5686a766" />
-
-[Link image](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/empathy_maps/EmpathyMapAlejandroLancheros.pdf)
+<img width="617" height="726" alt="image" src="https://github.com/user-attachments/assets/af1cbc99-2cf3-4dee-b796-c99065470f25" />
 
 
 ---
