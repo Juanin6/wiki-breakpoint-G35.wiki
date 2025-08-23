@@ -130,6 +130,17 @@ For the brainstorming process, each participant contributed 6 ideas, resulting i
 ### Convergence and Divergence Strategy
 For the convergence stage, many ideas were considered, and for the divergence stage, a voting strategy was used. As shown in the image, each colored block has circles indicating who voted for which idea. The ideas that received four or more votes were selected.
 
+To select our final project, we applied divergence and convergence strategies. Initially, we explored a wide set of 48+ ideas generated through brainstorming and structured techniques like SCAMPER. Then, through a process of evaluation, we narrowed them down based on feasibility, user needs, and alignment with mobile application capabilities.
+
+After comparing the selections made by each participant, we identified the intersection of common ideas that consistently appeared across lists:
+
+**Idea 5/6/7/8/11 →** Core trust & usability features (room availability, schedule sync, ratings, verification, secure access).
+
+**Idea 19 →** Shareable booking link for group coordination.
+
+**Ideas 33–36 → **Productivity integrations (calendar sync, map visualization, pricing filters, reviews/comments).
+
+These overlapping ideas formed a coherent solution direction: an Hourly Room Rental App for University Students that emphasizes trust, availability, convenience, and productivity.
 
 
 ### Evidence of Selection
