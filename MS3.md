@@ -138,7 +138,7 @@ After comparing the selections made by each participant, we identified the inter
 
 **Idea 19 →** Shareable booking link for group coordination.
 
-**Ideas 33–36 → **Productivity integrations (calendar sync, map visualization, pricing filters, reviews/comments).
+**Ideas 33–36 →** Productivity integrations (calendar sync, map visualization, pricing filters, reviews/comments).
 
 These overlapping ideas formed a coherent solution direction: an Hourly Room Rental App for University Students that emphasizes trust, availability, convenience, and productivity.
 
