@@ -128,12 +128,9 @@ For the brainstorming process, each participant contributed 6 ideas, resulting i
 ## 2. Decision-Making Process for Selected Idea [1 point]
 
 ### Convergence and Divergence Strategy
-Describe the process your team followed to select the final idea. Explain which convergence and divergence techniques were applied (e.g., prioritization matrix, voting, impact/effort analysis, etc.).
+For the convergence stage, many ideas were considered, and for the divergence stage, a voting strategy was used. As shown in the image, each colored block has circles indicating who voted for which idea. The ideas that received four or more votes were selected.
 
-### Selection Process
-- Step 1: Description
-- Step 2: Description
-- Step 3: Description
+
 
 ### Evidence of Selection
 Include images, voting tables, matrices, etc.
