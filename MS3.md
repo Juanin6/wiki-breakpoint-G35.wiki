@@ -222,6 +222,10 @@ Our proposed solution is a mobile application for the hourly rental of private s
 
 The application centralizes the search, booking, payment, and access to these spaces, eliminating the uncertainty and inefficiency of current informal methods like WhatsApp groups or spreadsheets. This ensures that students can find a space that suits their needs during their breaks between classes.
 
+Spaces can be searched for on a map of the university's vicinity, which will display the locations of available spaces for the times required by students. If desired, more filters can be applied regarding the characteristics of the required space. Each space will have its respective descriptions, images, host information, and reviews from students who have previously booked the site.
+
+To reserve a space, users must log in with their institutional account, which guarantees security and exclusive use of these spaces by students. Additionally, the application manages the payments made by the students seeking a space and the payouts given to the respective hosts.
+
 ### How Would It Work?
 
 The application's functionality is divided into two roles: the student looking for a space (Renter) and the user offering the space (Host).
