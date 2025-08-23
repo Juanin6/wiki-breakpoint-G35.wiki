@@ -140,7 +140,7 @@ Include images, voting tables, matrices, etc.
 
 ---
 
-## 3. Empathy Maps (5 maps) [2 points]
+## 3. Empathy Maps (6 maps) [2 points]
 
 ### Empathy Map 1 *(Padlet)*
 **User Description:** Camila, 20, undergraduate student, sees crowded libraries with “reserved” signs and students wandering building to building guessing which rooms are free; WhatsApp groups full of outdated or duplicate messages; scattered spreadsheets with conflicting times; hosts who reply late or not at all; unclear rules about noise, capacity, and cancellations; and, in nearby student apartments, vague addresses and safety expectations—overall, no single, reliable place to check real-time availability and book a quiet room quickly.
@@ -183,6 +183,10 @@ Include images, voting tables, matrices, etc.
 [Link image](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/empathy_maps/EmpathyMapJuanDuarte.png)
 
 <img width="1081" height="1500" alt="image" src="https://github.com/user-attachments/assets/5d7aede2-951b-4c0a-8a36-eedfd14cbeed" />
+
+### Empathy Map 6 *(by Jose Martinez)*
+**User Description:** Valentina, a 20-year-old literature student, spends her days navigating classes, reading sessions, and a part-time job at a local bookstore. She often finds herself thinking, "Losing time searching for a place private and quiet enough is exhausting," and prefers a personal space to relax unseen. She wonders, "Why aren't there better options? The silent room is cold, has insects, and I can’t relax," especially since the study room slots in the library are always full. She feels stressed about not finding study room spots in the library, tired of struggling to concentrate in the university’s provided spaces, and frustrated by the lack of options. Valentina notices empty classrooms during breaks, study areas with uncomfortable furniture, and uncomfortable or dirty places to rest. To cope, she tries studying in nearby cafeterias, asks a friend who lives close for a favor to rest at their home, brings a blanket to lie under the ML stairs, and turns up her headphones to the maximum to block out exterior noise. Overall, she lacks a simple, reliable solution to find a quiet, safe space near campus.
+
 
 
 ---
