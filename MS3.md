@@ -214,6 +214,27 @@ These overlapping ideas formed a coherent solution direction: an Hourly Room Ren
 ![Link image](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/personas/PersonaJuanita.png)
 
 
+
 ## 5. Solution Description [3 points]
 
-Provide a general explanation of the proposed solution for the selected problem. Describe how it would work, who would benefit, and why it is relevant.
+Our proposed solution is a mobile application for the hourly rental of private spaces, designed for the university community. The platform connects students who need a quiet and safe place to study, rest, or work with other students or hosts who have available spaces (such as a room in their apartment or dorm) near campus and wish to earn extra income.
+
+The application centralizes the search, booking, payment, and access to these spaces, eliminating the uncertainty and inefficiency of current informal methods like WhatsApp groups or spreadsheets. This ensures that students can find a space that suits their needs during their breaks between classes.
+
+### How Would It Work?
+
+The application's functionality is divided into two roles: the student looking for a space (Renter) and the user offering the space (Host).
+
+#### For Renters
+
+1.  **Registration and Verification:** The user registers and verifies their identity using their university email, creating an initial filter of security and trust.
+2.  **Search and Filter:** Through an interface with a map of the university surroundings, the student can search for available spaces near their location. They can filter by price, schedule, rating, and specific features like "quiet," "Wi-Fi," etc.
+3.  **Transparent Booking:** Before confirming, the user sees the exact cost, real photos of the place, reviews from other students, and the host's rules.
+4.  **Availability:** Students can book for short time slots (e.g., 60 or 120 minutes) to fit their schedules.
+5.  **Rating:** After using the space, they can rate their experience and leave a review of the space.
+
+#### For Hosts
+
+1.  **Listing the Space:** The host registers, verifies their identity, and lists their space with photos, a description, the amenities offered, the rules, and the hourly price.
+2.  **Calendar Management:** The application displays the times when the space is actually available, preventing conflicts.
+3.  **Receiving Payments:** The application ensures that the host receives payments securely.
