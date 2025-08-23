@@ -78,7 +78,45 @@ For the brainstorming process, each participant contributed 6 ideas, resulting i
 * Idea 36: Comment about a room used previously.
 
 ### SCAMPER
+1. Substitute
 
+
+* Instead of only student email verification, substitute with biometric login (face/fingerprint) for faster secure access.
+
+* Substitute flat pricing with time-flexible credits (e.g., 100 minutes/month you can use flexibly).
+
+🔹 2. Combine
+
+* Combine room booking with food delivery → Reserve a study room and get a snack/coffee bundle automatically.
+
+* Combine class schedule sync with transport info → Suggest rooms within reach of the next class location + walking time.
+
+🔹 3. Adapt
+
+* Adapt the shareable booking link to allow club or study group reservations (whole groups block a recurring slot).
+
+
+🔹 4. Modify / Magnify
+
+* Modify the map view → Show heatmaps of “most/least crowded times” to help plan better.
+* Modify the review system → Add emoji-based quick feedback for faster, fun interaction.
+
+🔹 5. Put to Other Use
+
+* Use booking history → Recommend study buddies with similar routines.
+
+* Use room access data → Provide universities insights for campus planning (e.g., most demanded time slots).
+
+🔹 6. Eliminate
+
+* Eliminate cancellation penalty → Replace with “credit back” system to avoid frustration.
+
+* Eliminate the need for physical keys by fully digitizing access (QR, NFC, smart locks).
+
+🔹 7. Reverse
+
+* Reverse the room selection flow → Instead of booking first, students post their availability and the app matches them to a room.
+* Reverse the pricing logic → Pay after use, only for actual time spent.
 ### Evidence
 
 ![Brainwriting](https://github.com/user-attachments/assets/339123c2-3271-4939-8f66-6b2a4e4d5614)
