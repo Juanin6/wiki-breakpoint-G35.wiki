@@ -142,7 +142,7 @@ Include images, voting tables, matrices, etc.
 
 ## 3. Empathy Maps (5 maps) [2 points]
 
-### Empathy Map 1 *(by )*
+### Empathy Map 1 *(Padlet)*
 **User Description:** Camila, 20, undergraduate student, sees crowded libraries with “reserved” signs and students wandering building to building guessing which rooms are free; WhatsApp groups full of outdated or duplicate messages; scattered spreadsheets with conflicting times; hosts who reply late or not at all; unclear rules about noise, capacity, and cancellations; and, in nearby student apartments, vague addresses and safety expectations—overall, no single, reliable place to check real-time availability and book a quiet room quickly.
 
 [Link image](https://github.com/Juanin6/wiki-breakpoint-G35/blob/906ec8b6a114eb389492477c15078e2b96b8ca18/empathy_maps/EmpathyMapPadlet.png)
