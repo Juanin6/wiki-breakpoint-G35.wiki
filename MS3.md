@@ -214,6 +214,7 @@ These overlapping ideas formed a coherent solution direction: an Hourly Room Ren
 ![Link image](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/personas/PersonaJuanita.png)
 
 
+---
 
 ## 5. Solution Description [3 points]
 
