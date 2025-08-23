@@ -62,8 +62,11 @@ Include images, voting tables, matrices, etc.
 
 ---
 
-### Empathy Map 4 *(by )*
+### Empathy Map 4 *(by Alejandro Lancheros )*
 **User Description:** 
+
+<img width="480" height="558" alt="image" src="https://github.com/user-attachments/assets/41a15b96-5676-43e1-9791-107c5686a766" />
+
 
 ![Empathy Map 4](path/to/empathy_map4.png)
 
