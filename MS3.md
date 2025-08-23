@@ -2,19 +2,86 @@
 
 ## 1. Brainstorming Process [1 point]
 
-### Process Description
-Describe here how your team conducted the brainstorming session. Mention the methodology used (e.g., free brainstorming, brainwriting, SCAMPER, etc.) and how each team member participated.
+### 1.Process Description
+For the brainstorming process, each participant contributed 6 ideas, resulting in a total of 36 ideas. It didn’t matter how unusual the idea was; every participant placed their idea on their assigned colored square, as shown in the evidence. Then with all the ideas we applied SCAMPER to generate more ideas
 
-### Generated Ideas
-- Idea 1: Brief description
-- Idea 2: Brief description
-- Idea 3: Brief description
-- ...
-- Idea N: Brief description
+### Generated Ideas (BrainStorm)
+* Idea 1: Allows cost-sharing with classmates instantly when booking a group study room.
+* Idea 2: Shows rooms near the current location with estimated walking time.
+
+* Idea 3: Syncs with university class schedules to suggest free slots between lectures.
+
+* Idea 4: Students can rent out their dorms or private spaces during free hours.
+
+* Idea 5: Shows exact cost before booking and offers discounts for frequent users.
+
+* Idea 6: University email verification + optional ID scan to reduce fraud and build trust.
+
+* Idea 7: Visible ratings for both hosts and rooms, with badges for “clean,” “quiet,” or “safe.”
+
+* Idea 8: Suggests shorter booking windows (e.g., 30–45 min) to avoid overpaying for idle time.
+
+* Idea 9: Integration with smart locks or QR codes for seamless, safe room access.
+
+* Idea 10: If a user cancels last minute, others nearby get notified for instant booking.
+
+* Idea 11: If a room is full, the app queues the user and alerts them when it’s free.
+
+* Idea 12: Some rooms optimized for solo focus, others for group collaboration.
+
+* Idea 13: Auto-reserves the nearest available room with default preferences.
+
+* Idea 14: Push notifications to extend the booking if the room is still available.
+
+* Idea 15: Earn points for frequent use, reviews, or referrals, redeemable for discounts.
+
+* Idea 16: Option to book the same room every Tuesday/Thursday between classes.
+
+* Idea 17: In-app chat where users can connect, propose joint study sessions, or share bookings.
+
+* Idea 18: Suggests optimal booking length (30, 60, 90 min) based on past usage patterns.
+
+* Idea 19: Generate a shareable link so friends can join/pay for the same room.
+
+* Idea 20: Add-ons like blankets, charging kits, or snacks available for a small fee.
+
+* Idea 21: Before/after use, users upload quick snapshots to ensure accountability.
+
+* Idea 22: Rooms have a “last-cleaned” timestamp and photo proof before booking.
+
+* Idea 23: Optional micro-insurance for laptops or valuables left in the room.
+
+* Idea 24: Digital history of who entered when, visible to users for extra safety.
+
+* Idea 25: Icons for “Wi-Fi tested,” “soundproof,” or “ergonomic chairs” with verified checks.
+
+* Idea 26: Lower prices during off-peak hours to maximize usage.
+
+* Idea 27: Flat monthly fee for unlimited or bundled hours.
+
+* Idea 28: Bring a friend, both get credits for future bookings.
+
+* Idea 29: Partner with nearby cafés so snacks are delivered to the booked room.
+
+* Idea 30: Users can borrow or rent chargers, calculators, or projectors from the room provider.
+
+* Idea 31: Augmented reality directions that guide students from their current location to the reserved room on campus.
+
+* Idea 32: Reserve a room with simple voice commands (e.g., “Book me a quiet study room for 1 hour”).
+
+* Idea 33: Sync with Google/Outlook calendars so study rooms auto-block free time between classes.
+
+* Idea 34: See rooms in the map.
+
+* Idea 35: Search rooms by a range of prices.
+
+* Idea 36: Comment about a room used previously.
+
+### SCAMPER
 
 ### Evidence
 
-![Brainstorming Evidence 1](path/to/image1.png)
+![Brainwriting](https://github.com/user-attachments/assets/339123c2-3271-4939-8f66-6b2a4e4d5614)
 
 ---
 
