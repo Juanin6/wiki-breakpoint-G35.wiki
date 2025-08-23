@@ -79,6 +79,7 @@ Include images, voting tables, matrices, etc.
 ## 4. Personas (3 personas) [3 points]
 
 ### Persona 1
+![Link image](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/personas/persona.png)
 
 ---
 
