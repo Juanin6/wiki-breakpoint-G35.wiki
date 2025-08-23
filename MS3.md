@@ -5,6 +5,10 @@
 ### 1.Process Description
 For the brainstorming process, each participant contributed 6 ideas, resulting in a total of 36 ideas. It didn’t matter how unusual the idea was; every participant placed their idea on their assigned colored square, as shown in the evidence. Then with all the ideas we applied SCAMPER to generate more ideas
 
+### Evidence
+
+![Brainwriting](https://github.com/user-attachments/assets/339123c2-3271-4939-8f66-6b2a4e4d5614)
+
 ### Generated Ideas (BrainStorm)
 * Idea 1: Allows cost-sharing with classmates instantly when booking a group study room.
 * Idea 2: Shows rooms near the current location with estimated walking time.
@@ -117,9 +121,7 @@ For the brainstorming process, each participant contributed 6 ideas, resulting i
 
 * Reverse the room selection flow → Instead of booking first, students post their availability and the app matches them to a room.
 * Reverse the pricing logic → Pay after use, only for actual time spent.
-### Evidence
 
-![Brainwriting](https://github.com/user-attachments/assets/339123c2-3271-4939-8f66-6b2a4e4d5614)
 
 ---
 
