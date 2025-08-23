@@ -49,7 +49,7 @@ Include images, voting tables, matrices, etc.
 
 [Link image](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/empathy_maps/EmpathyMapAlejandroCata%C3%B1o.png)
 
-<img width="500" height="500" alt="Empathy Map Padlet" src="https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/empathy_maps/EmpathyMapAlejandroCata%C3%B1o.png" />
+<img width="500" height="500" alt="Empathy Map Alejandro" src="https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/empathy_maps/EmpathyMapAlejandroCata%C3%B1o.png" />
 
 ---
 
@@ -58,7 +58,7 @@ Include images, voting tables, matrices, etc.
 
 [Link image](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/empathy_maps/EmpathyMapJuanita.png)
 
-<img width="500" height="500" alt="Empathy Map Padlet" src="https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/empathy_maps/EmpathyMapJuanita.png" />
+<img width="500" height="500" alt="Empathy Map Juanita" src="https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/empathy_maps/EmpathyMapJuanita.png" />
 
 ---
 
@@ -76,15 +76,19 @@ Include images, voting tables, matrices, etc.
 
 ---
 
-## 4. Personas (2 personas) [3 points]
+## 4. Personas (3 personas) [3 points]
 
-### Persona 1: [Name]
+### Persona 1
+
+---
+
+### Persona 2  
+![Link image](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/personas/PersonaAlejandro.png)
 
 ---
 
-### Persona 2: [Name]
-
----
+### Persona 3 
+![Link image](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/personas/PersonaJuanita.png)
 
 
 ## 5. Solution Description [3 points]
