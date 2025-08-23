@@ -144,7 +144,9 @@ These overlapping ideas formed a coherent solution direction: an Hourly Room Ren
 
 
 ### Evidence of Selection
-Include images, voting tables, matrices, etc.
+
+![Brainwriting](https://github.com/user-attachments/assets/375b4cab-26d1-403a-9d0e-92c86e8121bc)
+
 
 ---
 
