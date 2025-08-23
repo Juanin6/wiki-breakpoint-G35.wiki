@@ -177,8 +177,8 @@ Include images, voting tables, matrices, etc.
 
 ---
 
-### Empathy Map 5 *(by )*
-**User Description:** 
+### Empathy Map 5 *(by Juan David Duarte)*
+**User Description:** Nicolas, 20, he is a ninth-semester Economics and Mathematics student who spends long days on campus with 2–6 hour gaps between classes and uses that time to rest or get work done, though he often can’t find suitable spaces (this happens 3–4 times a week). He prioritizes proximity to campus, quiet, and comfort; the library is his default option, but it doesn’t work for important meetings and outside it noise is an issue. He also struggles to find seating to eat lunch during peak hours. He sees strong value (8–9/10) in an app to book nearby private spaces, would pay COP 10,000–20,000 per hour, and considers host ratings essential to trust the quality of the place.
 
 ![Empathy Map 5](path/to/empathy_map5.png)
 
