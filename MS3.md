@@ -174,6 +174,7 @@ Include images, voting tables, matrices, etc.
 
 <img width="480" height="558" alt="image" src="https://github.com/user-attachments/assets/41a15b96-5676-43e1-9791-107c5686a766" />
 
+[Link image]
 
 ![Empathy Map 4](path/to/empathy_map4.png)
 
