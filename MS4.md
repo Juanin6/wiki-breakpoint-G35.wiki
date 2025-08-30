@@ -40,17 +40,17 @@ To guide the development and decision-making of the Hourly Room Rental App, 10 k
 
 
 ### 🟩 Type 2 – Diagnostic (4 questions)
-- **Q2:** **Which filters (silence, price, proximity, Wi-Fi, cleanliness) are most used by students when searching for spaces?**  
-- **Q3:** At what time of day (morning, midday, afternoon, night) do most reservation cancellations occur?**  
-- **Q4:** How satisfied are students with the reserved spaces in terms of cleanliness, safety, and comfort?**  
-- **Q5:** What percentage of users abandon the booking flow before completing payment, and at which step does it happen most often?**
+- **Q2:** Which filters (silence, price, proximity, Wi-Fi, cleanliness) are most used by students when searching for spaces?
+- **Q3:** At what time of day (morning, midday, afternoon, night) do most reservation cancellations occur?  
+- **Q4:** How satisfied are students with the reserved spaces in terms of cleanliness, safety, and comfort?  
+- **Q5:** What percentage of users abandon the booking flow before completing payment, and at which step does it happen most often?
 
 
 
 ### 🟨 Type 3 – Predictive (3 questions)
-- **Q6:** Which app features (extend booking, share link, reviews, chat with host) are the least used and should be removed or redesigned?**  
-- **Q7:** What new features do users suggest to improve the experience (e.g., snacks, lockers, recurring bookings)?**  
-- **Q8:** How often do students use the comments and ratings section, and how does this influence the decision to book a space?**
+- **Q6:** Which app features (extend booking, share link, reviews, chat with host) are the least used and should be removed or redesigned?*  
+- **Q7:** *What new features do users suggest to improve the experience (e.g., snacks, lockers, recurring bookings)?*  
+- **Q8:** How often do students use the comments and ratings section, and how does this influence the decision to book a space?
 
 
 
