@@ -5,7 +5,8 @@ Students at the university frequently struggle to find safe, quiet, and availabl
 ### Proposed solution
 We propose a mobile application for the hourly rental of private spaces tailored to the university community. It connects students who need quiet, safe places to study, rest, or work with nearby hosts, centralizing search, booking, payment, and secure access; discovery occurs via a campus-area map with filters, rich listings, host details, and student reviews. Authentication via institutional accounts ensures safety and exclusivity, while a small service fee on each successful transaction sustains the ecosystem for all participants.
 
-## 2. Analytics Persona (New)
+## 2. Analytics Persona
+![Analytics Persona](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/personas/AnalyticsPersona.drawio.png)
 
 
 ## 3 PAS (Problem-Alternative-Solution)
