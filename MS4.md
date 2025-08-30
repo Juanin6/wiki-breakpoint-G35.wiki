@@ -40,5 +40,5 @@ We propose a mobile application for the hourly rental of private spaces tailored
 
 
 ## 6. VD Map (Value–Data Map)
-<img width="1461" height="2043" alt="VD-map MS4 english drawio" src="https://github.com/user-attachments/assets/00ac64a2-9307-4de6-95f9-d1d234c629e5" />
+<img width="1461" height="1743" alt="VD-map MS4 english drawio" src="https://github.com/user-attachments/assets/00ac64a2-9307-4de6-95f9-d1d234c629e5" />
 
