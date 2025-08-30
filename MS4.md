@@ -30,7 +30,7 @@ We propose a mobile application for the hourly rental of private spaces tailored
 
 Para orientar el desarrollo y la toma de decisiones en el **Hourly Room Rental App**, se definieron 10 preguntas clave de negocio, clasificadas en los diferentes tipos solicitados:
 
----
+
 
 ### 🟦 Type 1 – Descriptive (1 pregunta)
 - **Q1:** *What is the average time it takes for the app to load and show the available spaces?*
@@ -38,10 +38,10 @@ Para orientar el desarrollo y la toma de decisiones en el **Hourly Room Rental A
 
 
 ### 🟩 Type 2 – Diagnostic (4 preguntas)
-1. **Which filters (silence, price, proximity, Wi-Fi, cleanliness) are most used by students when searching for spaces?**  
-2. **At what time of day (morning, midday, afternoon, night) do most reservation cancellations occur?**  
-3. **How satisfied are students with the reserved spaces in terms of cleanliness, safety, and comfort?**  
-4. **What percentage of users abandon the booking flow before completing payment, and at which step does it happen most often?**
+- **Q2:** *Which filters (silence, price, proximity, Wi-Fi, cleanliness) are most used by students when searching for spaces?**  
+- **Q3:**At what time of day (morning, midday, afternoon, night) do most reservation cancellations occur?**  
+- **Q4:****How satisfied are students with the reserved spaces in terms of cleanliness, safety, and comfort?**  
+- **Q5:**. **What percentage of users abandon the booking flow before completing payment, and at which step does it happen most often?**
 
 
 
