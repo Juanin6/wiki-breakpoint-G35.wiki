@@ -34,12 +34,12 @@ To guide the development and decision-making of the Hourly Room Rental App, 10 k
 
 
 
-### 🟦 Type 1 – Descriptive (1 pregunta)
+### 🟦 Type 1 – Descriptive (1 questions)
 - **Q1:** *What is the average time it takes for the app to load and show the available spaces?*
 
 
 
-### 🟩 Type 2 – Diagnostic (4 preguntas)
+### 🟩 Type 2 – Diagnostic (4 questions)
 - **Q2:** Which filters (silence, price, proximity, Wi-Fi, cleanliness) are most used by students when searching for spaces?**  
 - **Q3:** At what time of day (morning, midday, afternoon, night) do most reservation cancellations occur?**  
 - **Q4:** How satisfied are students with the reserved spaces in terms of cleanliness, safety, and comfort?**  
@@ -47,19 +47,19 @@ To guide the development and decision-making of the Hourly Room Rental App, 10 k
 
 
 
-### 🟨 Type 3 – Predictive (3 preguntas)
+### 🟨 Type 3 – Predictive (3 questions)
 - **Q6:** Which app features (extend booking, share link, reviews, chat with host) are the least used and should be removed or redesigned?**  
 - **Q7:** What new features do users suggest to improve the experience (e.g., snacks, lockers, recurring bookings)?**  
 - **Q8:** How often do students use the comments and ratings section, and how does this influence the decision to book a space?**
 
 
 
-### 🟧 Type 4 – Descriptive Diagnostic (1 pregunta)
+### 🟧 Type 4 – Descriptive Diagnostic (1 questions)
 - **Q9:** *What patterns exist in space demand by day of the week and time slot (usage peaks)?*
 
 
 
-### 🟥 Type 5 – Prescriptive (1 pregunta)
+### 🟥 Type 5 – Prescriptive (1 questions)
 - **Q10:** *Which user segments (by major, semester, or age) book the most spaces, and what are their main preferences (booking telemetry + satisfaction surveys)?*
 
 
