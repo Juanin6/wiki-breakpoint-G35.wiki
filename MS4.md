@@ -25,15 +25,16 @@ We propose a mobile application for the hourly rental of private spaces tailored
 
 
 ## 5. Business Questions
-1. [Type 1] 
-2. [Type 2] 
-3. [Type 2] 
-4. [Type 2] 
-5. [Type 2] 
-6. [Type 3] 
-7. [Type 3] 
-8. [Type 3] 
-9. [Type 4] 
-10. [Type 5] 
+1. [Type 1] What is the average time it takes for the app to load and show the available spaces?
+2. [Type 2]  Which filters (silence, price, proximity, Wi-Fi, cleanliness) are most used by students when searching for spaces?
+3. [Type 2]  At what time of day (morning, midday, afternoon, night) do most reservation cancellations occur?
+4. [Type 2]  How satisfied are students with the reserved spaces in terms of cleanliness, safety, and comfort?
+5. [Type 2]  What percentage of users abandon the booking flow before completing payment, and at which step does it happen most often?
+6. [Type 3]  Which app features (extend booking, share link, reviews, chat with host) are the least used and should be removed or redesigned?
+7. [Type 3]  What new features do users suggest to improve the experience (e.g., snacks, lockers, recurring bookings)?
+8. [Type 3]  How often do students use the comments and ratings section, and how does this influence the decision to book a space?
+9. [Type 4]  What patterns exist in space demand by day of the week and time slot (usage peaks)?
+10. [Type 5]  Which user segments (by major, semester, or age) book the most spaces, and what are their main preferences (booking telemetry + satisfaction surveys)?
+
 
 ## 6. VD Map (Value–Data Map)
