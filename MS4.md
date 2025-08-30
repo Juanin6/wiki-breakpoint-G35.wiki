@@ -38,17 +38,17 @@ Para orientar el desarrollo y la toma de decisiones en el **Hourly Room Rental A
 
 
 ### 🟩 Type 2 – Diagnostic (4 preguntas)
-- **Q2:** *Which filters (silence, price, proximity, Wi-Fi, cleanliness) are most used by students when searching for spaces?**  
+- **Q2:** Which filters (silence, price, proximity, Wi-Fi, cleanliness) are most used by students when searching for spaces?**  
 - **Q3:** At what time of day (morning, midday, afternoon, night) do most reservation cancellations occur?**  
 - **Q4:** How satisfied are students with the reserved spaces in terms of cleanliness, safety, and comfort?**  
-- **Q5:** **What percentage of users abandon the booking flow before completing payment, and at which step does it happen most often?**
+- **Q5:** What percentage of users abandon the booking flow before completing payment, and at which step does it happen most often?**
 
 
 
 ### 🟨 Type 3 – Predictive (3 preguntas)
-1. **Which app features (extend booking, share link, reviews, chat with host) are the least used and should be removed or redesigned?**  
-2. **What new features do users suggest to improve the experience (e.g., snacks, lockers, recurring bookings)?**  
-3. **How often do students use the comments and ratings section, and how does this influence the decision to book a space?**
+- **Q6:** Which app features (extend booking, share link, reviews, chat with host) are the least used and should be removed or redesigned?**  
+- **Q7:** What new features do users suggest to improve the experience (e.g., snacks, lockers, recurring bookings)?**  
+- **Q8:** How often do students use the comments and ratings section, and how does this influence the decision to book a space?**
 
 
 
