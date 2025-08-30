@@ -62,6 +62,7 @@ Para orientar el desarrollo y la toma de decisiones en el **Hourly Room Rental A
 
 
 ## 6. VD Map (Value–Data Map)
+- [PNG link](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/MS4/VD-map%20MS4%20english.drawio.png)
 - [Draw.io link](https://drive.google.com/file/d/1aOwlegCurLw1bMDUcAHQckWzShzVvzcc/view?usp=sharing)
 - [PDF link](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/MS4/VD-map%20MS4%20english.drawio.pdf)
 
