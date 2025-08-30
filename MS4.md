@@ -34,7 +34,7 @@ To guide the development and decision-making of the Hourly Room Rental App, 10 k
 
 
 
-### 🟦 Type 1 – Descriptive (1 questions)
+### 🟦 Type 1 – Descriptive (1 question)
 - **Q1:** *What is the average time it takes for the app to load and show the available spaces?*
 
 
@@ -54,12 +54,12 @@ To guide the development and decision-making of the Hourly Room Rental App, 10 k
 
 
 
-### 🟧 Type 4 – Descriptive Diagnostic (1 questions)
+### 🟧 Type 4 – Descriptive Diagnostic (1 question)
 - **Q9:** *What patterns exist in space demand by day of the week and time slot (usage peaks)?*
 
 
 
-### 🟥 Type 5 – Prescriptive (1 questions)
+### 🟥 Type 5 – Prescriptive (1 question)
 - **Q10:** *Which user segments (by major, semester, or age) book the most spaces, and what are their main preferences (booking telemetry + satisfaction surveys)?*
 
 
