@@ -40,7 +40,7 @@ To guide the development and decision-making of the Hourly Room Rental App, 10 k
 
 
 ### 🟩 Type 2 – Diagnostic (4 questions)
-- **Q2:** Which filters (silence, price, proximity, Wi-Fi, cleanliness) are most used by students when searching for spaces?**  
+- **Q2:** **Which filters (silence, price, proximity, Wi-Fi, cleanliness) are most used by students when searching for spaces?**  
 - **Q3:** At what time of day (morning, midday, afternoon, night) do most reservation cancellations occur?**  
 - **Q4:** How satisfied are students with the reserved spaces in terms of cleanliness, safety, and comfort?**  
 - **Q5:** What percentage of users abandon the booking flow before completing payment, and at which step does it happen most often?**
