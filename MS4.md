@@ -30,7 +30,7 @@ We propose a mobile application for the hourly rental of private spaces tailored
 
 ## 5. Business Questions
 
-Para orientar el desarrollo y la toma de decisiones en el **Hourly Room Rental App**, se definieron 10 preguntas clave de negocio, clasificadas en los diferentes tipos solicitados:
+To guide the development and decision-making of the Hourly Room Rental App, 10 key business questions were defined, classified into the required types:
 
 
 
