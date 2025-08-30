@@ -39,9 +39,9 @@ Para orientar el desarrollo y la toma de decisiones en el **Hourly Room Rental A
 
 ### 🟩 Type 2 – Diagnostic (4 preguntas)
 - **Q2:** *Which filters (silence, price, proximity, Wi-Fi, cleanliness) are most used by students when searching for spaces?**  
-- **Q3:**At what time of day (morning, midday, afternoon, night) do most reservation cancellations occur?**  
-- **Q4:****How satisfied are students with the reserved spaces in terms of cleanliness, safety, and comfort?**  
-- **Q5:**. **What percentage of users abandon the booking flow before completing payment, and at which step does it happen most often?**
+- **Q3:** At what time of day (morning, midday, afternoon, night) do most reservation cancellations occur?**  
+- **Q4:** How satisfied are students with the reserved spaces in terms of cleanliness, safety, and comfort?**  
+- **Q5:** **What percentage of users abandon the booking flow before completing payment, and at which step does it happen most often?**
 
 
 
