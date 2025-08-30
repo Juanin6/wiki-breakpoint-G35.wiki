@@ -26,6 +26,7 @@ We propose a mobile application for the hourly rental of private spaces tailored
 | 12    | "I want to offer my room/study as a host when I’m not there, but I’m worried about keys, no-shows, and safety." | "I post in WhatsApp, coordinate key handoffs, and collect cash; it’s slow and insecure." | A **hosting module** with **institutional verification**, **digital access** (QR/NFC/smart lock), **optional deposit**, clear **cancellation policy**, and **two-way ratings**; in-app availability calendar and payments. |
 
 ## 4. Context Canvas
+<img width="1280" height="720" alt="Diapositiva1" src="https://github.com/user-attachments/assets/4decd8d6-7081-40cb-b15f-1db5854970a7" />
 
 
 ## 5. Business Questions
