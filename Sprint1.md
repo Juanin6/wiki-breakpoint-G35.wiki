@@ -114,13 +114,11 @@
 ### 🟥 Type 5 – Prescriptive (2 questions)
 - **Q10:** Which user segments (by major, semester, or age) book the most spaces, and what are their main preferences (booking telemetry + satisfaction surveys)?
 
-## 7.Provide a VD Map for your solution
+## 7.VD Map
 
-## 8.Provide FS functional scenarios for your solution.
+## 8.Functional Scenarios
 
-## 9. Provide QS quality scenarios for your solution
+## 9. Quality Scenarios
 
 ## 10. Ethics video
 
-
-***
