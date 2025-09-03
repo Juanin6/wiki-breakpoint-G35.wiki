@@ -125,6 +125,9 @@
 
 
 ## 9. Quality Scenarios
-
+| ID   | Scenario Title | Quality Attributes | App Status & Context | Changes in Context | System Reaction |
+|------|----------------|--------------------|----------------------|--------------------|-----------------|
+| QS1  | Weak connectivity + offline booking attempt | Resilience, Availability, Offline-first, Performance, Data consistency | Carolina (21, student) is browsing available study booths on the app. The Wi-Fi signal drops as she tries to reserve a booth for 60 min. | Network disconnects mid-booking; the request risks failing or double-charging. | App switches to **offline mode**, caches recent results, and places a temporary hold on the selected booth. Booking intent is queued locally with an **idempotent token**. Payment is retried once connectivity is restored; if slot is taken, app suggests nearest alternative. User receives clear feedback and no duplicate charges. |
+| QS2  | Accessibility + NFC fallback in dark environment | Accessibility, Usability, Security (authN/authZ), Responsiveness, Privacy | Evening (7 PM). Andrés (23, host) has linked his NFC tag to the door. Mariana, a student guest, arrives to check in but outdoor lighting is very low, making the QR code unreadable. | User attempts to scan QR but camera cannot detect it; screen brightness is low and she uses screen reader. | App detects accessibility settings and poor lighting. Offers **NFC tap** or numeric access code as secure fallback.  |
 ## 10. Ethics video
 
