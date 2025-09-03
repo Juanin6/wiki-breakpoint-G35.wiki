@@ -1,11 +1,13 @@
-### 0. Micro Sprints
+## 0. Micro Sprints
 ## [MS2](MS2)
 ## [MS3](MS3)
 ## [MS4](MS4)
 
-### 1. Describe the selected problem, the proposed solution, its revenue model and the value proposal of the proposed solution
+## 1. Describe the selected problem, the proposed solution, its revenue model and the value proposal of the proposed solution
 
-### 2. PAS Structure
+## 2. PAS Structure
+
+
 | **#** | **Problem**                                                                                 | **Alternatives**                                                                                                                                          | **Solution**                                                                                                                                           |
 |-------|---------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
 | 1     | "I want to go to a private room with my partner to have intimacy in a safe space."           | "I search in WhatsApp groups like MotelAndes, hoping someone will lend a safe place."                                                                    | An app that lists private spaces available for specific moments, with ratings from previous users to ensure safety and quality.                     |
@@ -21,19 +23,21 @@
 | 11    | "My class got canceled and I need a nearby space to join a meeting/tutoring session for 45 minutes right away." | "I walk around looking for cafés with noise and unstable Wi-Fi." <br> "I ask favors to use an empty office; almost never works on time." | A real-time map with **instant availability by proximity** (includes **walking time**), **short slots (30–60 min)**, bandwidth test, and **QR check-in** to access immediately. |
 | 12    | "I want to offer my room/study as a host when I’m not there, but I’m worried about keys, no-shows, and safety." | "I post in WhatsApp, coordinate key handoffs, and collect cash; it’s slow and insecure." | A **hosting module** with **institutional verification**, **digital access** (QR/NFC/smart lock), **optional deposit**, clear **cancellation policy**, and **two-way ratings**; in-app availability calendar and payments. |
 
-### 3. Provide a Context Canvas for your solution. 
+## 3. Provide a Context Canvas for your solution. 
 
-### 4. Describe XZ personas for your problem. 
+## 4. Describe XZ personas for your problem. 
 
-### 5. Describe XY empathy maps for your problem
+## 5. Describe XY empathy maps for your problem
 
-### 6.Provide a total of 14 business questions using the following restrictions
+## 6.Provide a total of 14 business questions using the following restrictions
 
-### 7.Provide a VD Map for your solution
+## 7.Provide a VD Map for your solution
 
-### 8.Provide FS functional scenarios for your solution.
+## 8.Provide FS functional scenarios for your solution.
 
-### 9. Provide QS quality scenarios for your solution
+## 9. Provide QS quality scenarios for your solution
 
-### 10. Ethics video
+## 10. Ethics video
 
+
+***
