@@ -23,11 +23,67 @@
 | 11    | "My class got canceled and I need a nearby space to join a meeting/tutoring session for 45 minutes right away." | "I walk around looking for cafés with noise and unstable Wi-Fi." <br> "I ask favors to use an empty office; almost never works on time." | A real-time map with **instant availability by proximity** (includes **walking time**), **short slots (30–60 min)**, bandwidth test, and **QR check-in** to access immediately. |
 | 12    | "I want to offer my room/study as a host when I’m not there, but I’m worried about keys, no-shows, and safety." | "I post in WhatsApp, coordinate key handoffs, and collect cash; it’s slow and insecure." | A **hosting module** with **institutional verification**, **digital access** (QR/NFC/smart lock), **optional deposit**, clear **cancellation policy**, and **two-way ratings**; in-app availability calendar and payments. |
 
-## 3. Provide a Context Canvas for your solution. 
+## 3. Context Canvas. 
+<img width="1280" height="720" alt="Diapositiva1" src="https://github.com/user-attachments/assets/4decd8d6-7081-40cb-b15f-1db5854970a7" />
 
-## 4. Describe XZ personas for your problem. 
+## 4. Personas (Prospective & Analytics). 
+### Persona 1
+![Link image](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/personas/persona.png)
 
-## 5. Describe XY empathy maps for your problem
+---
+
+### Persona 2  
+![Link image](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/personas/PersonaAlejandro.png)
+
+---
+
+### Persona 3 
+![Link image](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/personas/PersonaJuanita.png)
+
+## 5. Empathy Maps
+### Empathy Map 1 
+**User Description:** Camila, 20, undergraduate student, sees crowded libraries with “reserved” signs and students wandering building to building guessing which rooms are free; WhatsApp groups full of outdated or duplicate messages; scattered spreadsheets with conflicting times; hosts who reply late or not at all; unclear rules about noise, capacity, and cancellations; and, in nearby student apartments, vague addresses and safety expectations—overall, no single, reliable place to check real-time availability and book a quiet room quickly.
+
+[Link image](https://github.com/Juanin6/wiki-breakpoint-G35/blob/906ec8b6a114eb389492477c15078e2b96b8ca18/empathy_maps/EmpathyMapPadlet.png)
+
+<img width="500" height="500" alt="Empathy Map Padlet" src="https://github.com/Juanin6/wiki-breakpoint-G35/blob/906ec8b6a114eb389492477c15078e2b96b8ca18/empathy_maps/EmpathyMapPadlet.png" />
+
+---
+
+### Empathy Map 2
+**User Description:** Valentina is a 19-year-old undergraduate who lives 1 hour away from the university. She spends long days on campus and often needs a quiet place to study or rest between classes. The library and common areas are usually overcrowded, so she struggles to find suitable spaces.
+
+[Link image](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/empathy_maps/EmpathyMapAlejandroCata%C3%B1o.png)
+
+<img width="500" height="500" alt="Empathy Map Alejandro" src="https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/empathy_maps/EmpathyMapAlejandroCata%C3%B1o.png" />
+
+---
+
+### Empathy Map 3  
+**User Description:** Andrés is a 23-year-old undergraduate student who also works part-time. He has breaks between classes and work, and sometimes needs a quiet private room for studying, resting, or attending online meetings. He prefers booking rooms near campus, like apartments rented by fellow students, because on-campus spaces are unreliable.
+
+[Link image](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/empathy_maps/EmpathyMapJuanita.png)
+
+<img width="500" height="500" alt="Empathy Map Juanita" src="https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/empathy_maps/EmpathyMapJuanita.png" />
+
+---
+
+### Empathy Map 4 
+**User Description:** Mariana, 22, economics student, spends long hours moving between lectures, study groups and part time work, struggles to find a quiet place to rest near campus. She notices crowded lounges and libraries with no free spots, while messaging groups are cluttered with repeated or outdated posts. Informal room listings often have confusing directions, uncertain safety conditions, and inconsistent prices. Many hosts reply slowly or not at all, and cancellations happen without warning. Traditional rental options feel too rigid or expensive for short stays. Overall, she lacks a simple, dependable solution to check real-time availability and reserve a nearby room quickly and safely. [Link image](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/empathy_maps/EmpathyMapAlejandroLancheros.pdf)
+
+<img width="617" height="726" alt="image" src="https://github.com/user-attachments/assets/af1cbc99-2cf3-4dee-b796-c99065470f25" />
+
+
+---
+
+### Empathy Map 5 
+**User Description:** Nicolas, 20, he is a ninth-semester Economics and Mathematics student who spends long days on campus with 2–6 hour gaps between classes and uses that time to rest or get work done, though he often can’t find suitable spaces (this happens 3–4 times a week). He prioritizes proximity to campus, quiet, and comfort; the library is his default option, but it doesn’t work for important meetings and outside it noise is an issue. He also struggles to find seating to eat lunch during peak hours. He sees strong value (8–9/10) in an app to book nearby private spaces, would pay COP 10,000–20,000 per hour, and considers host ratings essential to trust the quality of the place.
+
+[Link image](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/empathy_maps/EmpathyMapJuanDuarte.png)
+
+<img width="617" height="726" alt="EmpathyMapJuanDuarte" src="https://github.com/user-attachments/assets/3669a1f6-38ee-4efa-a127-6f71cebf2f20" />
+
+
 
 ## 6.Provide a total of 14 business questions using the following restrictions
 
