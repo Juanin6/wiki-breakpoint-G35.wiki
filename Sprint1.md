@@ -161,3 +161,5 @@ To guide the development and decision-making of the Hourly Room Rental App, 14 k
 | QS6  | Host no‑show or access failure at check‑in | Resilience, Supportability, Trust & Safety, SLA | Guest arrives at the reserved apartment; QR/key code fails and the host is unreachable for a few minutes. | User risks losing time and the meeting window. | App triggers **1‑tap support** and a **5‑minute escalation**: proposes an equal/better nearby space at no extra cost, issues **instant refund + courtesy credit**, and records an incident affecting the host’s reliability score. |
 ## 10. Ethics video
 
+[Ethics video (SharePoint)](https://uniandes-my.sharepoint.com/personal/a_catano_uniandes_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fa%5Fcatano%5Funiandes%5Fedu%5Fco%2FDocuments%2FUniversidad%2F2025%2D2%2FMoviles%2FVideoFinal%2Emp4&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E9e61d173%2D6a53%2D489f%2D8145%2De6fb532376df)
+
