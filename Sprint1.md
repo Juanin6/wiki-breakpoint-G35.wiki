@@ -3,7 +3,18 @@
 ## [MS3](MS3)
 ## [MS4](MS4)
 
-## 1. Describe the selected problem, the proposed solution, its revenue model and the value proposal of the proposed solution
+## 1. Describe the selected problem, the proposed solution, its revenue model and the value proposal of the proposed solution (Faltante)
+
+### Selected problem
+Students at the university frequently struggle to find safe, quiet, and available private spaces during short breaks between classes. Existing informal methods (e.g., WhatsApp groups) are unreliable, time-consuming, and provide little transparency about availability, quality, or safety. As a result, students waste time, experience stress, and miss opportunities to study, rest, or collaborate effectively.
+
+### Proposed solution
+We propose a mobile application for the hourly rental of private spaces tailored to the university community. It connects students who need quiet, safe places to study, rest, or work with nearby hosts, centralizing search, booking, payment, and secure access; discovery occurs via a campus-area map with filters, rich listings, host details, and student reviews. Authentication via institutional accounts ensures safety and exclusivity, while a small service fee on each successful transaction sustains the ecosystem for all participants.
+
+### Revenue model
+
+### Value proposal
+
 
 ## 2. PAS Structure
 
