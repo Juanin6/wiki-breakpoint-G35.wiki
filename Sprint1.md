@@ -137,6 +137,8 @@ To guide the development and decision-making of the Hourly Room Rental App, 14 k
 ---
 
 ## 7.VD Map
+<img width="1281" height="2093" alt="VD-map MS4 english drawio" src="https://github.com/user-attachments/assets/44ccbe11-e58b-4c21-8a84-ed222bd926c9" />
+
 
 ## 8.Functional Scenarios
 
