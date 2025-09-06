@@ -137,6 +137,9 @@ To guide the development and decision-making of the Hourly Room Rental App, 14 k
 ---
 
 ## 7.VD Map
+- [PNG link](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/MS4/VD-map%20MS4%20english.drawio.png)
+- [Draw.io link](https://drive.google.com/file/d/1aOwlegCurLw1bMDUcAHQckWzShzVvzcc/view?usp=sharing)
+- [PDF link](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/MS4/VD-map%20MS4%20english.drawio.pdf)
 <img width="1281" height="2093" alt="VD-map MS4 english drawio" src="https://github.com/user-attachments/assets/44ccbe11-e58b-4c21-8a84-ed222bd926c9" />
 
 
