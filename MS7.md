@@ -33,20 +33,28 @@ The application we propose centralizes the search, booking, payment, and secure 
 ## Design decisions
 Here we summarize the design decisions already defined and show how they were applied in the native prototype:
 
-- **Colour palette:** ![Colour Palette](link-to-image)  
-  *Rationale:* short explanation.  
+- **Colour palette:**  
+  The app uses **purple (#6A1B9A)** as the primary brand color for buttons, highlights, and the bottom navigation bar.  
+  Secondary tones are light gray and white, providing contrast and readability.  
 
-- **Fonts:** ![Font Example](link-to-image)  
-  *Rationale:* short explanation.  
+- **Fonts:**  
+  The prototype applies **Roboto (sans-serif)** for titles, inputs, and body text.  
+  This choice ensures readability across devices and aligns with Material Design recommendations.  
 
-- **Icons:** ![Icons Example](link-to-image)  
-  *Rationale:* short explanation.  
+- **Icons:**  
+  Material icons (search, filter, favorite, share, navigation) were chosen for consistency and familiarity.  
+  They are simple, monochrome, and instantly recognizable.  
 
-- **Images and illustrations:** ![Image Example](link-to-image)  
-  *Rationale:* short explanation.  
+- **Images and illustrations:**  
+  Listings and detail screens include room images or placeholders to help users quickly evaluate spaces and build trust.  
 
-- **Navigational patterns:** ![Navigation Diagram](link-to-image)  
-  *Rationale:* short explanation (e.g., bottom navigation, stack navigation).  
+- **Navigational patterns:**  
+  The app implements a **bottom navigation bar** with three sections:  
+  - *Explore* (list and search of spaces)  
+  - *Rate* (reviews and ratings)  
+  - *Reservations* (user bookings)  
+  This structure allows smooth navigation between core features with minimal learning curve.  
+
 
 ---
 
@@ -116,4 +124,13 @@ Below are the implemented views with screenshots.
 ![Kotlin Reserve Room 2](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/views_screenshots/Kotlin/reserve_room_2.jpg)  
 
 
+***
 
+---
+
+## Repository links
+
+- [Kotlin repository](https://github.com/breakPoint-moviles-G35/breakPoint_kotlin)  
+- [Flutter repository](https://github.com/breakPoint-moviles-G35/breakPoint_Flutter)  
+
+*Note:* These links point to the full repositories where the code is maintained.
