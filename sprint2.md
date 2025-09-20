@@ -1,1 +1,1 @@
-## [MS7](MS7)
+## [MS7](https://github.com/Juanin6/wiki-breakpoint-G35/wiki/MS7)
