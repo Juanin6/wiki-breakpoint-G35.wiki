@@ -9,14 +9,14 @@
 
 ## Business questions
 
-- Q3: Which filters (silence, price, proximity, Wi-Fi, cleanliness) are most used by students when searching for spaces?
+- Q3: Which filters (silence, price, proximity, Wi-Fi, cleanliness) are most used by students when searching for spaces? **(Type 2/4/*)**
 
-- Q2: How many reservations are made per week, and what is the average booking duration?
+- Q2: How many reservations are made per week, and what is the average booking duration? **(Type 2/4/*)**
 
-- Q4: At what time of day (morning, midday, afternoon, night) do most reservation cancellations occur?
+- Q4: At what time of day (morning, midday, afternoon, night) do most reservation cancellations occur? **(Type 2/4/*)**
 
-- Q7: Which app features (extend booking, share link, reviews, chat with host) are the least used and should be removed or redesigned?
+- Q7: Which app features (extend booking, share link, reviews, chat with host) are the least used and should be removed or redesigned? **(Type 2/3/*)**
 
-- Q11: What patterns exist in space demand by day of the week and time slot (usage peaks)?
+- Q11: What patterns exist in space demand by day of the week and time slot (usage peaks)? **(Type 2/4/*)**
 
-- Q13: Which user segments (by major, semester, or age) book the most spaces, and what are their main preferences (booking telemetry + satisfaction surveys)?
+- Q13: Which user segments (by major, semester, or age) book the most spaces, and what are their main preferences (booking telemetry + satisfaction surveys)? **(Type 2)**
