@@ -70,8 +70,26 @@ Las BQ guían la evolución del producto y la priorización de features. Se mues
 
 > Nota: En el cliente ya se muestra “Horas más reservadas” por espacio (mini‑barras), calculadas a partir de `bookings` de `/space/:id`. Este mismo agregado puede exponerse en backend para dashboards.
 
-### Pipeline for answer the business questions
+### Pipeline to answer business questions
 
-To answer these business questions, we create a pipeline that starts in the databases. This is followed by the transformation process in BigQuery, where the information is periodically refreshed by calling the database. In BigQuery, SQL queries are run on the data we have to make the necessary transformations to answer the business questions. The queries are saved in tables.
+To address the business questions, we designed a data pipeline that follows these steps:
 
-These tables are then consumed from Power BI with the data that answers the business questions.
+Data source: The process begins with the databases, which store the raw operational data.
+
+Data transformation: The data is then processed and transformed in BigQuery, where it is periodically refreshed through direct connections to the database. In BigQuery, we execute SQL queries to clean, transform, and prepare the data needed to answer each business question. The results are stored in dedicated views or tables.
+
+Data visualization: Finally, these tables are consumed in Power BI, where visual reports and dashboards are created to display insights and effectively answer the business questions.
+
+Transfer data from database to BigQuery
+<img width="1900" height="414" alt="image" src="https://github.com/user-attachments/assets/b5369335-c2d7-49cd-9279-37d5e53b3005" />
+
+Transformation of data
+<img width="1552" height="686" alt="image" src="https://github.com/user-attachments/assets/c92dc7bb-5a3b-4ad7-9da9-de9c8681e624" />
+
+Transformed data
+<img width="1342" height="538" alt="image" src="https://github.com/user-attachments/assets/65a3a5e3-672a-4ee4-83b0-cfd1ddec6f62" />
+
+Data visualization:
+[link to power bi] (https://uniandes-my.sharepoint.com/:u:/g/personal/j_duartey_uniandes_edu_co/Eahd_ew9TQROhm5-AFo3VBUBbSRAA0-foQ-w7se796-7Ug?e=3egn9C)
+
+
