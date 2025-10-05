@@ -117,7 +117,7 @@ Source: user profile + bookings
 
 View: grouped bars by segment + preferred attributes
 
-### Resumen tabular
+### Tabular Summary
 
 | BQ | Short question | Main source | Visualization |
 |----|----------------|--------------|----------------|
