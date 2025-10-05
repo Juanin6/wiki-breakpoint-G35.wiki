@@ -14,12 +14,28 @@
 2. Backend Architecture (NestJS, REST API + Patterns)
 ![Mermaid Chart - Create complex, visual diagrams with text  A smarter way of creating diagrams -2025-10-05-032420](https://github.com/user-attachments/assets/55f853f2-736b-47ff-a390-4e45f5d7be8a)
 
+Rationale: Places each pattern where it executes:
+
+State inside BookingModule for lifecycle integrity.
+
+
+Factory encapsulates access token generation.
+
+Adapter & CB isolate SSO/geo.
+
 3.State Pattern – Booking State Model
 
 <img width="490" height="615" alt="image" src="https://github.com/user-attachments/assets/0e58c088-e20e-4172-91c7-dcabadf91a6a" />
 
+**Rationale:** Minimal lifecycle for MVP without payments. Keeps invariants: only confirmed bookings grant valid credentials.
+
+
+
 4.Credentials Model (Factory Pattern – Access)
 ![Mermaid Chart - Create complex, visual diagrams with text  A smarter way of creating diagrams -2025-10-05-033020](https://github.com/user-attachments/assets/b26e5973-5627-4dea-86d5-6e1872d86132)
+
+**Rationale:** Factory centralizes creation, Repository abstracts persistence for testability and swap of data stores.
+
 
 5. Repository Model (Repository Pattern)
 
