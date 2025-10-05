@@ -69,3 +69,9 @@ Las BQ guían la evolución del producto y la priorización de features. Se mues
 | Q13 | Segmentos top | User + Booking | Barras agrupadas |
 
 > Nota: En el cliente ya se muestra “Horas más reservadas” por espacio (mini‑barras), calculadas a partir de `bookings` de `/space/:id`. Este mismo agregado puede exponerse en backend para dashboards.
+
+### Pipeline for answer the business questions
+
+To answer these business questions, we create a pipeline that starts in the databases. This is followed by the transformation process in BigQuery, where the information is periodically refreshed by calling the database. In BigQuery, SQL queries are run on the data we have to make the necessary transformations to answer the business questions. The queries are saved in tables.
+
+These tables are then consumed from Power BI with the data that answers the business questions.
