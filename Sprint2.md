@@ -65,52 +65,71 @@ Optional geodata (geo) in Space; if exact coordinates are missing, the client gr
 
 ## Business Questions (BQ)
 
-Las BQ guían la evolución del producto y la priorización de features. Se muestran con formato amigable y propuesta de visualización.
+The BQs guide product evolution and feature prioritization. They are displayed with a friendly format and suggested visualization.
 
-### Lista priorizada
+## **Prioritized list**
 
-- **Q3 – Uso de filtros**: ¿Qué filtros (silencio, precio, proximidad, Wi‑Fi, limpieza) se usan más al buscar?  
-  - **Tipo**: 2/4/*  
-  - **Fuente**: eventos de búsqueda/telemetría en app  
-  - **Vista sugerida**: barras horizontales por filtro + tendencia semanal
+**Q3 – Filter usage: Which filters (silence, price, proximity, Wi-Fi, cleanliness) are used the most when searching?**
 
-- **Q2 – Volumen y duración**: ¿Cuántas reservas por semana y duración promedio?  
-  - **Tipo**: 2/4/*  
-  - **Fuente**: `booking.slot_start/slot_end` confirmadas  
-  - **Vista**: serie temporal semanal + boxplot de duración
+Type: 2/4/*
 
-- **Q4 – Cancelaciones por franja**: ¿En qué momento del día (mañana/medio día/tarde/noche) se cancelan más?  
-  - **Tipo**: 2/4/*  
-  - **Fuente**: `booking.status = CANCELLED`  
-  - **Vista**: barras apiladas por franja horaria
+Source: search events / app telemetry
 
-- **Q7 – Funcionalidades menos usadas**: ¿Qué features (extender, compartir, reviews, chat) deben simplificarse o retirarse?  
-  - **Tipo**: 2/3/*  
-  - **Fuente**: eventos de uso por feature  
-  - **Vista**: ranking con umbral de decisión y nota de impacto
+Suggested view: horizontal bars per filter + weekly trend
 
-- **Q11 – Patrones de demanda**: ¿Qué patrones existen por día de semana y franja (picos de uso)?  
-  - **Tipo**: 2/4/*  
-  - **Fuente**: `booking` confirmadas  
-  - **Vista**: heatmap día × hora y top‑hours (mini‑barras)
+**Q2 – Volume and duration: How many bookings per week and what is the average duration?**
 
-- **Q13 – Segmentos que más reservan**: ¿Qué segmentos (carrera, semestre, edad) reservan más y sus preferencias?  
-  - **Tipo**: 2  
-  - **Fuente**: perfil de usuario + reservas  
-  - **Vista**: barras agrupadas por segmento + atributos preferidos
+Type: 2/4/*
+
+Source: confirmed booking.slot_start/slot_end
+
+View: weekly time series + duration boxplot
+
+**Q4 – Cancellations by time slot: At what time of day (morning / noon / afternoon / night) do cancellations occur most frequently?**
+
+Type: 2/4/*
+
+Source: booking.status = CANCELLED
+
+View: stacked bars by time slot
+
+**Q7 – Least used features: Which features (extend, share, reviews, chat) should be simplified or removed?**
+
+Type: 2/3/*
+
+Source: usage events per feature
+
+View: ranking with decision threshold and impact note
+
+**Q11 – Demand patterns: What usage patterns exist by day of the week and time slot (peak usage)?**
+
+Type: 2/4/*
+
+Source: confirmed booking
+
+View: day × hour heatmap and top-hours (mini-bars)
+
+**Q13 – Top booking segments: Which segments (major, semester, age) book the most and what are their preferences?**
+
+Type: 2
+
+Source: user profile + bookings
+
+View: grouped bars by segment + preferred attributes
 
 ### Resumen tabular
 
-| BQ | Pregunta corta | Fuente principal | Visualización |
-|---|---|---|---|
-| Q3 | Uso de filtros | Telemetría de búsqueda | Barras + tendencia |
-| Q2 | Reservas/semana y duración | Booking | Serie temporal + boxplot |
-| Q4 | Cancelaciones por franja | Booking (status) | Barras apiladas |
-| Q7 | Features menos usadas | Telemetría de features | Ranking con umbral |
-| Q11 | Picos día×hora | Booking | Heatmap + top‑hours |
-| Q13 | Segmentos top | User + Booking | Barras agrupadas |
+| BQ | Short question | Main source | Visualization |
+|----|----------------|--------------|----------------|
+| Q3 | Filter usage | Search telemetry | Bars + trend |
+| Q2 | Bookings/week and duration | Booking | Time series + boxplot |
+| Q4 | Cancellations by slot | Booking (status) | Stacked bars |
+| Q7 | Least used features | Feature telemetry | Ranking with threshold |
+| Q11 | Day×hour peaks | Booking | Heatmap + top-hours |
+| Q13 | Top segments | User + Booking | Grouped bars |
 
-> Nota: En el cliente ya se muestra “Horas más reservadas” por espacio (mini‑barras), calculadas a partir de `bookings` de `/space/:id`. Este mismo agregado puede exponerse en backend para dashboards.
+
+> Note: The client already displays “Most booked hours” per space (mini-bars), calculated from bookings of /space/:id. This same aggregate can be exposed in the backend for dashboards.
 
 ### Pipeline to answer business questions
 
