@@ -81,24 +81,11 @@ Data transformation: The data is then processed and transformed in BigQuery, whe
 Data visualization: Finally, these tables are consumed in Power BI, where visual reports and dashboards are created to display insights and effectively answer the business questions.
 
 Transfer data from database to BigQuery
-<img width="1900" height="324" alt="image" src="https://github.com/user-attachments/assets/b5369335-c2d7-49cd-9279-37d5e53b3005" />
-
+<img width="1200" height="250" alt="Transfer data" src="https://github.com/user-attachments/assets/b5369335-c2d7-49cd-9279-37d5e53b3005" />
 Transformation of data
-<img width="1552" height="520" alt="image" src="https://github.com/user-attachments/assets/c92dc7bb-5a3b-4ad7-9da9-de9c8681e624" />
-
+<img width="1200" height="300" alt="Transformation process" src="https://github.com/user-attachments/assets/c92dc7bb-5a3b-4ad7-9da9-de9c8681e624" />
 Transformed data
-<img width="1342" height="428" alt="image" src="https://github.com/user-attachments/assets/65a3a5e3-672a-4ee4-83b0-cfd1ddec6f62" />
-
-Data visualization: Is required login with uniandes
-
-![link to power bi] (https://uniandes-my.sharepoint.com/:u:/g/personal/j_duartey_uniandes_edu_co/Eahd_ew9TQROhm5-AFo3VBUBbSRAA0-foQ-w7se796-7Ug?e=3egn9C)
-
-Transfer data from database to BigQuery
-<img width="1200" height="200" alt="Transfer data" src="https://github.com/user-attachments/assets/b5369335-c2d7-49cd-9279-37d5e53b3005" />
-Transformation of data
-<img width="1200" height="250" alt="Transformation process" src="https://github.com/user-attachments/assets/c92dc7bb-5a3b-4ad7-9da9-de9c8681e624" />
-Transformed data
-<img width="1000" height="220" alt="Transformed data" src="https://github.com/user-attachments/assets/65a3a5e3-672a-4ee4-83b0-cfd1ddec6f62" />
+<img width="1000" height="270" alt="Transformed data" src="https://github.com/user-attachments/assets/65a3a5e3-672a-4ee4-83b0-cfd1ddec6f62" />
 Data visualization in Power BI
 
-👉 [View Power BI dashboard](https://uniandes-my.sharepoint.com/:u:/g/personal/j_duartey_uniandes_edu_co/Eahd_ew9TQROhm5-AFo3VBUBbSRAA0-foQ-w7se796-7Ug?e=3egn9C)
+[View Power BI dashboard](https://uniandes-my.sharepoint.com/:u:/g/personal/j_duartey_uniandes_edu_co/Eahd_ew9TQROhm5-AFo3VBUBbSRAA0-foQ-w7se796-7Ug?e=3egn9C)
