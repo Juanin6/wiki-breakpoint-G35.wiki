@@ -10,36 +10,57 @@
 
 1. Mobile App Architecture (MVVM + Repository)
 ![Mermaid Chart - Create complex, visual diagrams with text  A smarter way of creating diagrams -2025-10-05-031110](https://github.com/user-attachments/assets/dba0073d-f0da-4795-b85a-8c7864ae1652)
+**Rationale:**
+- Separates UI, state, and data access so screens stay dumb and testable.
+
+- ViewModels expose reactive state; Repositories hide API/cache changes.
+
+- Enables offline-first later (local cache) without touching UI.
 
 2. Backend Architecture (NestJS, REST API + Patterns)
 ![Mermaid Chart - Create complex, visual diagrams with text  A smarter way of creating diagrams -2025-10-05-032420](https://github.com/user-attachments/assets/55f853f2-736b-47ff-a390-4e45f5d7be8a)
 
-Rationale: Places each pattern where it executes:
+**Rationale:**
+- Modules isolate domains (Users, Spaces, Booking) and scale independently.
 
-State inside BookingModule for lifecycle integrity.
+- Adapters + Circuit Breakers shield flaky SSO/geo, keeping core stable.
 
-
-Factory encapsulates access token generation.
-
-Adapter & CB isolate SSO/geo.
+- Outbox/CQRS/Saga ensure consistent bookings under load and failures.
 
 3.State Pattern – Booking State Model
 
 <img width="490" height="615" alt="image" src="https://github.com/user-attachments/assets/0e58c088-e20e-4172-91c7-dcabadf91a6a" />
 
-**Rationale:** Minimal lifecycle for MVP without payments. Keeps invariants: only confirmed bookings grant valid credentials.
+**Rationale:** 
+- Encodes valid transitions (PENDING→CONFIRMED→CANCELLED/REFUNDED).
 
+- Prevents illegal operations (e.g., issuing access before confirm).
+
+- Simplifies audits and recovery by making status a single source of truth.
 
 
 4.Credentials Model (Factory Pattern – Access)
 ![Mermaid Chart - Create complex, visual diagrams with text  A smarter way of creating diagrams -2025-10-05-033020](https://github.com/user-attachments/assets/b26e5973-5627-4dea-86d5-6e1872d86132)
 
-**Rationale:** Factory centralizes creation, Repository abstracts persistence for testability and swap of data stores.
+**Rationale:** 
+- Centralizes NFC/PIN creation with uniform validation/expiry rules.
+
+- Swaps implementations (e.g., different lock vendors) without touching callers.
+
+- Improves security by standardizing hashing, TTLs, and revocation.
 
 
 5. Repository Model (Repository Pattern)
 
 ![Mermaid Chart - Create complex, visual diagrams with text  A smarter way of creating diagrams -2025-10-05-033117](https://github.com/user-attachments/assets/31c43ca2-e8eb-41bf-a8d6-58686604807a)
+
+**Rationale:**
+
+- Abstracts persistence (Postgres/API) behind interfaces.
+
+- Enables unit tests with in-memory fakes and easy migrations later.
+
+- Keeps business logic independent from transport/storage details.
 
 Architectural decisions look for a balance between fast development , mantenability for the app.
 
