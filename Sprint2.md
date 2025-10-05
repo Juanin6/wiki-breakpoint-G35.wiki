@@ -172,5 +172,102 @@ GROUP BY weekday, daypart
 ORDER BY reservations DESC;
 ```
 
+- For business question 13
+```
+CREATE OR REPLACE VIEW `breakpoints.supabase_data.vw_q13` AS
+WITH prof AS (
+  SELECT
+    el.userId,
+    ANY_VALUE(JSON_VALUE(COALESCE(JSON_EXTRACT_SCALAR(el.payload,'$'), el.payload), '$.profile.major')) AS major,
+    ANY_VALUE(SAFE_CAST(JSON_VALUE(COALESCE(JSON_EXTRACT_SCALAR(el.payload,'$'), el.payload), '$.profile.semester') AS INT64)) AS semester,
+    ANY_VALUE(SAFE_CAST(JSON_VALUE(COALESCE(JSON_EXTRACT_SCALAR(el.payload,'$'), el.payload), '$.profile.age') AS INT64)) AS age,
+    AVG(SAFE_CAST(JSON_VALUE(COALESCE(JSON_EXTRACT_SCALAR(el.payload,'$'), el.payload), '$.satisfaction') AS FLOAT64)) AS avg_sat
+  FROM `breakpoints.supabase_data.event_log` el
+  WHERE LOWER(el.event_type) IN ('survey_submitted','profile_updated','user_profile')
+    AND COALESCE(JSON_EXTRACT_SCALAR(el.payload,'$'), el.payload) IS NOT NULL
+  GROUP BY el.userId
+),
+
+b AS (
+  SELECT userId
+  FROM `breakpoints.supabase_data.booking`
+),
+
+filt_cnt_user AS (
+  WITH filt_raw AS (
+    SELECT
+      el.userId,
+      LOWER(COALESCE(JSON_VALUE(f,'$'), LOWER(REPLACE(f, '"', '')))) AS filter_name
+    FROM `breakpoints.supabase_data.event_log` el,
+         UNNEST(IFNULL(JSON_EXTRACT_ARRAY(COALESCE(JSON_EXTRACT_SCALAR(el.payload,'$'), el.payload), '$.filters'), [])) AS f
+    WHERE LOWER(el.event_type) IN ('search','search_filters','search_applied')
+      AND COALESCE(JSON_EXTRACT_SCALAR(el.payload,'$'), el.payload) IS NOT NULL
+      AND el.userId IS NOT NULL
+  )
+  SELECT
+    userId,
+    CASE WHEN filter_name IN ('wi-fi','wi fi','wifi') THEN 'wifi' ELSE filter_name END AS filter_name,
+    COUNT(*) AS cnt
+  FROM filt_raw
+  WHERE filter_name IS NOT NULL AND filter_name <> ''
+  GROUP BY userId, filter_name
+),
+
+seg AS (
+  SELECT
+    p.userId,
+    p.major,
+    p.semester,
+    CAST(FLOOR(p.age/5)*5 AS INT64) AS age_bin_start
+  FROM prof p
+),
+
+seg_bookers AS (
+  SELECT s.major, s.semester, s.age_bin_start, COUNT(*) AS reservations
+  FROM b
+  JOIN seg s USING (userId)
+  GROUP BY s.major, s.semester, s.age_bin_start
+),
+
+seg_filter_totals AS (
+  SELECT
+    s.major, s.semester, s.age_bin_start,
+    f.filter_name,
+    SUM(f.cnt) AS total_uses
+  FROM seg s
+  JOIN filt_cnt_user f USING (userId)
+  GROUP BY s.major, s.semester, s.age_bin_start, f.filter_name
+),
+
+seg_top AS (
+  SELECT
+    major, semester, age_bin_start, filter_name, total_uses,
+    ROW_NUMBER() OVER (PARTITION BY major, semester, age_bin_start ORDER BY total_uses DESC) AS rn
+  FROM seg_filter_totals
+)
+
+SELECT
+  sb.major,
+  sb.semester,
+  sb.age_bin_start,
+  sb.reservations,
+  AVG(p.avg_sat) AS avg_satisfaction,
+  MAX(IF(st.rn = 1, st.filter_name, NULL)) AS top_filter_1,
+  MAX(IF(st.rn = 2, st.filter_name, NULL)) AS top_filter_2,
+  MAX(IF(st.rn = 3, st.filter_name, NULL)) AS top_filter_3
+FROM seg_bookers sb
+LEFT JOIN prof p
+  ON p.major = sb.major
+  AND p.semester = sb.semester
+  AND CAST(FLOOR(p.age/5)*5 AS INT64) = sb.age_bin_start
+LEFT JOIN seg_top st
+  ON st.major = sb.major
+  AND st.semester = sb.semester
+  AND st.age_bin_start = sb.age_bin_start
+  AND st.rn <= 3
+GROUP BY sb.major, sb.semester, sb.age_bin_start, sb.reservations
+ORDER BY sb.reservations DESC
+LIMIT 100;
+```
 #### Dashboard in power bi
 [View Power BI dashboard](https://uniandes-my.sharepoint.com/:u:/g/personal/j_duartey_uniandes_edu_co/Eahd_ew9TQROhm5-AFo3VBUBbSRAA0-foQ-w7se796-7Ug?e=3egn9C)
