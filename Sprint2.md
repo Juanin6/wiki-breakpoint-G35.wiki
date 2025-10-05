@@ -15,6 +15,7 @@
 ![Mermaid Chart - Create complex, visual diagrams with text  A smarter way of creating diagrams -2025-10-05-032420](https://github.com/user-attachments/assets/55f853f2-736b-47ff-a390-4e45f5d7be8a)
 
 3.State Pattern – Booking State Model
+
 <img width="490" height="615" alt="image" src="https://github.com/user-attachments/assets/0e58c088-e20e-4172-91c7-dcabadf91a6a" />
 
 4.Credentials Model (Factory Pattern – Access)
