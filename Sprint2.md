@@ -8,6 +8,15 @@
 
 ## Architectural design rationale
 
+1. Mobile App Architecture (MVVM + Repository)
+![Mermaid Chart - Create complex, visual diagrams with text  A smarter way of creating diagrams -2025-10-05-031110](https://github.com/user-attachments/assets/dba0073d-f0da-4795-b85a-8c7864ae1652)
+
+2. Backend Architecture (NestJS, REST API + Patterns)
+![Mermaid Chart - Create complex, visual diagrams with text  A smarter way of creating diagrams -2025-10-05-032420](https://github.com/user-attachments/assets/55f853f2-736b-47ff-a390-4e45f5d7be8a)
+
+
+
+
 Las decisiones de arquitectura buscan un balance entre rapidez de desarrollo, mantenibilidad y escalabilidad para una plataforma de reservas por horas.
 
 - **Front-end móvil (Kotlin + Jetpack Compose)**: Permite iteración rápida de UI, navegación declarativa y manejo de estado sencillo. Compose facilita componentes reutilizables (tarjetas de espacios, formularios de auth) y animaciones con menos código imperativo.
