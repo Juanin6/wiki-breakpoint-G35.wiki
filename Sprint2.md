@@ -41,19 +41,27 @@ Adapter & CB isolate SSO/geo.
 
 ![Mermaid Chart - Create complex, visual diagrams with text  A smarter way of creating diagrams -2025-10-05-033117](https://github.com/user-attachments/assets/31c43ca2-e8eb-41bf-a8d6-58686604807a)
 
+Architectural decisions look for a balance between fast development , mantenability for the app.
 
-Las decisiones de arquitectura buscan un balance entre rapidez de desarrollo, mantenibilidad y escalabilidad para una plataforma de reservas por horas.
+Mobile front-end (Kotlin + Jetpack Compose): Enables fast UI iteration, declarative navigation, and simple state handling. Compose allows reusable components (space cards, auth forms) and smooth animations with less imperative code.
 
-- **Front-end móvil (Kotlin + Jetpack Compose)**: Permite iteración rápida de UI, navegación declarativa y manejo de estado sencillo. Compose facilita componentes reutilizables (tarjetas de espacios, formularios de auth) y animaciones con menos código imperativo.
-- **Back-end (NestJS + TypeORM + PostgreSQL)**: Nest promueve modularidad y patrones claros (controllers, services, guards). TypeORM simplifica relaciones ricas (User ↔ Booking ↔ Space) y consultas como disponibilidad por rangos [start, end]. PostgreSQL aporta integridad y tipos fuertes (decimal, enum) para precios/estados.
-- **Autenticación (JWT + Passport)**: Tokens firmados, stateless. Interceptor en el cliente para manejar 401 de forma centralizada (redirigir a Login) y DataStore para persistir la sesión.
-- **Modelo de dominio orientado a reservas**: `Booking` con `slot_start/slot_end`, `status` y vínculos hacia `Space`/`User`. Esto habilita lógica de solapamiento, cálculo de totales, métricas de demanda por hora y auditoría (EventLog).
-- **Disponibilidad y búsqueda**: Endpoint `/space/available` hace join con `bookings` para excluir solapes. El cliente filtra localmente por texto y puede ordenar (precio/relevancia).
-- **Integración Maps/Geocoding (Google Maps)**: Render del mapa y marcadores en cliente; geocodificación/rutas se pueden hacer vía APIs de Google o a través de un proxy backend para control de cuotas.
-- **Observabilidad y DX**: Logs estructurados en servicios críticos (Auth/Booking) y manejo explícito de errores (409, 400, 401). `.env` para secretos (JWT, DB) y `network_security_config` en Android para desarrollo local.
-- **Trade-offs clave**:
-  - Se prioriza velocidad de entrega (calculo de “horas populares” en cliente a partir de `bookings` de `/space/:id`). A futuro puede moverse al backend como agregado/materialized view para eficiencia.
-  - Geodatos opcionales (`geo`) en Space; si faltan coordenadas exactas, el cliente degrada funcionalidad (sin marcador) sin romper la UX.
+Back-end (NestJS + TypeORM + PostgreSQL): Nest promotes modularity and clear patterns (controllers, services, guards). TypeORM simplifies rich relationships (User ↔ Booking ↔ Space) and queries like availability by ranges [start, end]. PostgreSQL provides integrity and strong types (decimal, enum) for prices and statuses.
+
+Authentication (JWT + Passport): Signed, stateless tokens. Client interceptor handles 401s centrally (redirects to Login), and DataStore persists the session locally.
+
+Domain model oriented to bookings: Booking includes slot_start/slot_end, status, and links to Space/User. This enables overlap logic, total calculations, demand metrics by hour, and auditing via EventLog.
+
+Availability and search: The /space/available endpoint joins with bookings to exclude overlaps. The client performs local text filtering and allows sorting (price/relevance).
+
+Maps/Geocoding integration (Google Maps): Renders map and markers on the client; geocoding/routes can be done via Google APIs or through a backend proxy for quota control.
+
+Observability and DX: Structured logs in critical services (Auth/Booking) and explicit error handling (409, 400, 401). .env stores secrets (JWT, DB), and network_security_config in Android enables local development.
+
+Key trade-offs:
+
+Delivery speed is prioritized (calculation of “popular hours” on the client based on bookings from /space/:id). In the future, this can move to the backend as an aggregate/materialized view for efficiency.
+
+Optional geodata (geo) in Space; if exact coordinates are missing, the client gracefully degrades (no marker) without breaking UX.
 
 ## Business Questions (BQ)
 
