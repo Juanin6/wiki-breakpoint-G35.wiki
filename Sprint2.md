@@ -88,4 +88,89 @@ Transformed data
 <img width="1000" height="270" alt="Transformed data" src="https://github.com/user-attachments/assets/65a3a5e3-672a-4ee4-83b0-cfd1ddec6f62" />
 Data visualization in Power BI
 
+
+#### Some transformations (Shorter transformations)
+
+- For business question 2
+```
+CREATE OR REPLACE VIEW `breakpoints.supabase_data.vw_q2` AS
+SELECT
+  FORMAT_DATE('%G-W%V', DATE(DATETIME(TIMESTAMP(slot_start), "America/Bogota"))) AS iso_week,
+  COUNT(*) AS reservations,
+  AVG(TIMESTAMP_DIFF(TIMESTAMP(DATETIME(TIMESTAMP(slot_end),   "America/Bogota")), TIMESTAMP(DATETIME(TIMESTAMP(slot_start), "America/Bogota")), MINUTE)) AS avg_duration_min
+FROM `breakpoints.supabase_data.booking`
+GROUP BY iso_week
+ORDER BY iso_week;
+```
+
+- For business question 4
+```
+CREATE OR REPLACE VIEW `breakpoints.supabase_data.vw_q4` AS
+WITH c AS (
+  SELECT DATETIME(TIMESTAMP(timestamp), "America/Bogota") AS cancel_dt
+  FROM `breakpoints.supabase_data.event_log`
+  WHERE LOWER(event_type) IN ('booking_canceled','reservation_canceled')
+)
+SELECT
+  CASE
+    WHEN EXTRACT(HOUR FROM cancel_dt) BETWEEN 5  AND 11 THEN 'morning'
+    WHEN EXTRACT(HOUR FROM cancel_dt) BETWEEN 12 AND 13 THEN 'midday'
+    WHEN EXTRACT(HOUR FROM cancel_dt) BETWEEN 14 AND 18 THEN 'afternoon'
+    ELSE 'night'
+  END AS daypart,
+  COUNT(*) AS cancellations
+FROM c
+GROUP BY daypart
+ORDER BY cancellations DESC;
+```
+
+- For business question 7
+```
+CREATE OR REPLACE VIEW `breakpoints.supabase_data.vw_q7` AS
+WITH e AS (
+  SELECT
+    LOWER(event_type) AS et,
+    LOWER(JSON_VALUE(payload, '$.action')) AS action
+  FROM `breakpoints.supabase_data.event_log`
+),
+mapped AS (
+  SELECT
+    CASE
+      WHEN et IN ('extend_booking','extend-booking') OR action IN ('extend booking','extend_booking') THEN 'extend booking'
+      WHEN et IN ('share_link','share-link')         OR action IN ('share link','share_link')         THEN 'share link'
+      WHEN et IN ('review_created','review','reviews','review_submitted') OR action IN ('reviews','review') THEN 'reviews'
+      WHEN et IN ('chat_with_host','chat','message_sent') OR action IN ('chat with host','chat')      THEN 'chat with host'
+    END AS feature_name
+  FROM e
+)
+SELECT feature_name, COUNT(*) AS uses
+FROM mapped
+WHERE feature_name IS NOT NULL
+GROUP BY feature_name
+ORDER BY uses ASC;
+```
+
+- For business question 11
+```
+CREATE OR REPLACE VIEW `breakpoints.supabase_data.vw_q11` AS
+WITH rr AS (
+  SELECT DATETIME(TIMESTAMP(slot_start), "America/Bogota") AS start_dt
+  FROM `breakpoints.supabase_data.booking`
+  WHERE slot_start IS NOT NULL
+)
+SELECT
+  FORMAT_DATE('%A', DATE(start_dt)) AS weekday,
+  CASE
+    WHEN EXTRACT(HOUR FROM start_dt) BETWEEN 5  AND 11 THEN 'morning'
+    WHEN EXTRACT(HOUR FROM start_dt) BETWEEN 12 AND 13 THEN 'midday'
+    WHEN EXTRACT(HOUR FROM start_dt) BETWEEN 14 AND 18 THEN 'afternoon'
+    ELSE 'night'
+  END AS daypart,
+  COUNT(*) AS reservations
+FROM rr
+GROUP BY weekday, daypart
+ORDER BY reservations DESC;
+```
+
+#### Dashboard in power bi
 [View Power BI dashboard](https://uniandes-my.sharepoint.com/:u:/g/personal/j_duartey_uniandes_edu_co/Eahd_ew9TQROhm5-AFo3VBUBbSRAA0-foQ-w7se796-7Ug?e=3egn9C)
