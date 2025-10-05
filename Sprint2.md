@@ -1,22 +1,71 @@
 ## [MS7](https://github.com/Juanin6/wiki-breakpoint-G35/wiki/MS7)
 
 ## General Architecture
-<img width="1025" height="497" alt="image" src="https://github.com/user-attachments/assets/60fc9976-24ab-4f42-b334-c8f3c70804ec" />
+<img width="1025" height="497" alt="General Architecture" src="https://github.com/user-attachments/assets/60fc9976-24ab-4f42-b334-c8f3c70804ec" />
 
 ## UML Diagram
-![Mermaid Chart - Create complex, visual diagrams with text  A smarter way of creating diagrams -2025-09-23-165240](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/diagrama.png)
+![UML Diagram](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/diagrama.png)
 
+## Architectural design rationale
 
-## Business questions
+Las decisiones de arquitectura buscan un balance entre rapidez de desarrollo, mantenibilidad y escalabilidad para una plataforma de reservas por horas.
 
-- Q3: Which filters (silence, price, proximity, Wi-Fi, cleanliness) are most used by students when searching for spaces? **(Type 2/4/*)**
+- **Front-end móvil (Kotlin + Jetpack Compose)**: Permite iteración rápida de UI, navegación declarativa y manejo de estado sencillo. Compose facilita componentes reutilizables (tarjetas de espacios, formularios de auth) y animaciones con menos código imperativo.
+- **Back-end (NestJS + TypeORM + PostgreSQL)**: Nest promueve modularidad y patrones claros (controllers, services, guards). TypeORM simplifica relaciones ricas (User ↔ Booking ↔ Space) y consultas como disponibilidad por rangos [start, end]. PostgreSQL aporta integridad y tipos fuertes (decimal, enum) para precios/estados.
+- **Autenticación (JWT + Passport)**: Tokens firmados, stateless. Interceptor en el cliente para manejar 401 de forma centralizada (redirigir a Login) y DataStore para persistir la sesión.
+- **Modelo de dominio orientado a reservas**: `Booking` con `slot_start/slot_end`, `status` y vínculos hacia `Space`/`User`. Esto habilita lógica de solapamiento, cálculo de totales, métricas de demanda por hora y auditoría (EventLog).
+- **Disponibilidad y búsqueda**: Endpoint `/space/available` hace join con `bookings` para excluir solapes. El cliente filtra localmente por texto y puede ordenar (precio/relevancia).
+- **Integración Maps/Geocoding (Google Maps)**: Render del mapa y marcadores en cliente; geocodificación/rutas se pueden hacer vía APIs de Google o a través de un proxy backend para control de cuotas.
+- **Observabilidad y DX**: Logs estructurados en servicios críticos (Auth/Booking) y manejo explícito de errores (409, 400, 401). `.env` para secretos (JWT, DB) y `network_security_config` en Android para desarrollo local.
+- **Trade-offs clave**:
+  - Se prioriza velocidad de entrega (calculo de “horas populares” en cliente a partir de `bookings` de `/space/:id`). A futuro puede moverse al backend como agregado/materialized view para eficiencia.
+  - Geodatos opcionales (`geo`) en Space; si faltan coordenadas exactas, el cliente degrada funcionalidad (sin marcador) sin romper la UX.
 
-- Q2: How many reservations are made per week, and what is the average booking duration? **(Type 2/4/*)**
+## Business Questions (BQ)
 
-- Q4: At what time of day (morning, midday, afternoon, night) do most reservation cancellations occur? **(Type 2/4/*)**
+Las BQ guían la evolución del producto y la priorización de features. Se muestran con formato amigable y propuesta de visualización.
 
-- Q7: Which app features (extend booking, share link, reviews, chat with host) are the least used and should be removed or redesigned? **(Type 2/3/*)**
+### Lista priorizada
 
-- Q11: What patterns exist in space demand by day of the week and time slot (usage peaks)? **(Type 2/4/*)**
+- **Q3 – Uso de filtros**: ¿Qué filtros (silencio, precio, proximidad, Wi‑Fi, limpieza) se usan más al buscar?  
+  - **Tipo**: 2/4/*  
+  - **Fuente**: eventos de búsqueda/telemetría en app  
+  - **Vista sugerida**: barras horizontales por filtro + tendencia semanal
 
-- Q13: Which user segments (by major, semester, or age) book the most spaces, and what are their main preferences (booking telemetry + satisfaction surveys)? **(Type 2)**
+- **Q2 – Volumen y duración**: ¿Cuántas reservas por semana y duración promedio?  
+  - **Tipo**: 2/4/*  
+  - **Fuente**: `booking.slot_start/slot_end` confirmadas  
+  - **Vista**: serie temporal semanal + boxplot de duración
+
+- **Q4 – Cancelaciones por franja**: ¿En qué momento del día (mañana/medio día/tarde/noche) se cancelan más?  
+  - **Tipo**: 2/4/*  
+  - **Fuente**: `booking.status = CANCELLED`  
+  - **Vista**: barras apiladas por franja horaria
+
+- **Q7 – Funcionalidades menos usadas**: ¿Qué features (extender, compartir, reviews, chat) deben simplificarse o retirarse?  
+  - **Tipo**: 2/3/*  
+  - **Fuente**: eventos de uso por feature  
+  - **Vista**: ranking con umbral de decisión y nota de impacto
+
+- **Q11 – Patrones de demanda**: ¿Qué patrones existen por día de semana y franja (picos de uso)?  
+  - **Tipo**: 2/4/*  
+  - **Fuente**: `booking` confirmadas  
+  - **Vista**: heatmap día × hora y top‑hours (mini‑barras)
+
+- **Q13 – Segmentos que más reservan**: ¿Qué segmentos (carrera, semestre, edad) reservan más y sus preferencias?  
+  - **Tipo**: 2  
+  - **Fuente**: perfil de usuario + reservas  
+  - **Vista**: barras agrupadas por segmento + atributos preferidos
+
+### Resumen tabular
+
+| BQ | Pregunta corta | Fuente principal | Visualización |
+|---|---|---|---|
+| Q3 | Uso de filtros | Telemetría de búsqueda | Barras + tendencia |
+| Q2 | Reservas/semana y duración | Booking | Serie temporal + boxplot |
+| Q4 | Cancelaciones por franja | Booking (status) | Barras apiladas |
+| Q7 | Features menos usadas | Telemetría de features | Ranking con umbral |
+| Q11 | Picos día×hora | Booking | Heatmap + top‑hours |
+| Q13 | Segmentos top | User + Booking | Barras agrupadas |
+
+> Nota: En el cliente ya se muestra “Horas más reservadas” por espacio (mini‑barras), calculadas a partir de `bookings` de `/space/:id`. Este mismo agregado puede exponerse en backend para dashboards.
