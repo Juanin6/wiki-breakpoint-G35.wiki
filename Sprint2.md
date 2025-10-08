@@ -260,4 +260,4 @@ ORDER BY reservations DESC;
 
 
 ## Ethic video:
-https://youtu.be/JhA693U90FQ
+https://drive.google.com/drive/folders/1F2A7uUh9AE_pIOp4QuvS0CcdxVMoxsHi?usp=sharing
