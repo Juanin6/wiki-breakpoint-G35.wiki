@@ -257,3 +257,7 @@ ORDER BY reservations DESC;
 
 #### Dashboard in power bi
 [View Power BI dashboard](https://uniandes-my.sharepoint.com/:u:/g/personal/j_duartey_uniandes_edu_co/Eahd_ew9TQROhm5-AFo3VBUBbSRAA0-foQ-w7se796-7Ug?e=3egn9C)
+
+
+## Ethic video:
+https://youtu.be/JhA693U90FQ
