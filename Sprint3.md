@@ -4,7 +4,9 @@ In this sprint, key functionalities of the mobile application were developed and
 
 The main goal was to optimize app performance under real network conditions and enhance user experience, ensuring that critical operations (such as authentication, loading spaces, and recommendations) function properly even without an internet connection.
 
-## 2. Implemented Functionalities (Flutter)
+## 2. Implemented Functionalities 
+
+### 1. Flutter
 
 User authentication with local credential storage (for offline login).
 
@@ -24,6 +26,7 @@ Eventual connectivity management, allowing login and access to saved spaces even
 (To be completed)
 
 ## 4. Eventual Connectivity Strategy
+
 Scenarios Managed
 
 Offline Authentication:
