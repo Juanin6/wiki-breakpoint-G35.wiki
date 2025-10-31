@@ -12,13 +12,13 @@ User authentication with local credential storage (for offline login).
 
 Parallel data loading, including:
 
-List of available spaces.
+- List of available spaces.
 
-Personalized recommendations.
+- Personalized recommendations.
 
-Sorting (by price) of spaces using cached data.
+- Sorting (by price) of spaces using cached data.
 
-Eventual connectivity management, allowing login and access to saved spaces even without connection.
+- Eventual connectivity management, allowing login and access to saved spaces even without connection.
 
 
 ## 3. Business Questions (BQ)
@@ -26,6 +26,8 @@ Eventual connectivity management, allowing login and access to saved spaces even
 (To be completed)
 
 ## 4. Eventual Connectivity Strategy
+
+### 1. Flutter
 
 Scenarios Managed
 
@@ -50,29 +52,37 @@ When connectivity is lost, critical functions (login, spaces, and reservations) 
 
 Upon reconnecting, the app synchronizes data with the server, ensuring updates are consistent.
 
+
 ## 5. Local Storage Strategy
+
+### 1. Flutter
 
 Local storage is used for login authentication, saving:
 
-User id.
+- User id.
 
-Session token or basic credentials.
+- Session token or basic credentials.
 
 This enables access to the app without requiring an immediate connection, effectively supporting an offline mode.
 
-(Specify the storage mechanism, e.g., SharedPreferences, SQLite, Room, CoreData, etc.)
+
 
 ## 6. Multi-threading / Concurrency Strategy
 
+### 1. Flutter
+
+
 To optimize loading performance:
 
-The app performs parallel loading of the spaces list and personalized recommendations.
+- The app performs parallel loading of the spaces list and personalized recommendations.
 
-This significantly reduces waiting time and improves the overall user experience.
+- This significantly reduces waiting time and improves the overall user experience.
 
-(Add here whether you used coroutines, threads, async/await, etc.)
+
 
 7. Caching Strategy
+
+### 1. Flutter
 
 The app caches space information to allow local operations, such as:
 
