@@ -76,7 +76,7 @@ To optimize loading performance:
 
 
 
-7. Caching Strategy
+## 7. Caching Strategy
 
 ### 1. Flutter
 
