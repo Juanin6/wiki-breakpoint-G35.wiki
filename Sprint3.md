@@ -31,26 +31,22 @@ Parallel data loading, including:
 
 Scenarios Managed
 
-Offline Authentication:
+- Offline Authentication:
 If the user has already logged in and their id exists in local storage, the app allows access even without an internet connection.
 
-Persistence of Previous Spaces:
+- Persistence of Previous Spaces:
 Previously loaded spaces are stored locally; when there is no connection, the cached data is displayed.
 
-Viewing Active Reservations Offline (NEW):
+- Viewing Active Reservations Offline:
 When there is no connection, the user can view their active reservations regardless of network availability.
 
-Reservations remain synchronized locally when connected.
+1. Reservations remain synchronized locally when connected.
 
-In offline mode, the app shows the last available version.
+2. In offline mode, the app shows the last available version.
 
-Once the connection is restored, the app revalidates and updates the reservation statuses automatically.
+3. Once the connection is restored, the app revalidates and updates the reservation statuses automatically.
 
-App Behavior
 
-When connectivity is lost, critical functions (login, spaces, and reservations) continue to operate using local data.
-
-Upon reconnecting, the app synchronizes data with the server, ensuring updates are consistent.
 
 
 ## 5. Local Storage Strategy
