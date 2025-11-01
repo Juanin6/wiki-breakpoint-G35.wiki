@@ -209,3 +209,8 @@ Sorting spaces by price without requiring a new server query.
 - In-memory cache: LRU cache (process-wide) for the spaces list with a 5‑minute TTL. Client-side sorting by price happens on the cached dataset to avoid redundant network calls.
 - Persistent cache (DataStore): last successful spaces list, last 5 space details, and the user’s bookings are saved as JSON. These are used to render Explore and Reservations in read-only offline mode.
 - Cache invalidation: the LRU cache is refreshed on demand or upon TTL expiry; persistent entries are overwritten on successful fetches.
+
+
+## 6. Ethics video 
+
+https://youtu.be/jdvTUfMwlgY
