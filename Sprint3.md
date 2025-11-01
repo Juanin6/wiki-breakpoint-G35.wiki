@@ -79,7 +79,7 @@ Team member: Juanita Gil Arango
 Type: 2/4
 Source: booking.slot_start / booking.slot_end
 Suggested view: Bar chart of reservations per start hour + line for avg session duration.
-Team member: JKuan David Duarte
+Team member: Juan David Duarte
 
 ---
 
