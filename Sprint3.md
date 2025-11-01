@@ -31,6 +31,7 @@ The BQs guide product evolution and feature prioritization. They are displayed w
 Type: 2
 Source: post-booking surveys / review table
 Suggested view: radar chart or satisfaction matrix (1–5 scale)
+Team member: Juan Nicolas Suarez
 
 ---
 
@@ -38,6 +39,7 @@ Suggested view: radar chart or satisfaction matrix (1–5 scale)
 Type: 3
 Source: reviews table + booking conversions
 Suggested view: scatter plot (rating vs conversion) + trend line
+Team member: Jose David Martinez
 
 ---
 
@@ -45,6 +47,7 @@ Suggested view: scatter plot (rating vs conversion) + trend line
 Type: 3
 Source: historical booking extensions
 Suggested view: probability distribution + predictive model summary
+Team member: Alejandro Lancheros 
 
 ---
 
@@ -52,7 +55,7 @@ Suggested view: probability distribution + predictive model summary
 Type: 4
 Source: booking.geo / space metadata
 Suggested view: campus heatmap + ranking of top buildings
-
+Team member: Alejandro Cataño Cardona 
 
 ---
 
@@ -60,13 +63,14 @@ Suggested view: campus heatmap + ranking of top buildings
 Type: 5
 Source: loyalty program tests / behavioral data
 Suggested view: A/B results + bar chart of impact on repeat rate
-
+Team member: Juanita Gil Arango 
 ---
 
 **Q15 – Peak usage: At what hours of the day do students book spaces the most, and how long do they typically stay?
 Type: 2/4/*
 Source: booking.slot_start / booking.slot_end
 Suggested view: Bar chart of reservations per start hour + line for avg session duration.
+Team member: JKuan David Duarte
 
 ---
 
