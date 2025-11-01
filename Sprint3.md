@@ -27,30 +27,10 @@ The BQs guide product evolution and feature prioritization. They are displayed w
 
 ### **list**
 
-**Q1 – App performance: What is the average time it takes for the app to load and display available spaces?**
-Type: 1
-Source: app telemetry / load events
-Suggested view: line chart (load time trend) + histogram (distribution)
-
----
 **Q5 – User satisfaction: How satisfied are students with the reserved spaces in terms of cleanliness, safety, and comfort?**
 Type: 2
 Source: post-booking surveys / review table
 Suggested view: radar chart or satisfaction matrix (1–5 scale)
-
----
-
-**Q6 – Drop-off analysis: What percentage of users abandon the booking flow before completing payment, and at which step does it happen most often?**
-Type: 2
-Source: funnel telemetry / checkout events
-Suggested view: funnel diagram + bar chart per step
-
----
-
-**Q8 – Feature suggestions: What new features do users suggest to improve the experience (e.g., snacks, lockers, recurring bookings)?**
-Type: 3
-Source: feedback forms / app survey responses
-Suggested view: word cloud + frequency table
 
 ---
 
@@ -83,18 +63,23 @@ Suggested view: A/B results + bar chart of impact on repeat rate
 
 ---
 
+**Q15 – Peak usage: At what hours of the day do students book spaces the most, and how long do they typically stay?
+Type: 2/4/*
+Source: booking.slot_start / booking.slot_end
+Suggested view: Bar chart of reservations per start hour + line for avg session duration.
+
+---
+
 ### **Summary**
 
 | BQ  | Short question             | Main source        | Visualization          |
 | --- | -------------------------- | ------------------ | ---------------------- |
-| Q1  | App load time              | App telemetry      | Line + histogram       |
 | Q5  | Satisfaction levels        | Survey data        | Radar / matrix         |
-| Q6  | Booking drop-off           | Funnel telemetry   | Funnel + bars          |
-| Q8  | Suggested features         | Feedback           | Word cloud + table     |
 | Q9  | Reviews impact             | Reviews + Bookings | Scatter + trend        |
 | Q10 | Extension likelihood       | Booking history    | Probability plot       |
 | Q12 | High-demand areas          | Space geo data     | Campus heatmap         |
 | Q14 | Retention incentives       | Behavioral data    | A/B results + bars     |
+| Q15 | Peak usage                 | booking            | Bar chart              |
 
 ---
 
