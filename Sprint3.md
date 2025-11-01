@@ -20,7 +20,7 @@ Parallel data loading, including:
 
 - Eventual connectivity management, allowing login and access to saved spaces even without connection.
 
-
+---
 
 ## 3. Business Questions (BQ)
 The BQs guide product evolution and feature prioritization. They are displayed with a friendly format and suggested visualization.
@@ -47,13 +47,6 @@ Suggested view: funnel diagram + bar chart per step
 
 ---
 
-**Q7 – Least used features: Which features (extend, share, reviews, chat) should be simplified or removed?**
-Type: 2/3/*
-Source: usage events per feature
-Suggested view: ranking with threshold and impact note
-
----
-
 **Q8 – Feature suggestions: What new features do users suggest to improve the experience (e.g., snacks, lockers, recurring bookings)?**
 Type: 3
 Source: feedback forms / app survey responses
@@ -75,24 +68,11 @@ Suggested view: probability distribution + predictive model summary
 
 ---
 
-**Q11 – Demand patterns: What usage patterns exist by day of the week and time slot (peak usage)?**
-Type: 2/4/*
-Source: confirmed booking
-Suggested view: day × hour heatmap + top-hours (mini-bars)
-
----
-
 **Q12 – High-demand zones: Which campus areas or buildings show the highest demand for hourly rentals?**
 Type: 4
 Source: booking.geo / space metadata
 Suggested view: campus heatmap + ranking of top buildings
 
----
-
-**Q13 – Top booking segments: Which segments (major, semester, age) book the most and what are their preferences?**
-Type: 5
-Source: user profile + bookings
-Suggested view: grouped bars by segment + preferred attributes
 
 ---
 
@@ -108,18 +88,12 @@ Suggested view: A/B results + bar chart of impact on repeat rate
 | BQ  | Short question             | Main source        | Visualization          |
 | --- | -------------------------- | ------------------ | ---------------------- |
 | Q1  | App load time              | App telemetry      | Line + histogram       |
-| Q2  | Bookings/week and duration | Booking            | Time series + boxplot  |
-| Q3  | Filter usage               | Search telemetry   | Bars + trend           |
-| Q4  | Cancellations by slot      | Booking (status)   | Stacked bars           |
 | Q5  | Satisfaction levels        | Survey data        | Radar / matrix         |
 | Q6  | Booking drop-off           | Funnel telemetry   | Funnel + bars          |
-| Q7  | Least used features        | Feature telemetry  | Ranking with threshold |
 | Q8  | Suggested features         | Feedback           | Word cloud + table     |
 | Q9  | Reviews impact             | Reviews + Bookings | Scatter + trend        |
 | Q10 | Extension likelihood       | Booking history    | Probability plot       |
-| Q11 | Day×hour peaks             | Booking            | Heatmap + top-hours    |
 | Q12 | High-demand areas          | Space geo data     | Campus heatmap         |
-| Q13 | Top user segments          | User + Booking     | Grouped bars           |
 | Q14 | Retention incentives       | Behavioral data    | A/B results + bars     |
 
 ---
