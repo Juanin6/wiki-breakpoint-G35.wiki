@@ -112,8 +112,9 @@ To address the business questions, the data pipeline follows these steps:
 
 **Transformed data** <img width="1000" height="270" alt="Transformed data" src="https://github.com/user-attachments/assets/65a3a5e3-672a-4ee4-83b0-cfd1ddec6f62" />
 
-**Data visualization in Power BI**
-*(Dashboard cards and visual KPIs per BQ)*
+
+### Dashboard in power bi
+[View Power BI dashboard](https://uniandes-my.sharepoint.com/:u:/g/personal/j_duartey_uniandes_edu_co/Eahd_ew9TQROhm5-AFo3VBUBbSRAA0-foQ-w7se796-7Ug?e=3egn9C)
 
 ---
 
