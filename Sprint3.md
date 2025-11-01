@@ -72,6 +72,7 @@ Type: 5
 Source: loyalty program tests / behavioral data
 Suggested view: A/B results + bar chart of impact on repeat rate
 Team member: Juanita Gil Arango 
+
 ---
 
 **Q15 – Peak usage: At what hours of the day do students book spaces the most, and how long do they typically stay?**
