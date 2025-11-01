@@ -91,9 +91,9 @@ To address the business questions, the data pipeline follows these steps:
 2. **Data transformation:** Data is processed and transformed in **BigQuery**, refreshed periodically through direct connections to the operational DB. SQL queries clean, aggregate, and prepare data for each business question.
 3. **Data visualization:** Prepared views are connected to **Power BI**, where reports and dashboards display insights that directly answer the BQs.
 
-**Transfer data from database to BigQuery** <img width="1836" height="606" alt="image" src="https://github.com/user-attachments/assets/e0ed3c43-ac76-4dcc-bb88-7600f73889c5" />
+**Transfer data from database to BigQuery** <img width="1836" height="406" alt="image" src="https://github.com/user-attachments/assets/e0ed3c43-ac76-4dcc-bb88-7600f73889c5" />
 
-**Transformation of data** <img width="1200" height="300" alt="Transformation process" src="https://github.com/user-attachments/assets/c92dc7bb-5a3b-4ad7-9da9-de9c8681e624" />
+**Transformation of data** <img width="1456" height="676" alt="image" src="https://github.com/user-attachments/assets/479c1c6e-9791-4fdc-a915-a474056f2ea8" />
 
 **Transformed data** <img width="1000" height="270" alt="Transformed data" src="https://github.com/user-attachments/assets/65a3a5e3-672a-4ee4-83b0-cfd1ddec6f62" />
 
