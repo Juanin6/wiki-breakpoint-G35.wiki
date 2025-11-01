@@ -1,3 +1,94 @@
+## Sprint 3 – App Kotlin (Jetpack Compose) + Backend NestJS
+
+### Objetivos del sprint
+- Implementar una estrategia de caching en la app para la lista de espacios y exponer orden por precio.
+- Incorporar concurrencia (coroutines) para cargar en paralelo espacios y recomendaciones.
+- Agregar recomendaciones personalizadas en base al historial del usuario (backend + app).
+- Mejorar UX: ocultar lat/long en tarjetas, mostrar precio formateado y botón de filtro de precio.
+- Robustez: fallback offline a caché local y unificación de carga con retry/refresh.
+
+---
+
+### Entregables clave
+
+1) Caching en memoria (LruCache) con TTL 5 min
+- Implementado en `SpaceRepository` (nivel proceso mediante `companion object`).
+- Cachea la respuesta de `GET /space` y expone `getSpacesSortedByPriceCached(forceRefresh: Boolean = false)`.
+- TTL 5 minutos; el botón "Actualizar" fuerza red (omitiendo caché).
+
+2) Orden por precio y UI de filtro
+- Carga inicial ya llega ordenada por precio ascendente.
+- Botón "Precio" (entre "Actualizar" y "Ver mapa") con dos opciones: menor→mayor y mayor→menor (orden local, sin llamadas de red).
+- Tarjetas actualizadas: no se muestra geo con lat/long; se muestra precio como `$99 COP` (o "Gratis").
+
+3) Concurrencia con Kotlin Coroutines
+- En `ExploreScreen` se ejecutan en paralelo:
+  - Carga de espacios (con caché)
+  - Carga de perfil (`/auth/profile`) para obtener `user.id`
+- Tras obtener el perfil, se solicitan en segundo plano las recomendaciones personalizadas.
+
+4) Recomendaciones personalizadas (backend + app)
+- Backend: endpoint `GET /space/recommendations/{userId}` que:
+  - Usa el historial reciente de reservas del usuario.
+  - Calcula coincidencias por amenities; desempata por mejor `rating_avg` y luego menor `price`.
+  - Excluye espacios ya reservados por el usuario.
+- App: sección "Recomendados" (LazyRow) con chips que muestran título y precio; navega al detalle.
+
+5) Robustez y offline-first
+- Se integró `CacheManager` (caché local simple) como fallback cuando falla la red: si hay datos cacheados previos, se muestran en modo offline.
+- Un único método `loadSpaces(forceRefresh)` unifica: caché en memoria, fetch, cacheo local, recomendaciones y retry.
+
+---
+
+### Cambios técnicos (referencia)
+- App (Kotlin):
+  - `SpaceRepository`: LruCache de `List<SpaceDto>` con TTL y métodos cacheados; `getRecommendations(userId)`.
+  - `MainActivity.kt` (Explore):
+    - Carga en paralelo con `coroutineScope { async { ... } }`.
+    - Sección "Recomendados" (LazyRow) y botón "Precio".
+    - `loadSpaces(forceRefresh)` con fallback a `CacheManager` si falla la red.
+  - `Api.kt`: `SpaceApi.recommendations(userId)` agregado.
+- Backend (NestJS):
+  - `space.controller.ts`: rutas `GET /space/sorted`, `GET /space/recommendations/:userId`.
+  - `space.service.ts`: lógica de orden por precio y recomendación por amenities + rating.
+
+---
+
+### Cómo correr y probar (dev local)
+1) Backend
+   - Exportar variables: `JWT_SECRET`, `PORT` (opcional). Por defecto corre en `3000`.
+   - `npm run start:dev`
+
+2) App Android
+   - En `App/local.properties` definir `BACKEND_BASE_URL`:
+     - Emulador AVD: `http://10.0.2.2:3000/`
+     - Dispositivo físico: `http://<IP_PC>:3000/`
+   - Confirmar `network_security_config.xml` permite esa IP/puerto.
+   - Instalar: `./gradlew installDebug`
+
+3) Validaciones
+   - Caching: entrar a Explore → ver 1 GET `/space`; volver antes de 5 min → no hay nuevo GET.
+   - Filtro de precio: usar botón "Precio" (no dispara red).
+   - Concurrencia: al abrir Explore verás en backend casi simultáneos `/space` y `/auth/profile`; luego `/space/recommendations/{userId}`.
+   - Offline: tras una carga exitosa, apaga backend y entra a Explore → lista desde caché local; "Actualizar" fallará.
+
+---
+
+### Criterios de aceptación
+- La lista principal se muestra ordenada por precio ascendente en la carga inicial.
+- Volver a Explore dentro de 5 min no ejecuta un nuevo `GET /space` salvo que se use "Actualizar".
+- El botón "Precio" ordena localmente; las tarjetas muestran `$<monto> COP` sin lat/long.
+- Recomendaciones aparecen cuando el usuario tiene historial; la sección no rompe la UI si está vacía.
+- En ausencia de red, si hubo una carga previa exitosa, se muestran datos offline.
+
+---
+
+### Próximos pasos (propuestos)
+- Cachear recomendaciones por `userId` con TTL (evitar llamadas repetidas).
+- Memorizar `userId` en memoria para evitar `/auth/profile` en cada entrada a Explore.
+- Manejo automático de 401: limpiar token y navegar a Login (UX más clara).
+- Documentar en README: matrices de IP/puerto por entorno y troubleshooting de AVD/dispositivo.
+
 ## 1. General Sprint Description
 
 In this sprint, key functionalities of the mobile application were developed and improved, integrating advanced eventual connectivity, local storage, multi-threading, and caching strategies.
