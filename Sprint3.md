@@ -93,9 +93,9 @@ To address the business questions, the data pipeline follows these steps:
 
 **Transfer data from database to BigQuery** <img width="1836" height="406" alt="image" src="https://github.com/user-attachments/assets/e0ed3c43-ac76-4dcc-bb88-7600f73889c5" />
 
-**Transformation of data** <img width="1456" height="676" alt="image" src="https://github.com/user-attachments/assets/479c1c6e-9791-4fdc-a915-a474056f2ea8" />
+**Transformation of data** <img width="1198" height="458" alt="image" src="https://github.com/user-attachments/assets/c17da4c1-6bf3-4917-a243-9b72f758ca66" />
 
-**Transformed data** <img width="1000" height="270" alt="Transformed data" src="https://github.com/user-attachments/assets/65a3a5e3-672a-4ee4-83b0-cfd1ddec6f62" />
+**Transformed data** <img width="1296" height="664" alt="image" src="https://github.com/user-attachments/assets/2f29ca78-4a38-4c37-88c3-eb1fd8c905c2" />
 
 
 ### Dashboard in power bi
