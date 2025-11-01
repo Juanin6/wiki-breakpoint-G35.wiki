@@ -20,6 +20,14 @@ Parallel data loading, including:
 
 - Eventual connectivity management, allowing login and access to saved spaces even without connection.
 
+### 2. Android (Kotlin)
+
+- Authentication with JWT persisted locally (DataStore) enabling offline access when a valid token exists.
+- Parallel loading on Explore: spaces (sorted by price) and user profile are fetched concurrently; recommendations load right after the profile resolves.
+- Local caching of spaces (list) and user bookings to support read-only offline mode.
+- Nearest spaces and recommendations endpoints integrated.
+- Client-side price sort leveraging cached data to avoid extra server calls.
+
 ---
 
 ## 3. Business Questions (BQ)
@@ -63,8 +71,8 @@ Suggested view: A/B results + bar chart of impact on repeat rate
 
 ---
 
-**Q15 – Peak usage: At what hours of the day do students book spaces the most, and how long do they typically stay?
-Type: 2/4/*
+**Q15 – Peak usage: At what hours of the day do students book spaces the most, and how long do they typically stay?**
+Type: 2/4
 Source: booking.slot_start / booking.slot_end
 Suggested view: Bar chart of reservations per start hour + line for avg session duration.
 
@@ -130,6 +138,19 @@ When there is no connection, the user can view their active reservations regardl
 
 
 
+### 2. Android (Kotlin)
+
+Scenarios Managed
+
+- Offline Authentication:
+If a JWT is present in local storage (DataStore), the app boots into the main flow and later validates the session with the backend. If the validation fails with 401, the token is cleared; otherwise, if validation fails due to connectivity, the app stays in offline mode with read-only capabilities.
+
+- Spaces and Bookings Offline:
+Explore loads the cached spaces list when the network fails; Reservations shows the last known bookings if a cache exists. Both screens clearly mark the offline state.
+
+- Eventual Revalidation:
+When the connection returns, new fetches update the cached entities and the UI.
+
 ## 5. Local Storage Strategy
 
 ### 1. Flutter
@@ -144,6 +165,15 @@ This enables access to the app without requiring an immediate connection, effect
 
 
 
+### 2. Android (Kotlin)
+
+Local storage is used for authentication and app configuration:
+
+- JWT token persisted via DataStore (`auth` preferences) to enable auto-login and offline entry.
+- Server base URL persisted and observed at runtime to allow switching environments without rebuild.
+
+Note: This is distinct from caching (below). Local storage here refers to durable credentials/configuration that the app requires to start in offline mode.
+
 ## 6. Multi-threading / Concurrency Strategy
 
 ### 1. Flutter
@@ -157,6 +187,11 @@ To optimize loading performance:
 
 
 
+### 2. Android (Kotlin)
+
+- The Explore screen uses structured concurrency (coroutines + `async`) to fetch, in parallel, the spaces list (sorted-by-price cache) and the user profile. Once the profile is available, recommendations are requested without blocking the initial render.
+- Repository calls run on `Dispatchers.IO`, isolating network and parsing work from the UI thread.
+
 ## 7. Caching Strategy
 
 ### 1. Flutter
@@ -164,3 +199,9 @@ To optimize loading performance:
 The app caches space information to allow local operations, such as:
 
 Sorting spaces by price without requiring a new server query.
+
+### 2. Android (Kotlin)
+
+- In-memory cache: LRU cache (process-wide) for the spaces list with a 5‑minute TTL. Client-side sorting by price happens on the cached dataset to avoid redundant network calls.
+- Persistent cache (DataStore): last successful spaces list, last 5 space details, and the user’s bookings are saved as JSON. These are used to render Explore and Reservations in read-only offline mode.
+- Cache invalidation: the LRU cache is refreshed on demand or upon TTL expiry; persistent entries are overwritten on successful fetches.
