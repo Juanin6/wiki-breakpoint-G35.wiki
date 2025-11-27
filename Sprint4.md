@@ -28,3 +28,19 @@ we charge a small commission on each successful booking. The more value we creat
 ## 3. Implemented Features and Design Details
 
 The following is a list of all features implemented in the application, broken down by sprint. This also includes the Business Questions (BQs), connectivity strategies, local storage, multithreading, and caching used in the application.
+
+| ID  | Funcionalidad                                           | Descripción breve                                                                 | Plataforma(s)       | Sprint |
+|-----|---------------------------------------------------------|-----------------------------------------------------------------------------------|---------------------|--------|
+| F1  | Registro y login con cuenta institucional               | Autenticación de estudiantes usando correo institucional y validación básica      | Android / iOS       | S2     |
+| F2  | Listado de espacios disponibles                         | Lista básica de espacios con nombre, precio por hora y foto principal            | Android / iOS       | S2     |
+| F3  | Detalle de espacio                                      | Vista con fotos, descripción, reglas del espacio y botón de reservar             | Android / iOS       | S2     |
+| F4  | Creación de reserva básica                              | Flujo para escoger fecha, rango de horas y confirmar la reserva                   | Android / iOS       | S2     |
+| F5  | Filtros de búsqueda (precio, proximidad, silencio, Wi-Fi)| Filtros aplicados sobre la lista de espacios                                      | Android / iOS       | S3     |
+| F6  | Mapa de espacios                                        | Visualización de espacios en un mapa alrededor del campus con pines interactivos | Android / iOS       | S3     |
+| F7  | Calificaciones y reseñas                                | Los estudiantes pueden calificar un espacio y dejar un comentario                 | Android / iOS       | S3     |
+| F8  | Gestión de reservas del usuario                         | Pantalla con reservas futuras y pasadas (ver, cancelar)                           | Android / iOS       | S3     |
+| F9  | Favoritos / Espacios guardados                          | El usuario puede marcar espacios como favoritos para acceso rápido                | Android / iOS       | S4     |
+| F10 | Reserva con soporte offline                             | Crear reservas cuando no hay internet y sincronizarlas cuando vuelve la red      | Android / iOS       | S4     |
+| F11 | Historial local de reservas                             | Historial de reservas almacenado localmente para consulta offline                 | Android / iOS       | S4     |
+| F12 | Carga optimizada del listado/mapa (caché)               | La app reutiliza datos cacheados para abrir más rápido el listado y el mapa       | Android / iOS       | S4     |
+
