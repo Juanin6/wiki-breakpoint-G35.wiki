@@ -42,8 +42,8 @@ The following is a list of all features implemented in the application, broken d
 | F7  | Ratings and reviews                               | Students can rate a space and leave a comment               | Android / iOS       |
 | F8  | User booking management                       | Screen with future and past reservations (view, cancel)                          | Android / iOS       |
 | F9  | Favoritos / Espacios guardados                          | El usuario puede marcar espacios como favoritos para acceso rápido               | Android / iOS       |
-| F10 | Reserva con soporte offline                             | Crear reservas cuando no hay internet y sincronizarlas cuando vuelve la red      | Android / iOS       |
-| F11 | Historial local de reservas                             | Historial de reservas almacenado localmente para consulta offline                | Android / iOS       |
-| F12 | Carga optimizada del listado/mapa (caché)               | La app reutiliza datos cacheados para abrir más rápido el listado y el mapa      | Android / iOS       |
+| F10 | Booking                            | Create reservations      | Android / iOS       |
+| F11 | Reservation history             | Booking history stored locally for offline viewing                | Android / iOS       |
+
 
 
