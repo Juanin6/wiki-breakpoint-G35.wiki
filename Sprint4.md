@@ -29,7 +29,6 @@ we charge a small commission on each successful booking. The more value we creat
 
 The following is a list of all features implemented in the application, broken down by sprint. This also includes the Business Questions (BQs), connectivity strategies, local storage, multithreading, and caching used in the application.
 
-**Sprint 1**
 
 | ID  | Funcionalidad                                           | Descripción breve                                                                 | Plataforma(s)       | Sprint |
 |-----|---------------------------------------------------------|-----------------------------------------------------------------------------------|---------------------|--------|
