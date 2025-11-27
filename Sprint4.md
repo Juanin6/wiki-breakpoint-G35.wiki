@@ -31,7 +31,7 @@ The following is a list of all features implemented in the application, broken d
 
 **Value proposition**
 
-| ID  | Funcionalidad                                           | Descripción breve                                                                 | Plataforma(s)       |
+| ID  | Funcionality                                         | Short description                                                                 | Platform       |
 |-----|---------------------------------------------------------|-----------------------------------------------------------------------------------|---------------------|
 | F1  | Registration and login with institutional account  | Student authentication using institutional email and basic validation      | Android / iOS       |
 | F2  | List of available spaces      | List of available spaces    | Android / iOS       |
