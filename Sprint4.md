@@ -29,7 +29,7 @@ we charge a small commission on each successful booking. The more value we creat
 
 The following is a list of all features implemented in the application, broken down by sprint. This also includes the Business Questions (BQs), connectivity strategies, local storage, multithreading, and caching used in the application.
 
-**Sprint 1**
+**Sprint 2**
 
 | ID  | Funcionality                                         | Short description                                                                 | Platform       |
 |-----|---------------------------------------------------------|-----------------------------------------------------------------------------------|---------------------|
@@ -56,5 +56,6 @@ Bussiness Questions
 | Q11 | Day×hour peaks | Booking | Heatmap + top-hours |
 | Q13 | Top segments | User + Booking | Grouped bars |
 
+**Sprint 3**
 
 
