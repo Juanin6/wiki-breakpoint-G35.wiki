@@ -45,5 +45,16 @@ The following is a list of all features implemented in the application, broken d
 | F10 | Booking                            | Create reservations      | Android / iOS       |
 | F11 | Reservation history             | Booking history stored locally for offline viewing                | Android / iOS       |
 
+Bussiness Questions
+
+| BQ | Short question | Main source | Visualization |
+|----|----------------|--------------|----------------|
+| Q3 | Filter usage | Search telemetry | Bars + trend |
+| Q2 | Bookings/week and duration | Booking | Time series + boxplot |
+| Q4 | Cancellations by slot | Booking (status) | Stacked bars |
+| Q7 | Least used features | Feature telemetry | Ranking with threshold |
+| Q11 | Day×hour peaks | Booking | Heatmap + top-hours |
+| Q13 | Top segments | User + Booking | Grouped bars |
+
 
 
