@@ -47,6 +47,56 @@ The following is a list of all features implemented in the application, broken d
 
 Bussiness Questions
 
+**Q3 – Filter usage: Which filters (silence, price, proximity, Wi-Fi, cleanliness) are used the most when searching?**
+
+Type: 2/4/*
+
+Source: search events / app telemetry
+
+Suggested view: horizontal bars per filter + weekly trend
+
+**Q2 – Volume and duration: How many bookings per week and what is the average duration?**
+
+Type: 2/4/*
+
+Source: confirmed booking.slot_start/slot_end
+
+View: weekly time series + duration boxplot
+
+**Q4 – Cancellations by time slot: At what time of day (morning / noon / afternoon / night) do cancellations occur most frequently?**
+
+Type: 2/4/*
+
+Source: booking.status = CANCELLED
+
+View: stacked bars by time slot
+
+**Q7 – Least used features: Which features (extend, share, reviews, chat) should be simplified or removed?**
+
+Type: 2/3/*
+
+Source: usage events per feature
+
+View: ranking with decision threshold and impact note
+
+**Q11 – Demand patterns: What usage patterns exist by day of the week and time slot (peak usage)?**
+
+Type: 2/4/*
+
+Source: confirmed booking
+
+View: day × hour heatmap and top-hours (mini-bars)
+
+**Q13 – Top booking segments: Which segments (major, semester, age) book the most and what are their preferences?**
+
+Type: 2
+
+Source: user profile + bookings
+
+View: grouped bars by segment + preferred attributes
+
+### Summary
+
 | BQ | Short question | Main source | Visualization |
 |----|----------------|--------------|----------------|
 | Q3 | Filter usage | Search telemetry | Bars + trend |
