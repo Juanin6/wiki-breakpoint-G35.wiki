@@ -29,17 +29,18 @@ we charge a small commission on each successful booking. The more value we creat
 
 The following is a list of all features implemented in the application, broken down by sprint. This also includes the Business Questions (BQs), connectivity strategies, local storage, multithreading, and caching used in the application.
 
+**Value proposition**
 
 | ID  | Funcionalidad                                           | Descripción breve                                                                 | Plataforma(s)       |
 |-----|---------------------------------------------------------|-----------------------------------------------------------------------------------|---------------------|
-| F1  | Registro y login con cuenta institucional               | Autenticación de estudiantes usando correo institucional y validación básica      | Android / iOS       |
-| F2  | Listado de espacios disponibles                         | Lista básica de espacios con nombre, precio por hora y foto principal            | Android / iOS       |
-| F3  | Detalle de espacio                                      | Vista con fotos, descripción, reglas del espacio y botón de reservar             | Android / iOS       |
-| F4  | Creación de reserva básica                              | Flujo para escoger fecha, rango de horas y confirmar la reserva                  | Android / iOS       |
-| F5  | Filtros de búsqueda (precio, proximidad, silencio, Wi-Fi)| Filtros aplicados sobre la lista de espacios                                      | Android / iOS       |
-| F6  | Mapa de espacios                                        | Visualización de espacios en un mapa alrededor del campus con pines interactivos | Android / iOS       |
-| F7  | Calificaciones y reseñas                                | Los estudiantes pueden calificar un espacio y dejar un comentario                | Android / iOS       |
-| F8  | Gestión de reservas del usuario                         | Pantalla con reservas futuras y pasadas (ver, cancelar)                          | Android / iOS       |
+| F1  | Registration and login with institutional account  | Student authentication using institutional email and basic validation      | Android / iOS       |
+| F2  | List of available spaces      | List of available spaces    | Android / iOS       |
+| F3  | Space detail                                      | View with photos, description, space rules and booking button             | Android / iOS       |
+| F4  | Basic reservation creation                              | Flowchart to choose date, time range and confirm reservation                  | Android / iOS       |
+| F5  | Order per day and price | Order spaces by price or day                                      | Android / iOS       |
+| F6  | Spaces map                                        | Visualization of spaces on a map around the campus with interactive pins | Android / iOS       |
+| F7  | Ratings and reviews                               | Students can rate a space and leave a comment               | Android / iOS       |
+| F8  | User booking management                       | Screen with future and past reservations (view, cancel)                          | Android / iOS       |
 | F9  | Favoritos / Espacios guardados                          | El usuario puede marcar espacios como favoritos para acceso rápido               | Android / iOS       |
 | F10 | Reserva con soporte offline                             | Crear reservas cuando no hay internet y sincronizarlas cuando vuelve la red      | Android / iOS       |
 | F11 | Historial local de reservas                             | Historial de reservas almacenado localmente para consulta offline                | Android / iOS       |
