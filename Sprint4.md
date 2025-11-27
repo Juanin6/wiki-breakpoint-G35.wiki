@@ -1,5 +1,5 @@
-## Propose and justify the value proposition of your app basing on your implemented features, implemented business questions, proposed revenue model, and collected data.
----
+## 1. Propose and justify the value proposition of your app basing on your implemented features, implemented business questions, proposed revenue model, and collected data.
+
 **Value proposition**
 
 Our app creates value for university students by turning the chaotic, informal search for private spaces (WhatsApp groups, personal favors, guesswork) into a reliable, data-driven marketplace for safe, quiet, and available rooms. Students get a fast way to find and book spaces that truly match their needs; hosts get a simple channel to monetize under-used spaces on campus and nearby areas.
