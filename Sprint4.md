@@ -24,3 +24,7 @@ Questions like Q5, Q9, Q13, Q14 (satisfaction, review influence, top booking seg
 
 All of this supports a transaction-based revenue model that is simple and aligned with user value:
 we charge a small commission on each successful booking. The more value we create (better matches, safer and cleaner spaces, fewer cancellations, higher satisfaction), the more bookings happen — and the more sustainable the platform becomes. The collected data and defined business questions are precisely what allow us to tune pricing, design loyalty programs, and optimize the product so that students are happy to keep using it and hosts are motivated to keep offering spaces.
+
+## 3. Implemented Features and Design Details
+
+The following is a list of all features implemented in the application, broken down by sprint. This also includes the Business Questions (BQs), connectivity strategies, local storage, multithreading, and caching used in the application.
