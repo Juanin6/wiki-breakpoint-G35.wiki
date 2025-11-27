@@ -31,17 +31,18 @@ The following is a list of all features implemented in the application, broken d
 
 
 | ID  | Funcionalidad                                           | Descripción breve                                                                 | Plataforma(s)       |
-|-----|---------------------------------------------------------|-----------------------------------------------------------------------------------|---------------------|--------|
+|-----|---------------------------------------------------------|-----------------------------------------------------------------------------------|---------------------|
 | F1  | Registro y login con cuenta institucional               | Autenticación de estudiantes usando correo institucional y validación básica      | Android / iOS       |
 | F2  | Listado de espacios disponibles                         | Lista básica de espacios con nombre, precio por hora y foto principal            | Android / iOS       |
 | F3  | Detalle de espacio                                      | Vista con fotos, descripción, reglas del espacio y botón de reservar             | Android / iOS       |
-| F4  | Creación de reserva básica                              | Flujo para escoger fecha, rango de horas y confirmar la reserva                   | Android / iOS       |
+| F4  | Creación de reserva básica                              | Flujo para escoger fecha, rango de horas y confirmar la reserva                  | Android / iOS       |
 | F5  | Filtros de búsqueda (precio, proximidad, silencio, Wi-Fi)| Filtros aplicados sobre la lista de espacios                                      | Android / iOS       |
 | F6  | Mapa de espacios                                        | Visualización de espacios en un mapa alrededor del campus con pines interactivos | Android / iOS       |
-| F7  | Calificaciones y reseñas                                | Los estudiantes pueden calificar un espacio y dejar un comentario                 | Android / iOS       |
-| F8  | Gestión de reservas del usuario                         | Pantalla con reservas futuras y pasadas (ver, cancelar)                           | Android / iOS       |
-| F9  | Favoritos / Espacios guardados                          | El usuario puede marcar espacios como favoritos para acceso rápido                | Android / iOS       |
-| F10 | Reserva con soporte offline                             | Crear reservas cuando no hay internet y sincronizarlas cuando vuelve la red      | Android / iOS       | 
-| F11 | Historial local de reservas                             | Historial de reservas almacenado localmente para consulta offline                 | Android / iOS       |
-| F12 | Carga optimizada del listado/mapa (caché)               | La app reutiliza datos cacheados para abrir más rápido el listado y el mapa       | Android / iOS       | 
+| F7  | Calificaciones y reseñas                                | Los estudiantes pueden calificar un espacio y dejar un comentario                | Android / iOS       |
+| F8  | Gestión de reservas del usuario                         | Pantalla con reservas futuras y pasadas (ver, cancelar)                          | Android / iOS       |
+| F9  | Favoritos / Espacios guardados                          | El usuario puede marcar espacios como favoritos para acceso rápido               | Android / iOS       |
+| F10 | Reserva con soporte offline                             | Crear reservas cuando no hay internet y sincronizarlas cuando vuelve la red      | Android / iOS       |
+| F11 | Historial local de reservas                             | Historial de reservas almacenado localmente para consulta offline                | Android / iOS       |
+| F12 | Carga optimizada del listado/mapa (caché)               | La app reutiliza datos cacheados para abrir más rápido el listado y el mapa      | Android / iOS       |
+
 
