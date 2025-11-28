@@ -177,23 +177,17 @@ Suggested View: Geospatial cluster map
 Rationale: Supports strategic expansion, recommending where new hosts should open rooms.
 
 **Summary**
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-BQ | Short question | Main source | Visualization
--- | -- | -- | --
-Q16 | Time-to-book efficiency | Telemetry (timestamps) | Funnel + boxplot
-Q17 | Rating stability over time | Reviews + rating history | Line charts
-Q18 | No-show probability by segment | Booking history + user profile | Predictive bars / curves
-Q19 | Price elasticity of demand | Bookings + price metadata | Elasticity curve + heatmap
-Q20 | Listing quality vs. conversion | Listings + impressions + bookings | Scatter plot (conversion)
-Q21 | Impact of offline mode | App telemetry (offline events) | Time series + correlation
-Q22 | Demand forecasting (next 7 days) | Historical bookings + patterns | Forecast bars + confidence
-Q23 | Demand clusters near campus | Geolocation + density clustering | Geo cluster map
+| BQ | Short question | Main source | Visualization |
+| -- | -- | -- | --  |
+| Q16 | Time-to-book efficiency | Telemetry (timestamps) | Funnel + boxplot |
+| Q17 | Rating stability over time | Reviews + rating history | Line charts |
+| Q18 | No-show probability by segment | Booking history + user profile | Predictive bars / curves |
+| Q19 | Price elasticity of demand | Bookings + price metadata | Elasticity curve + heatmap |
+| Q20 | Listing quality vs. conversion | Listings + impressions + bookings | Scatter plot (conversion) |
+| Q21 | Impact of offline mode | App telemetry (offline events) | Time series + correlation |
+| Q22 | Demand forecasting (next 7 days) | Historical bookings + patterns | Forecast bars + confidence |
+| Q23 | Demand clusters near campus | Geolocation + density clustering | Geo cluster map |
 
-</body></html><!--EndFragment-->
-</body>
-</html>
 
 
 
