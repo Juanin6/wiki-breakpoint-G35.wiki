@@ -191,3 +191,44 @@ Rationale: Supports strategic expansion, recommending where new hosts should ope
 
 
 
+## 4. Micro-optimizations — Evidence (per platform)
+
+### 4.1 Android — Kotlin 
+
+#### **Micro-optimization: Efficient memoization of histograms and totalPrice in ReserveRoomScreen**
+
+Juanita Gil
+Feature/Screen optimized: Reserve Room Screen
+
+- Scenario (35–45s, reproducible):
+  - Access a space's detail, navigate to the reservation section, and change date/time/duration to trigger histogram and total price rendering.
+
+- Before (profiling evidence):
+![Profiling evidence before micro-optimization](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/microOptimizations/beforeMicroOpti-juanita.png)
+    - During interaction on ReserveRoomScreen, the System Trace shows multiple janky frames (e.g., 155.65 ms, 138.72 ms, 130.83 ms, 128.45 ms, 120.71 ms), far above the 16.6 ms budget. GPU time is low and Composition is ~16 ms, indicating the jank is application-bound (UI work and layout/measure on the main thread). Inspecting the selected janky frames in Top Down (Main thread) highlights significant time under androidx.compose runtime and layout (Recomposer/ComposerImpl/Lazy* measure/AndroidOwner). This evidences heavy recomposition and measurement during chip taps and scrolling. We therefore applied micro-optimizations in ReserveRoomScreen (remember/derivedStateOf, stable keys in Lazy lists, memoized histogram derivations) to reduce recompositions and UI thread work.
+
+- Before (profiling evidence, frame breakdown):
+![Profiling evidence before additional micro-optimization](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/microOptimizations/beforeMicroOpti2-juanita.png)
+    - During ReserveRoomScreen interactions, System Trace shows multiple janky frames (>16.6 ms). Inspecting a janky frame in Top Down (Main thread) reveals significant time under androidx.compose runtime (Recomposer.recompose/Compose:recompose) and layout/measure work, indicating excessive recomposition. This justifies the micro optimizations applied (remember/derivedStateOf, stable keys in Lazy lists, memoized histogram).
+
+
+- Code before:
+    -   Direct calculation (recomputed on every recomposition):
+        -   ![Optimized code changes in ReserveRoomScreen (micro-optimization)](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/microOptimizations/beforeMicroOpti3-code-juanita.png)
+    -	Histogram computations inside the Compose tree (recalculated on every recomposition):
+        -   ![Optimized code changes in ReserveRoomScreen (after micro-optimization)](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/microOptimizations/beforeMicroOpti4-code-juanita.png)
+
+- Code optimization
+    -   ![Profiling evidence after micro-optimization](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/microOptimizations/afterMicroOpti1-code-juanita.png)
+    -   ![Additional profiling after micro-optimization](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/microOptimizations/afterMicroOpti2-code-juanita.png)
+
+- After (profiling evidence):
+    -   ![Profiling evidence after further micro-optimization](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/microOptimizations/afterMicroOpti3-juanita.png)
+   
+        -   This table lists frames exceeding the 16.6 ms budget; in this run the worst frame is ~111.7 ms (previously ~155–160 ms), and most peaks sit around ~25–60 ms. Where available, “Composition” stays near ~15–16 ms (normal compositor time), which indicates the excess comes mainly from application work (layout/measure and recomposition on the main thread) during taps and scrolling on ReserveRoomScreen. This shows that while jank still exists, the extreme spikes have decreased versus the “before.”
+    -   ![Profiling evidence after further micro-optimization (second run)](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/microOptimizations/afterMicroOpti4-juanita.png)
+        - Top Down (Main, filter “compose”) (after): The call tree shows Choreographer#doFrame → animation → Recomposer.recompose/Compose:recompose with a limited share (~1.26% of total time) and the presence of layout/measure phases (e.g., AndroidOwner.measureAndLayout) and Compose phases (applyChanges, onRemembered). This evidences that jank is tied to Compose recomposition/measurement, but with a smaller relative cost than before—consistent with our micro-optimizations (remember/derivedStateOf, stable keys in Lazy lists, memoized histogram) reducing unnecessary recompositions and main-thread work per interaction.
+
+---
+
+### 4.2 Flutter
