@@ -469,7 +469,7 @@ Open the Explore screen, scroll rapidly through ~15 space cards, and re-enter th
  
   <img width="1684" height="500" alt="image" src="https://github.com/user-attachments/assets/e191e34f-3a2a-48f1-99c4-aa4a73235109" />
 
-  - System Trace shows multiple janky frames (e.g., 100–430 ms, well above the 16.6 ms frame budget). 
+  - System Trace shows multiple janky frames (e.g., 100–430 ms, well above the 16.6 ms frame budget). (29% of all frames were slow (>16.6 ms))
 
 <img width="1508" height="400" alt="image" src="https://github.com/user-attachments/assets/181bc36e-61f5-4212-9ce2-c26d0f7d9da6" />
 
