@@ -1,4 +1,4 @@
-## 1. Propose and justify the value proposition of your app basing on your implemented features, implemented business questions, proposed revenue model, and collected data.
+# 1. Propose and justify the value proposition of your app basing on your implemented features, implemented business questions, proposed revenue model, and collected data.
 
 **Value proposition**
 
@@ -25,11 +25,11 @@ Questions like Q5, Q9, Q13, Q14 (satisfaction, review influence, top booking seg
 All of this supports a transaction-based revenue model that is simple and aligned with user value:
 we charge a small commission on each successful booking. The more value we create (better matches, safer and cleaner spaces, fewer cancellations, higher satisfaction), the more bookings happen — and the more sustainable the platform becomes. The collected data and defined business questions are precisely what allow us to tune pricing, design loyalty programs, and optimize the product so that students are happy to keep using it and hosts are motivated to keep offering spaces.
 
-## 3. Implemented Features and Design Details
+# 3. Implemented Features and Design Details
 
 The following is a list of all features implemented in the application, broken down by sprint. This also includes the Business Questions (BQs), connectivity strategies, local storage, multithreading, and caching used in the application.
 
-### Sprint 2
+## Sprint 2
 
 | ID  | Funcionality                                         | Short description                                                                 | Platform       |
 |-----|---------------------------------------------------------|-----------------------------------------------------------------------------------|---------------------|
@@ -106,7 +106,7 @@ View: grouped bars by segment + preferred attributes
 | Q11 | Day×hour peaks | Booking | Heatmap + top-hours |
 | Q13 | Top segments | User + Booking | Grouped bars |
 
-### Sprint 3
+## Sprint 3
 
 
 **Q5 – User satisfaction: How satisfied are students with the reserved spaces in terms of cleanliness, safety, and comfort?**
@@ -186,7 +186,7 @@ Team member: Juan David Duarte
 | Q15 | Peak usage                 | booking            | Bar chart              |
 
 
-### Sprint 4
+## Sprint 4
 
 **BQ16 – Time-to-Book Efficiency**
 
@@ -268,6 +268,103 @@ View: Geospatial cluster map
 | Q20 | Demand forecasting (next 7 days) | Historical bookings + patterns | Forecast bars + confidence |
 | Q21 | Demand clusters near campus | Geolocation + density clustering | Geo cluster map |
 
+
+> Note: The client already displays “Most booked hours” per space (mini-bars), calculated from bookings of /space/:id. This same aggregate can be exposed in the backend for dashboards.
+
+## Pipeline to answer business questions
+
+To address the business questions, we designed a data pipeline that follows these steps:
+
+Data source: The process begins with the databases, which store the raw operational data.
+
+Data transformation: The data is then processed and transformed in BigQuery, where it is periodically refreshed through direct connections to the database. In BigQuery, we execute SQL queries to clean, transform, and prepare the data needed to answer each business question. The results are stored in dedicated views or tables.
+
+Data visualization: Finally, these tables are consumed in Power BI, where visual reports and dashboards are created to display insights and effectively answer the business questions.
+
+Transfer data from database to BigQuery
+<img width="1216" height="438" alt="image" src="https://github.com/user-attachments/assets/bd9f3a25-d35f-4ba5-9af0-bbe4cbdb693a" />
+
+
+Transformation of data
+<img width="1910" height="642" alt="image" src="https://github.com/user-attachments/assets/57d4a11e-88b4-487e-9d7f-678c451ae0f4" />
+
+Transformed Data
+<img width="1442" height="662" alt="image" src="https://github.com/user-attachments/assets/6e06d52c-9a56-43df-94b8-40eb1f023f0c" />
+
+Data visualization in Power BI
+<img width="1432" height="804" alt="image" src="https://github.com/user-attachments/assets/8b4fdd19-77a2-4508-b47a-318a95e05560" />
+
+
+### Some transformations (Shorter transformations)
+
+- For business question 16
+```
+CREATE OR REPLACE TABLE `breakpoints.analytics.q16` AS
+WITH searches AS (
+  SELECT userId, MIN(timestamp) AS t_first_search
+  FROM `breakpoints.supabase_data.event_log`
+  WHERE event_type = 'search'
+  GROUP BY userId
+),
+surveys AS (
+  SELECT userId, MIN(timestamp) AS t_first_survey
+  FROM `breakpoints.supabase_data.event_log`
+  WHERE event_type = 'survey_submitted'
+  GROUP BY userId
+)
+SELECT
+  s.userId,
+  s.t_first_search,
+  v.t_first_survey,
+  TIMESTAMP_DIFF(v.t_first_survey, s.t_first_search, MINUTE)/100 AS seconds_to_search
+FROM searches s
+JOIN surveys v USING (userId)
+WHERE s.t_first_search IS NOT NULL AND v.t_first_survey IS NOT NULL;
+
+```
+
+- For business question 18
+```
+CREATE OR REPLACE TABLE `breakpoints.analytics.q18` AS
+WITH last_profile AS (
+  SELECT
+    userId,
+    ANY_VALUE(profile_major)   AS major,     -- si prefieres "último", usa la variante de abajo
+    ANY_VALUE(profile_semester) AS semester
+  FROM (
+    SELECT
+      userId, profile_major, profile_semester, timestamp,
+      ROW_NUMBER() OVER (PARTITION BY userId ORDER BY timestamp DESC) AS rn
+    FROM `breakpoints.analytics.event_payload_wide`
+    WHERE event_type = 'profile_updated'
+  )
+  WHERE rn = 1
+  GROUP BY userId
+),
+bookings AS (
+  SELECT
+    userId,
+    CASE
+      WHEN UPPER(TRIM(status)) = 'CANCELLED' THEN 1          -- proxy no-show
+      WHEN UPPER(TRIM(status)) IN ('CONFIRMED','CLOSED') THEN 0
+      ELSE NULL                                              -- otros estados (ignorar en tasa)
+    END AS no_show_proxy
+  FROM `breakpoints.supabase_data.booking`
+)
+SELECT
+  COALESCE(lp.major, '(Unknown)')     AS major,
+  COALESCE(lp.semester, -1)           AS semester,
+  SAFE_DIVIDE(SUM(b.no_show_proxy), COUNT(b.no_show_proxy)) AS p_no_show_proxy,
+  COUNT(b.no_show_proxy)              AS total_bookings
+FROM bookings b
+LEFT JOIN last_profile lp USING (userId)
+GROUP BY major, semester
+ORDER BY p_no_show_proxy DESC, total_bookings DESC;
+```
+
+
+## Dashboard in power bi
+[View Power BI dashboard](https://uniandes-my.sharepoint.com/:u:/g/personal/j_duartey_uniandes_edu_co/Eahd_ew9TQROhm5-AFo3VBUBbSRAA0-foQ-w7se796-7Ug?e=3egn9C)
 
 
 
