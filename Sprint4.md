@@ -527,20 +527,22 @@ Open the Explore screen, scroll rapidly through ~15 space cards, and re-enter th
 
   ![Optimized code snippet](INSERT_LINK)
 
----
+- AFTER (profiling evidence)
 
-* **After (profiling evidence):**
-  ![Profiling evidence after micro-optimization](INSERT_LINK)
+After applying the optimization, System Trace shows a clear reduction in long frames.
+The worst frame dropped from ~430 ms to ~120 ms, and the total number of slow frames (>16.6 ms) decreased significantly. The remaining jank is much smaller in magnitude and mostly tied to normal Compose layout work rather than Bitmap decoding.
 
-  System Trace now shows a **significant reduction in extreme long frames**.
+- AFTER (profiling evidence: frame breakdown)
 
-  * Worst-frame dropped from ~150–160 ms to ~60–90 ms depending on device.
-  * The number of frames above 16.6 ms during a 40s scroll session is noticeably lower.
-  * Composition time remains within the normal ~15–16 ms range, meaning the remaining cost is dominated by layout/measure or minimal decode work, not heavy Bitmap decoding as before.
+Inspecting a typical janky frame after the fix shows that decodeBitmap is no longer dominating the main thread. Instead, most of the frame time is spent in Compose measurement and layout, which is expected and far cheaper than running full-resolution Bitmap decoding during scroll.
 
-  ![Additional profiling after micro-optimization](INSERT_LINK)
+- AFTER (memory evidence)
 
-  In Memory Profiler, heap usage stabilizes in a lower band, and GC events appear less frequently. Fewer large `Bitmap` instances appear in heap dump, confirming that images are now downsampled to the correct size before being allocated.
+The Memory Profiler confirms lower Bitmap allocation churn and fewer GC events during Explore scroll. RSS remains flatter and the Java/Kotlin heap oscillates less violently, indicating that downsampling and hardware bitmaps reduced memory pressure.
+
+- AFTER (Behavioral result)
+
+Scrolling through the Explore screen now feels smoother, with fewer noticeable hitches. Images load faster from both Coil’s memory cache and the OkHttp HTTP disk cache, and re-entering the screen no longer forces full re-decoding.
 
 
 **Summary (why it works):**
