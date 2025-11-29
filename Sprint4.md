@@ -496,6 +496,158 @@ Decoding images at their **actual visible resolution** prevents expensive full-s
 Using a configured **global ImageLoader** with **disk + memory cache** prevents repeated decoding and improves smoothness when re-entering the screen or revisiting items.
 Disabling crossfade and enabling hardware Bitmaps further reduces main-thread load.
 
+---
+
+#### Micro-optimization: Explore scroll and List → Detail navigation (images + frame pacing)
+
+- Feature/Screen: Explore list (scroll down to the last availability) and open the last detail
+- Objective: reduce jank during image-heavy list scroll and during the list→detail transition.
+
+##### Measured flow (before and after)
+- Open the Explore screen.
+- Perform a continuous scroll to the last available item (60–90 s).
+- Open the last property (navigate from list to detail).
+
+##### Tools and setup
+- System Trace (Android Studio Profiler) + “All Frames/Janky Frames”.
+- Memory Profiler (Java/Kotlin allocations) to track allocs/s, GC/min and Graphics heap.
+- Build: release profileable; same device and network for both “before/after” runs.
+
+##### Evidence — Before (image placeholders)
+- System Trace (scroll and transition):
+  - ![Before – System Trace (scroll)](assets/screen1.png)
+  - ![Before – System Trace (list→detail)](assets/screen2.png)
+- All Frames / Janky Frames (table):
+  - ![Before – All Frames table](assets/screen3.png)
+- Memory Profiler:
+  - ![Before – Memory/Allocations](assets/screen4.png)
+
+Observations before:
+- Long frames (200–500 ms) when images appear.
+- Top Down shows time in `decodeBitmap` and `uploadHardwareBitmap`.
+- High allocations and frequent GCs during long scrolls.
+
+##### Applied code changes
+- Global ImageLoader with memory+disk cache and hardware bitmaps:
+
+```173:191:App/src/main/kotlin/com/breakpoint/MainActivity.kt
+// Configuración global de Coil con cachés y hardware bitmaps
+val loader = ImageLoader.Builder(this)
+    .crossfade(false)
+    .allowHardware(true)
+    .respectCacheHeaders(true)
+    .memoryCache { MemoryCache.Builder(this).maxSizePercent(0.25).build() }
+    .diskCache { DiskCache.Builder().directory(cacheDir.resolve("image_cache")).maxSizeBytes(256L * 1024 * 1024).build() }
+    .build()
+Coil.setImageLoader(loader)
+```
+
+- Prefetch upcoming images while scrolling and preload the hero before navigating:
+
+```1668:1696:App/src/main/kotlin/com/breakpoint/MainActivity.kt
+val listState = rememberLazyListState()
+val ctx = LocalContext.current
+val imgLoader = Coil.imageLoader(ctx)
+val configuration = LocalConfiguration.current
+val density = LocalDensity.current
+val screenWidthPx = with(density) { configuration.screenWidthDp.dp.roundToPx() }
+val cardImageHeightPx = with(density) { 220.dp.roundToPx() }
+LaunchedEffect(filtered, listState) {
+  snapshotFlow { listState.layoutInfo.visibleItemsInfo.lastOrNull()?.index }
+    .filterNotNull()
+    .distinctUntilChanged()
+    .collect { lastIndex ->
+      val indicesToPrefetch = (lastIndex + 1)..(lastIndex + 3)
+      indicesToPrefetch.forEach { i ->
+        filtered.getOrNull(i)?.imageUrl?.takeIf { it.isNotBlank() }?.let { url ->
+          imgLoader.enqueue(ImageRequest.Builder(ctx)
+            .data(url)
+            .size(screenWidthPx, cardImageHeightPx)
+            .precision(Precision.EXACT)
+            .scale(Scale.FILL)
+            .build())
+        }
+      }
+    }
+}
+```
+
+```1790:1810:App/src/main/kotlin/com/breakpoint/MainActivity.kt
+items(items = filtered, key = { it.id }, contentType = { "space_card" }) { space ->
+  SpaceCard(
+    space = space.asSpaceDto(),
+    onClick = {
+      // Preload del hero antes de navegar
+      space.imageUrl?.takeIf { it.isNotBlank() }?.let { url ->
+        imgLoader.enqueue(ImageRequest.Builder(ctx)
+          .data(url)
+          .size(screenWidthPx, heroHeightPx)
+          .precision(Precision.EXACT)
+          .scale(Scale.FILL)
+          .build())
+      }
+      navController.navigate(Destinations.DetailedSpace.createRoute(space.id))
+    }
+  )
+}
+```
+
+- Decode at exact size in detail (hero and thumbnails) to avoid oversized Bitmaps:
+
+```189:206:App/src/main/kotlin/com/breakpoint/DetailedSpaceScreen.kt
+val req = ImageRequest.Builder(ctx)
+  .data(heroImage)
+  .size(wPx, hPx)                 // exact size in px
+  .precision(Precision.EXACT)
+  .scale(Scale.FILL)
+  .crossfade(false)
+  .allowHardware(true)
+  .build()
+AsyncImage(model = req, contentDescription = "Imagen principal", modifier = Modifier.fillMaxSize(), contentScale = ContentScale.Crop)
+```
+
+```219:236:App/src/main/kotlin/com/breakpoint/DetailedSpaceScreen.kt
+items(s.images.drop(1), key = { it }, contentType = { "thumb" }) { imageUrl ->
+  val req = ImageRequest.Builder(ctx)
+    .data(imageUrl)
+    .size(wPx, hPx)
+    .precision(Precision.EXACT)
+    .scale(Scale.FILL)
+    .crossfade(false)
+    .allowHardware(true)
+    .build()
+  AsyncImage(model = req, contentDescription = "Imagen adicional", modifier = Modifier.height(90.dp).width(140.dp).clip(RoundedCornerShape(12.dp)), contentScale = ContentScale.Crop)
+}
+```
+
+- Stability in recommendation lists (keys/contentType):
+
+```63:70:App/src/main/kotlin/com/breakpoint/Recommendation.kt
+items(
+  items = recommendations,
+  key = { it.id },
+  contentType = { "space_card_rec" }
+) { space -> /* ... */ }
+```
+
+##### Evidence — After (image placeholders)
+- System Trace (scroll and transition):
+  - ![After – System Trace (scroll)](assets/screen5.png)
+  - [Insert “After – System Trace (list→detail)” image here]
+- All Frames / Janky Frames (table):
+  - [Insert “After – All Frames table” image here]
+- Memory Profiler:
+  - [Insert “After – Memory/Allocations” image here]
+
+Expected results:
+- Fewer extreme frames (200–500 ms peaks → ~60–120 ms).
+- Lower % of frames > 16.6 ms during long scrolls.
+- Lower allocs/s and GC/min; more stable Graphics heap.
+
+Rationale:
+- Decoding at the visible size avoids oversized Bitmaps and extra GPU work.
+- Cache (memory/disk) + prefetch reduces latency and hot-path work.
+- Keys/contentType minimize rebinds/relayout in lists while scrolling.
 
 ---
 
