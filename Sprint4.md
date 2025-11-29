@@ -544,6 +544,7 @@ After applying the optimization, System Trace shows a clear reduction in long fr
 The worst frame dropped from ~430 ms to ~120 ms, and the total number of slow frames (>16.6 ms) decreased significantly. The remaining jank is much smaller in magnitude and mostly tied to normal Compose layout work rather than Bitmap decoding.
 
 - AFTER (profiling evidence: frame breakdown)
+<img width="921" height="515" alt="image" src="https://github.com/user-attachments/assets/ff6150df-ad2a-45ce-98e4-faca35af616e" />
 
 Inspecting a typical janky frame after the fix shows that decodeBitmap is no longer dominating the main thread. Instead, most of the frame time is spent in Compose measurement and layout, which is expected and far cheaper than running full-resolution Bitmap decoding during scroll.
 
