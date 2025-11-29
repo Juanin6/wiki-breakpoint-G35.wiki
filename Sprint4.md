@@ -144,23 +144,8 @@ Source: Past bookings + price changes + occupancy
 Suggested View: Elasticity curves + heatmap
 Rationale: Helps recommend optimal host pricing based on historical data.
 
-**BQ20 – Conversion Rate by Listing Quality**
 
-Question: How does the listing quality (photos, description length, amenities completeness) impact booking conversion rate?
-Type: 2 (Diagnostic)
-Source: Listing metadata + search impressions + confirmed bookings
-Suggested View: Scatter plot (listing score vs. conversion)
-Rationale: Helps guide hosts to improve their listings for higher revenue.
-
-**BQ21 – Impact of Offline Mode on Usage**
-
-Question: How often do users rely on offline mode, and does offline mode usage correlate with more successful bookings?
-Type: 2/4 (Descriptive + Diagnostic)
-Source: Telemetry: offline sessions, offline actions, booking success
-Suggested View: Time series + correlation matrix
-Rationale: Evaluates the impact of your Sprint 3/Sprint 4 optimization work.
-
-**BQ22 – Space Popularity Forecasting (Next 7 Days)**
+**BQ20 – Space Popularity Forecasting (Next 7 Days)**
 
 Question: Based on recent booking trends, which spaces will have the highest expected demand in the next 7 days?
 Type: 3 (Predictive)
@@ -168,7 +153,7 @@ Source: Historical bookings + daypart patterns + seasonality
 Suggested View: Forecast bars + confidence intervals
 Rationale: Helps hosts prepare pricing/availability and improves recommendations.
 
-**BQ23 – Campus Movement and Cluster Discovery**
+**BQ21 – Campus Movement and Cluster Discovery**
 
 Question: Are there natural clusters of high-demand areas near campus where adding new rooms would increase availability?
 Type: 5 (Prescriptive)
@@ -183,10 +168,8 @@ Rationale: Supports strategic expansion, recommending where new hosts should ope
 | Q17 | Rating stability over time | Reviews + rating history | Line charts |
 | Q18 | No-show probability by segment | Booking history + user profile | Predictive bars / curves |
 | Q19 | Price elasticity of demand | Bookings + price metadata | Elasticity curve + heatmap |
-| Q20 | Listing quality vs. conversion | Listings + impressions + bookings | Scatter plot (conversion) |
-| Q21 | Impact of offline mode | App telemetry (offline events) | Time series + correlation |
-| Q22 | Demand forecasting (next 7 days) | Historical bookings + patterns | Forecast bars + confidence |
-| Q23 | Demand clusters near campus | Geolocation + density clustering | Geo cluster map |
+| Q20 | Demand forecasting (next 7 days) | Historical bookings + patterns | Forecast bars + confidence |
+| Q21 | Demand clusters near campus | Geolocation + density clustering | Geo cluster map |
 
 
 
