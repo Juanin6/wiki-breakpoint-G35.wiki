@@ -498,7 +498,7 @@ Disabling crossfade and enabling hardware Bitmaps further reduces main-thread lo
 
 ---
 
-#### Micro-optimization: Explore scroll and List → Detail navigation (images + frame pacing)
+#### Micro-optimization: Explore scroll and List → Detail navigation (images + frame pacing) alejandro cataño
 
 - Feature/Screen: Explore list (scroll down to the last availability) and open the last detail
 - Objective: reduce jank during image-heavy list scroll and during the list→detail transition.
@@ -515,12 +515,12 @@ Disabling crossfade and enabling hardware Bitmaps further reduces main-thread lo
 
 ##### Evidence — Before (image placeholders)
 - System Trace (scroll and transition):
-  - ![Before – System Trace (scroll)](assets/screen1.png)
-  - ![Before – System Trace (list→detail)](assets/screen2.png)
+  - ![Before – System Trace (scroll)](../assets/screen1.png)
+  - ![Before – System Trace (list→detail)](../assets/screen2.png)
 - All Frames / Janky Frames (table):
-  - ![Before – All Frames table](assets/screen3.png)
+  - ![Before – All Frames table](../assets/screen3.png)
 - Memory Profiler:
-  - ![Before – Memory/Allocations](assets/screen4.png)
+  - ![Before – Memory/Allocations](../assets/screen4.png)
 
 Observations before:
 - Long frames (200–500 ms) when images appear.
@@ -632,7 +632,7 @@ items(
 
 ##### Evidence — After (image placeholders)
 - System Trace (scroll and transition):
-  - ![After – System Trace (scroll)](assets/screen5.png)
+  - ![After – System Trace (scroll)](../assets/screen5.png)
   - [Insert “After – System Trace (list→detail)” image here]
 - All Frames / Janky Frames (table):
   - [Insert “After – All Frames table” image here]
