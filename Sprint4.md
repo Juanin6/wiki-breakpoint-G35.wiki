@@ -192,15 +192,18 @@ Team member: Juan David Duarte
 
 A parallel-loading mechanism was implemented to reduce total loading times on the Explore/Home screen.
 This pipeline loads the following resources concurrently
+
 - List of available spaces
 - User profile
 - Personalized recommendations
 - Client-side price sorting (when data is cached)
 
 Flutter: implemented using Future.wait, async/await, and non-blocking tasks.
+
 Android (Kotlin): implemented using coroutines with async and awaitAll on Dispatchers.IO.
 
-**F2 - Offline Login with Persistent Token/Credential Storage (Local Storage Feature)  **
+**F2 - Offline Login with Persistent Token/Credential Storage (Local Storage Feature) **
+
 An offline-capable authentication flow was implemented by storing valid session credentials locally.
 This includes:
 
@@ -220,6 +223,7 @@ This includes:
 - Auto-refreshing the cache when network becomes available
 
 Flutter: JSON caching using SharedPreferences.
+
 Android (Kotlin): cached storage via DataStore (or Room if applicable).
 
 **Cross-cutting requirement: Eventual Connectivity**
@@ -230,6 +234,7 @@ All Sprint 4 features (F1, F2, F3) are designed with eventual connectivity, mean
 - Operations are deferred when needed
 - Data synchronizes once connectivity is recovered
 - User experience is never blocked by connection loss
+
 ** summary**
 
 ID | Functionality | Short description | Platform | Sprint
