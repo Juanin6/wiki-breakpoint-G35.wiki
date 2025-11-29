@@ -448,17 +448,29 @@ Open the Explore screen, scroll rapidly through ~15 space cards, and re-enter th
 
 * **Code before:**
 
-  ```kotlin
-  AsyncImage(
-      model = space.imageUrl,
-      contentDescription = null,
-      modifier = Modifier
-          .fillMaxWidth()
-          .height(imageHeight)
-          .clip(MaterialTheme.shapes.large),
-      contentScale = ContentScale.Crop
-  )
+```kotlin
+               val request = remember(space.imageUrl, wPx, hPx) {
+                    ImageRequest.Builder(context)
+                        .data(space.imageUrl)
+                        .size(wPx, hPx)
+                        .precision(Precision.EXACT)
+                        .scale(Scale.FILL)
+                        .crossfade(false)
+                        .allowHardware(true)
+                        .build()
+                }
+                AsyncImage(
+                    model = request,
+                    contentDescription = null,
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .height(imageHeight)
+                        .clip(MaterialTheme.shapes.large),
+                    contentScale = ContentScale.Crop
+                )
   ```
+<img width="921" height="743" alt="image" src="https://github.com/user-attachments/assets/9eb35534-7936-4d3b-88bf-d845b41cf705" />
+
 
 ---
 
@@ -500,6 +512,7 @@ Disabling crossfade and enabling hardware Bitmaps further reduces main-thread lo
 
 #### Micro-optimization: Explore scroll and List → Detail navigation (images + frame pacing) alejandro cataño
 
+**Author:** Alejandro Canaño
 - Feature/Screen: Explore list (scroll down to the last availability) and open the last detail
 - Objective: reduce jank during image-heavy list scroll and during the list→detail transition.
 
