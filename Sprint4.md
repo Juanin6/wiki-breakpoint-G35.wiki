@@ -433,7 +433,7 @@ Open the Explore screen, scroll rapidly through ~15 space cards, and re-enter th
 
 <img width="1508" height="400" alt="image" src="https://github.com/user-attachments/assets/181bc36e-61f5-4212-9ce2-c26d0f7d9da6" />
 
--In total there are 267/916 frames with a duration grater that 16.6 ms (> 16.6 ms)
+- In total there are 267/916 frames with a duration grater that 16.6 ms (> 16.6 ms)
 
 - The Memory Profiler shows frequent GC events during scroll and large Bitmap allocations, because images were decoded at their full original resolution. This confirms the need for Coil optimizations (downsampling and proper caching).
 
@@ -441,7 +441,7 @@ Open the Explore screen, scroll rapidly through ~15 space cards, and re-enter th
 <img width="1968" height="184" alt="image" src="https://github.com/user-attachments/assets/c56543e7-400a-45a3-92e9-15d5846698a5" />
 
 * **Before (profiling evidence, frame breakdown): **
-<img width="2086" height="800" alt="image" src="https://github.com/user-attachments/assets/4086957b-ac60-42a8-8c2c-deb808de5bd9" />
+<img width="2086" height="600" alt="image" src="https://github.com/user-attachments/assets/4086957b-ac60-42a8-8c2c-deb808de5bd9" />
 
 - Inspecting a janky frame in Top Down (Main thread) reveals significant time in `decodeBitmap`. This justifies the micro optimizations applied.
 
