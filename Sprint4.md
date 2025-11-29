@@ -280,7 +280,7 @@ View: Geospatial cluster map
 Juanita Gil
 Feature/Screen optimized: Reserve Room Screen
 
-- Scenario (35–45s, reproducible):
+**Scenario (35–45s, reproducible):**
   - Access a space's detail, navigate to the reservation section, and change date/time/duration to trigger histogram and total price rendering.
 
 - Before (profiling evidence):
