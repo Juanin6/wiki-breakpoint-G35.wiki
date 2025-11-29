@@ -286,13 +286,13 @@ Transfer data from database to BigQuery
 
 
 Transformation of data
-<img width="1910" height="542" alt="image" src="https://github.com/user-attachments/assets/57d4a11e-88b4-487e-9d7f-678c451ae0f4" />
+<img width="1910" height="450" alt="image" src="https://github.com/user-attachments/assets/57d4a11e-88b4-487e-9d7f-678c451ae0f4" />
 
 Transformed Data
-<img width="1442" height="562" alt="image" src="https://github.com/user-attachments/assets/6e06d52c-9a56-43df-94b8-40eb1f023f0c" />
+<img width="1442" height="500" alt="image" src="https://github.com/user-attachments/assets/6e06d52c-9a56-43df-94b8-40eb1f023f0c" />
 
 Data visualization in Power BI
-<img width="1432" height="804" alt="image" src="https://github.com/user-attachments/assets/8b4fdd19-77a2-4508-b47a-318a95e05560" />
+<img width="1432" height="604" alt="image" src="https://github.com/user-attachments/assets/8b4fdd19-77a2-4508-b47a-318a95e05560" />
 
 
 ### Some transformations (Shorter transformations)
