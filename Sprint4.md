@@ -514,13 +514,11 @@ Disabling crossfade and enabling hardware Bitmaps further reduces main-thread lo
 - Build: release profileable; same device and network for both “before/after” runs.
 
 ##### Evidence — Before (image placeholders)
-- System Trace (scroll and transition):
-  - <img alt="Before – System Trace (scroll)" src="https://github.com/user-attachments/assets/REPLACE_SCREEN1_URL" />
-  - <img alt="Before – System Trace (list→detail)" src="https://github.com/user-attachments/assets/REPLACE_SCREEN2_URL" />
 - All Frames / Janky Frames (table):
-  - <img alt="Before – All Frames table" src="https://github.com/user-attachments/assets/REPLACE_SCREEN3_URL" />
+  - <img alt="Before – All Frames table" src="https://github.com/user-attachments/assets/screen1" />
 - Memory Profiler:
-  - <img alt="Before – Memory/Allocations" src="https://github.com/user-attachments/assets/REPLACE_SCREEN4_URL" />
+  - <img alt="Before – Memory/Allocations" src="https://github.com/user-attachments/assets/screen2" />
+  - <img alt="Before – Memory/Allocations" src="https://github.com/user-attachments/assets/screen3" />
 
 Observations before:
 - Long frames (200–500 ms) when images appear.
@@ -631,13 +629,10 @@ items(
 ```
 
 ##### Evidence — After (image placeholders)
-- System Trace (scroll and transition):
-  - <img alt="After – System Trace (scroll)" src="https://github.com/user-attachments/assets/REPLACE_SCREEN5_URL" />
-  - <img alt="After – System Trace (list→detail)" src="https://github.com/user-attachments/assets/REPLACE_SCREEN6_URL" />
 - All Frames / Janky Frames (table):
-  - <img alt="After – All Frames table" src="https://github.com/user-attachments/assets/REPLACE_AFTER_FRAMES_URL" />
+  - <img alt="After – All Frames table" src="https://github.com/user-attachments/assets/screen5" />
 - Memory Profiler:
-  - <img alt="After – Memory/Allocations" src="https://github.com/user-attachments/assets/REPLACE_AFTER_MEMORY_URL" />
+  - <img alt="After – Memory/Allocations" src="https://github.com/user-attachments/assets/screen6" />
 
 Expected results:
 - Fewer extreme frames (200–500 ms peaks → ~60–120 ms).
