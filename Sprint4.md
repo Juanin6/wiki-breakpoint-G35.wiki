@@ -109,20 +109,6 @@ View: grouped bars by segment + preferred attributes
 ## Sprint 3
 
 
-ID | Functionality | Short description | Platform
--- | -- | -- | --
-F12 | Offline login with locally stored credentials | Allows user authentication even without connectivity by storing credentials/token locally | Android / iOS
-F13 | Parallel loading of spaces | Loads the list of available spaces concurrently with other data to reduce wait time | Android / iOS
-F14 | Personalized recommendations loading | Fetches and displays recommended spaces based on user profile or history | Android / iOS
-F15 | Price-based sorting (cached client-side) | Sorts spaces by price using cached data to avoid unnecessary server requests | Android / iOS
-F16 | Eventual connectivity for spaces & login | User can log in and access saved spaces even without network; sync resumes when connection returns | Android / iOS
-F17 | JWT/Token persistence (DataStore / Local Storage) | Token is saved locally to allow secure, persistent sessions and offline access | Android / iOS
-F18 | Local caching of spaces and bookings | Cached lists of spaces and user bookings enable offline read-only mode | Android / iOS
-F19 | Concurrent loading in Explore flow | Explore page loads spaces and user profile simultaneously; recommendations load right after | Android / iOS
-F20 | Nearest spaces & recommendations integration | Integrates endpoints for closest spaces on campus and personalized recommendations | Android / iOS
-
-
-
 **Q5 – User satisfaction: How satisfied are students with the reserved spaces in terms of cleanliness, safety, and comfort?**
 Type: 2
 
@@ -529,12 +515,12 @@ Disabling crossfade and enabling hardware Bitmaps further reduces main-thread lo
 
 ##### Evidence — Before (image placeholders)
 - System Trace (scroll and transition):
-  - <img width="1684" alt="Before – System Trace (scroll)" src="../assets/screen1.png" />
-  - <img width="1684" alt="Before – System Trace (list→detail)" src="../assets/screen2.png" />
+  - <img alt="Before – System Trace (scroll)" src="https://github.com/user-attachments/assets/REPLACE_SCREEN1_URL" />
+  - <img alt="Before – System Trace (list→detail)" src="https://github.com/user-attachments/assets/REPLACE_SCREEN2_URL" />
 - All Frames / Janky Frames (table):
-  - <img width="1508" alt="Before – All Frames table" src="../assets/screen3.png" />
+  - <img alt="Before – All Frames table" src="https://github.com/user-attachments/assets/REPLACE_SCREEN3_URL" />
 - Memory Profiler:
-  - <img width="1968" alt="Before – Memory/Allocations" src="../assets/screen4.png" />
+  - <img alt="Before – Memory/Allocations" src="https://github.com/user-attachments/assets/REPLACE_SCREEN4_URL" />
 
 Observations before:
 - Long frames (200–500 ms) when images appear.
@@ -646,12 +632,12 @@ items(
 
 ##### Evidence — After (image placeholders)
 - System Trace (scroll and transition):
-  - <img width="1684" alt="After – System Trace (scroll)" src="../assets/screen5.png" />
-  - [Insert “After – System Trace (list→detail)” image here]
+  - <img alt="After – System Trace (scroll)" src="https://github.com/user-attachments/assets/REPLACE_SCREEN5_URL" />
+  - <img alt="After – System Trace (list→detail)" src="https://github.com/user-attachments/assets/REPLACE_SCREEN6_URL" />
 - All Frames / Janky Frames (table):
-  - [Insert “After – All Frames table” image here]
+  - <img alt="After – All Frames table" src="https://github.com/user-attachments/assets/REPLACE_AFTER_FRAMES_URL" />
 - Memory Profiler:
-  - [Insert “After – Memory/Allocations” image here]
+  - <img alt="After – Memory/Allocations" src="https://github.com/user-attachments/assets/REPLACE_AFTER_MEMORY_URL" />
 
 Expected results:
 - Fewer extreme frames (200–500 ms peaks → ~60–120 ms).
