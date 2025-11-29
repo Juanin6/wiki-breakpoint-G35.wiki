@@ -497,7 +497,7 @@ Open the Explore screen, scroll rapidly through ~15 space cards, and re-enter th
 * **Before (profiling evidence): Memory**
 <img width="1968" height="184" alt="image" src="https://github.com/user-attachments/assets/c56543e7-400a-45a3-92e9-15d5846698a5" />
 
-* **Before (profiling evidence, frame breakdown): **
+* **Before (profiling evidence, frame breakdown):**
 <img width="2086" height="600" alt="image" src="https://github.com/user-attachments/assets/4086957b-ac60-42a8-8c2c-deb808de5bd9" />
 
 - Inspecting a janky frame in Top Down (Main thread) reveals significant time in `decodeBitmap`. This justifies the micro optimizations applied.
@@ -633,9 +633,20 @@ Scrolling through the Explore screen now feels smoother, with fewer noticeable h
 
 
 **Summary (why it works):**
-Decoding images at their **actual visible resolution** prevents expensive full-size Bitmap allocation and reduces CPU usage during scroll.
-Using a configured **global ImageLoader** with **disk + memory cache** prevents repeated decoding and improves smoothness when re-entering the screen or revisiting items.
-Disabling crossfade and enabling hardware Bitmaps further reduces main-thread load.
+
+| Metric / Evidence                        | Before                                           | After                                                | Improvement |
+|------------------------------------------|--------------------------------------------------|------------------------------------------------------|-------------|
+| Worst frame time                         | ~430 ms                                          | ~120 ms                                              | ↓ 72%       |
+| Slow frames (>16.6 ms)                   | 267 / 916 frames (~29%)                          | Significantly reduced                                |  Fewer janky frames |
+| Main-thread hotspot                      | `decodeBitmap` dominated the frame               | Layout/measure now dominates (expected)              |  Bitmap decoding removed from critical path |
+| Image decoding resolution                 | Often full-resolution Bitmaps                     | Downsampled to exact on-screen pixel size            |  Lower CPU & memory load |
+| Memory usage (Bitmap churn)              | Large allocations + frequent GC                  | Lower churn; fewer GC events                         |  More stable memory behaviour |
+| Coil configuration                        | Default singleton (no tuned caches)              | Global ImageLoader + memory (25%) + disk cache       |  Better cache hit rate |
+| Network requests                          | Repeated requests during scroll                  | Fewer repeated requests; OkHttp HTTP cache active    |  Faster warm loads |
+| Scroll experience                         | Noticeably janky during fast scroll              | Smoother, fewer hitches                               |  User-perceived improvement |
+| Re-entering Explore screen                | Forces multiple re-decode operations             | Reuses cached images effectively                     |  Faster screen re-entry |
+| Code characteristics                      | AsyncImage(url) with implicit decoding           | Explicit ImageRequest, hardware bitmaps, exact size  |  More efficient image pipeline |
+
 
 ---
 
