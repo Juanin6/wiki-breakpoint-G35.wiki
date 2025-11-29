@@ -503,3 +503,5 @@ Disabling crossfade and enabling hardware Bitmaps further reduces main-thread lo
 
 ## 5 Ethics video 
 
+https://youtu.be/OHmXSy9FzMc
+
