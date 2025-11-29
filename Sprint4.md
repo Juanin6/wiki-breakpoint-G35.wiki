@@ -379,7 +379,7 @@ In case there are problems with the Power BI display, the dashboard exported to 
 
 #### **Micro-optimization: Efficient memoization of histograms and totalPrice in ReserveRoomScreen**
 
-Juanita Gil
+
 Feature/Screen optimized: Reserve Room Screen
 
 **Scenario (35–45s, reproducible):**
