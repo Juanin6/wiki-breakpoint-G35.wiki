@@ -282,17 +282,17 @@ Data transformation: The data is then processed and transformed in BigQuery, whe
 Data visualization: Finally, these tables are consumed in Power BI, where visual reports and dashboards are created to display insights and effectively answer the business questions.
 
 Transfer data from database to BigQuery
-<img width="1216" height="400" alt="image" src="https://github.com/user-attachments/assets/bd9f3a25-d35f-4ba5-9af0-bbe4cbdb693a" />
+<img width="1216" height="370" alt="image" src="https://github.com/user-attachments/assets/bd9f3a25-d35f-4ba5-9af0-bbe4cbdb693a" />
 
 
 Transformation of data
-<img width="1910" height="450" alt="image" src="https://github.com/user-attachments/assets/57d4a11e-88b4-487e-9d7f-678c451ae0f4" />
+<img width="1910" height="400" alt="image" src="https://github.com/user-attachments/assets/57d4a11e-88b4-487e-9d7f-678c451ae0f4" />
 
 Transformed Data
 <img width="1442" height="450" alt="image" src="https://github.com/user-attachments/assets/6e06d52c-9a56-43df-94b8-40eb1f023f0c" />
 
 Data visualization in Power BI
-<img width="1280" height="550" alt="image" src="https://github.com/user-attachments/assets/955f4593-8c2f-46cb-9467-bd62fdb7f833" />
+<img width="1280" height="520" alt="image" src="https://github.com/user-attachments/assets/955f4593-8c2f-46cb-9467-bd62fdb7f833" />
 
 
 
@@ -427,21 +427,21 @@ Open the Explore screen, scroll rapidly through ~15 space cards, and re-enter th
 
 * **Before (profiling evidence):**
  
-  <img width="1684" height="1038" alt="image" src="https://github.com/user-attachments/assets/e191e34f-3a2a-48f1-99c4-aa4a73235109" />
+  <img width="1684" height="500" alt="image" src="https://github.com/user-attachments/assets/e191e34f-3a2a-48f1-99c4-aa4a73235109" />
 
   - System Trace shows multiple janky frames (e.g., 100–430 ms, well above the 16.6 ms frame budget). 
 
-<img width="1508" height="900" alt="image" src="https://github.com/user-attachments/assets/181bc36e-61f5-4212-9ce2-c26d0f7d9da6" />
+<img width="1508" height="400" alt="image" src="https://github.com/user-attachments/assets/181bc36e-61f5-4212-9ce2-c26d0f7d9da6" />
 
 -In total there are 267/916 frames with a duration grater that 16.6 ms (> 16.6 ms)
 
 - The Memory Profiler shows frequent GC events during scroll and large Bitmap allocations, because images were decoded at their full original resolution. This confirms the need for Coil optimizations (downsampling and proper caching).
 
 * **Before (profiling evidence): Memory**
-<img width="1968" height="394" alt="image" src="https://github.com/user-attachments/assets/c56543e7-400a-45a3-92e9-15d5846698a5" />
+<img width="1968" height="184" alt="image" src="https://github.com/user-attachments/assets/c56543e7-400a-45a3-92e9-15d5846698a5" />
 
 * **Before (profiling evidence, frame breakdown): **
-<img width="2086" height="1388" alt="image" src="https://github.com/user-attachments/assets/4086957b-ac60-42a8-8c2c-deb808de5bd9" />
+<img width="2086" height="800" alt="image" src="https://github.com/user-attachments/assets/4086957b-ac60-42a8-8c2c-deb808de5bd9" />
 
 - Inspecting a janky frame in Top Down (Main thread) reveals significant time in `decodeBitmap`. This justifies the micro optimizations applied.
 
