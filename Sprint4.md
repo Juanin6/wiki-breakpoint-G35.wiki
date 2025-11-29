@@ -202,7 +202,7 @@ Flutter: implemented using Future.wait, async/await, and non-blocking tasks.
 
 Android (Kotlin): implemented using coroutines with async and awaitAll on Dispatchers.IO.
 
-**F2 - Offline Login with Persistent Token/Credential Storage (Local Storage Feature) **
+**F2 - Offline Login with Persistent Token/Credential Storage (Local Storage Feature)**
 
 An offline-capable authentication flow was implemented by storing valid session credentials locally.
 This includes:
@@ -235,7 +235,7 @@ All Sprint 4 features (F1, F2, F3) are designed with eventual connectivity, mean
 - Data synchronizes once connectivity is recovered
 - User experience is never blocked by connection loss
 
-** summary**
+**summary**
 
 ID | Functionality | Short description | Platform | Sprint
 -- | -- | -- | -- | --
@@ -243,6 +243,7 @@ F1 | Parallel loading of spaces, profile & recommendations | Concurrent data loa
 F2 | Offline login with persistent credential storage | Stores tokens locally to enable authentication without active connection | Android / iOS | 4
 F3 | Cached spaces list & client-side price sorting | Caches spaces and performs price sorting locally without calling the backend | Android / iOS | 4
 
+**Business Questions**
 
 **BQ16 – Time-to-Book Efficiency**
 
