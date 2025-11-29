@@ -532,35 +532,104 @@ Open the Explore screen, scroll rapidly through ~15 space cards, and re-enter th
 ---
 
 * **Code optimization:**
+
+AFTER (`src/main/kotlin/com/breakpoint/MainActivity.kt`, lines 2029–2054)
+```kotlin
+val context = LocalContext.current
+val density = LocalDensity.current
+val screenWidthDp = LocalConfiguration.current.screenWidthDp
+val widthPx = with(density) { screenWidthDp.dp.roundToPx() }.coerceAtLeast(1)
+val heightPx = with(density) { imageHeight.roundToPx() }.coerceAtLeast(1)
+
+val request = remember(space.imageUrl, widthPx, heightPx) {
+    ImageRequest.Builder(context)
+        .data(space.imageUrl)
+        .size(widthPx, heightPx)        // downsample to on-screen size
+        .precision(Precision.EXACT)
+        .scale(Scale.FILL)
+        .crossfade(false)               // avoid extra work in long lists
+        .allowHardware(true)            // use hardware bitmaps where possible
+        .build()
+}
+
+AsyncImage(
+    model = request,
+    contentDescription = null,
+    modifier = Modifier
+        .fillMaxWidth()
+        .height(imageHeight)
+        .clip(MaterialTheme.shapes.large),
+    contentScale = ContentScale.Crop
+)
+```
+
+Helpers (placed near the top of `src/main/kotlin/com/breakpoint/MainActivity.kt`, before `MainActivity`)
+```kotlin
+object AppImageLoader {
+    fun create(context: Context): ImageLoader {
+        val appContext = context.applicationContext
+        return ImageLoader.Builder(appContext)
+            .crossfade(false)
+            .allowHardware(true)
+            .respectCacheHeaders(true)
+            .memoryCache {
+                MemoryCache.Builder(appContext)
+                    .maxSizePercent(0.25f) // ~25% of heap for bitmaps
+                    .build()
+            }
+            .diskCache {
+                DiskCache.Builder()
+                    .directory(appContext.cacheDir.resolve("image_cache"))
+                    .maxSizeBytes(256L * 1024 * 1024) // 256 MB
+                    .build()
+            }
+            .okHttpClient(buildHttpClient(appContext))
+            .build()
+    }
+}
+
+fun buildHttpClient(context: Context): OkHttpClient {
+    val cacheSizeBytes = 50L * 1024 * 1024 // 50 MB HTTP cache
+    val cacheDir = context.cacheDir.resolve("http_image_cache")
+    return OkHttpClient.Builder()
+        .cache(Cache(cacheDir, cacheSizeBytes))
+        .build()
+}```
+
+
   We applied three optimizations:
 
-  1. **Global ImageLoader** with tuned `memoryCache` (25% heap) and disk cache in `cacheDir/image_cache`.
-  2. **OkHttpClient with HTTP disk cache**, reused by Coil to eliminate redundant network fetches.
-  3. **Downsampled ImageRequest**: `size(widthPx, heightPx)` ensures decoding is done at the actual on-screen size rather than full resolution.
+-	Explore card image request:
+The AsyncImage block for the Explore screen is replaced by the sized ImageRequest version shown in the AFTER snippet (lines ~2029–2054).
+-	Helpers location:
+AppImageLoader and buildHttpClient live at the top of MainActivity.kt, before the class declaration, so they are app-wide and reused by the global Coil initialization.
+-	Build check:
+Running ./gradlew assembleDebug succeeds, and the Explore screen still renders images correctly with reduced decoding work and more stable memory usage.
 
-     * Crossfade disabled (reduces composition work in large lists)
-     * `allowHardware(true)` to use hardware Bitmaps
-     * `precision(Precision.EXACT)` to avoid decoding oversized bitmaps
-
-  ![Optimized code snippet](INSERT_LINK)
+  
 
 - AFTER (profiling evidence)
+<img width="921" height="737" alt="image" src="https://github.com/user-attachments/assets/9663a835-1808-41b0-8fe2-fede8673a79e" />
 
 After applying the optimization, System Trace shows a clear reduction in long frames.
-The worst frame dropped from ~430 ms to ~120 ms, and the total number of slow frames (>16.6 ms) decreased significantly. The remaining jank is much smaller in magnitude and mostly tied to normal Compose layout work rather than Bitmap decoding.
+The worst frame dropped from ~430 ms to ~164 ms, and the total number of slow frames (>16.6 ms) decreased significantly from 26% to 10%. The remaining jank is much smaller in magnitude and mostly tied to normal Compose layout work rather than Bitmap decoding. 
 
 - AFTER (profiling evidence: frame breakdown)
-<img width="921" height="515" alt="image" src="https://github.com/user-attachments/assets/ff6150df-ad2a-45ce-98e4-faca35af616e" />
+<img width="921" height="515" alt="image" src="https://github.com/user-attachments/assets/d3cf7f72-65ce-40f7-bf6c-14f44faf7ef7" />
 
 Inspecting a typical janky frame after the fix shows that decodeBitmap is no longer dominating the main thread. Instead, most of the frame time is spent in Compose measurement and layout, which is expected and far cheaper than running full-resolution Bitmap decoding during scroll.
 
 - AFTER (memory evidence)
+<img width="921" height="208" alt="image" src="https://github.com/user-attachments/assets/f4c4424d-00f0-49e0-88b6-9e9571aea09c" />
 
-The Memory Profiler confirms lower Bitmap allocation churn and fewer GC events during Explore scroll. RSS remains flatter and the Java/Kotlin heap oscillates less violently, indicating that downsampling and hardware bitmaps reduced memory pressure.
+The Memory Profiler confirms lower Bitmap allocation churn and fewer GC events during Explore scroll. RSS remains flatter and the Java/Kotlin heap oscillates less violently, indicating that downsampling and hardware bitmaps reduced memory pressure. The total memory decrease from 256 MB to 128 MB, and allocated drom 128 MB to 64 MB
+
 
 - AFTER (Behavioral result)
+<img width="921" height="521" alt="image" src="https://github.com/user-attachments/assets/1ba0550a-59ff-4534-b488-2d86b6eefbe6" />
 
 Scrolling through the Explore screen now feels smoother, with fewer noticeable hitches. Images load faster from both Coil’s memory cache and the OkHttp HTTP disk cache, and re-entering the screen no longer forces full re-decoding.
+
 
 
 **Summary (why it works):**
