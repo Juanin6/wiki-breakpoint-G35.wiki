@@ -292,7 +292,8 @@ Transformed Data
 <img width="1442" height="500" alt="image" src="https://github.com/user-attachments/assets/6e06d52c-9a56-43df-94b8-40eb1f023f0c" />
 
 Data visualization in Power BI
-<img width="1432" height="604" alt="image" src="https://github.com/user-attachments/assets/8b4fdd19-77a2-4508-b47a-318a95e05560" />
+<img width="1280" height="550" alt="image" src="https://github.com/user-attachments/assets/955f4593-8c2f-46cb-9467-bd62fdb7f833" />
+
 
 
 ### Some transformations (Shorter transformations)
