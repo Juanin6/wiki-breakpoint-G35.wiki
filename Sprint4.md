@@ -282,14 +282,14 @@ Data transformation: The data is then processed and transformed in BigQuery, whe
 Data visualization: Finally, these tables are consumed in Power BI, where visual reports and dashboards are created to display insights and effectively answer the business questions.
 
 Transfer data from database to BigQuery
-<img width="1216" height="438" alt="image" src="https://github.com/user-attachments/assets/bd9f3a25-d35f-4ba5-9af0-bbe4cbdb693a" />
+<img width="1216" height="400" alt="image" src="https://github.com/user-attachments/assets/bd9f3a25-d35f-4ba5-9af0-bbe4cbdb693a" />
 
 
 Transformation of data
-<img width="1910" height="642" alt="image" src="https://github.com/user-attachments/assets/57d4a11e-88b4-487e-9d7f-678c451ae0f4" />
+<img width="1910" height="542" alt="image" src="https://github.com/user-attachments/assets/57d4a11e-88b4-487e-9d7f-678c451ae0f4" />
 
 Transformed Data
-<img width="1442" height="662" alt="image" src="https://github.com/user-attachments/assets/6e06d52c-9a56-43df-94b8-40eb1f023f0c" />
+<img width="1442" height="562" alt="image" src="https://github.com/user-attachments/assets/6e06d52c-9a56-43df-94b8-40eb1f023f0c" />
 
 Data visualization in Power BI
 <img width="1432" height="804" alt="image" src="https://github.com/user-attachments/assets/8b4fdd19-77a2-4508-b47a-318a95e05560" />
