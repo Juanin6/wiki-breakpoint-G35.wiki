@@ -130,7 +130,7 @@ Rationale: Identify hosts whose space quality is declining and may need interven
 
 **BQ18 – No-Show Probability by User Segment**
 
-Question: What is the probability of a no-show depending on user segment (semester, major, distance from campus)?
+Question: What is the probability of a no-show depending on user segment (semester, major)?
 Type: 3 (Predictive)
 Source: Booking history + cancellations/no-shows + user profile
 Suggested View: Predictive curve + segmented bars
