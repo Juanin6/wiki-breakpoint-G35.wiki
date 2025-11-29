@@ -364,7 +364,11 @@ ORDER BY p_no_show_proxy DESC, total_bookings DESC;
 
 
 ## Dashboard in power bi
+Power BI Dashboard (You are required to log in with your Uniandes account).
 [View Power BI dashboard](https://uniandes-my.sharepoint.com/:u:/g/personal/j_duartey_uniandes_edu_co/Eahd_ew9TQROhm5-AFo3VBUBbSRAA0-foQ-w7se796-7Ug?e=3egn9C)
+
+In case there are problems with the Power BI display, the dashboard exported to PDF is shown (The Uniandes account is having problems with Power BI permissions)
+[View dashboard in PDF](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/breakpoints%20bq%20sprint%203.pdf )
 
 
 
