@@ -500,3 +500,6 @@ Disabling crossfade and enabling hardware Bitmaps further reduces main-thread lo
 ---
 
 ### 4.2 Flutter
+
+## 5 Ethics video 
+
