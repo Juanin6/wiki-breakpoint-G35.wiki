@@ -281,7 +281,7 @@ Juanita Gil
 Feature/Screen optimized: Reserve Room Screen
 
 **Scenario (35–45s, reproducible):**
-  - Access a space's detail, navigate to the reservation section, and change date/time/duration to trigger histogram and total price rendering.
+Access a space's detail, navigate to the reservation section, and change date/time/duration to trigger histogram and total price rendering.
 
 - Before (profiling evidence):
 ![Profiling evidence before micro-optimization](https://github.com/Juanin6/wiki-breakpoint-G35/blob/main/microOptimizations/beforeMicroOpti-juanita.png)
