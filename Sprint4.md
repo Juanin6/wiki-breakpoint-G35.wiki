@@ -109,6 +109,20 @@ View: grouped bars by segment + preferred attributes
 ## Sprint 3
 
 
+ID | Functionality | Short description | Platform
+-- | -- | -- | --
+F12 | Offline login with locally stored credentials | Allows user authentication even without connectivity by storing credentials/token locally | Android / iOS
+F13 | Parallel loading of spaces | Loads the list of available spaces concurrently with other data to reduce wait time | Android / iOS
+F14 | Personalized recommendations loading | Fetches and displays recommended spaces based on user profile or history | Android / iOS
+F15 | Price-based sorting (cached client-side) | Sorts spaces by price using cached data to avoid unnecessary server requests | Android / iOS
+F16 | Eventual connectivity for spaces & login | User can log in and access saved spaces even without network; sync resumes when connection returns | Android / iOS
+F17 | JWT/Token persistence (DataStore / Local Storage) | Token is saved locally to allow secure, persistent sessions and offline access | Android / iOS
+F18 | Local caching of spaces and bookings | Cached lists of spaces and user bookings enable offline read-only mode | Android / iOS
+F19 | Concurrent loading in Explore flow | Explore page loads spaces and user profile simultaneously; recommendations load right after | Android / iOS
+F20 | Nearest spaces & recommendations integration | Integrates endpoints for closest spaces on campus and personalized recommendations | Android / iOS
+
+
+
 **Q5 – User satisfaction: How satisfied are students with the reserved spaces in terms of cleanliness, safety, and comfort?**
 Type: 2
 
