@@ -529,12 +529,12 @@ Disabling crossfade and enabling hardware Bitmaps further reduces main-thread lo
 
 ##### Evidence — Before (image placeholders)
 - System Trace (scroll and transition):
-  - ![Before – System Trace (scroll)](../assets/screen1.png)
-  - ![Before – System Trace (list→detail)](../assets/screen2.png)
+  - <img width="1684" alt="Before – System Trace (scroll)" src="../assets/screen1.png" />
+  - <img width="1684" alt="Before – System Trace (list→detail)" src="../assets/screen2.png" />
 - All Frames / Janky Frames (table):
-  - ![Before – All Frames table](../assets/screen3.png)
+  - <img width="1508" alt="Before – All Frames table" src="../assets/screen3.png" />
 - Memory Profiler:
-  - ![Before – Memory/Allocations](../assets/screen4.png)
+  - <img width="1968" alt="Before – Memory/Allocations" src="../assets/screen4.png" />
 
 Observations before:
 - Long frames (200–500 ms) when images appear.
@@ -646,7 +646,7 @@ items(
 
 ##### Evidence — After (image placeholders)
 - System Trace (scroll and transition):
-  - ![After – System Trace (scroll)](../assets/screen5.png)
+  - <img width="1684" alt="After – System Trace (scroll)" src="../assets/screen5.png" />
   - [Insert “After – System Trace (list→detail)” image here]
 - All Frames / Janky Frames (table):
   - [Insert “After – All Frames table” image here]
